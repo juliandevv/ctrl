@@ -21,6 +21,6 @@ stall watchdogs, and failure recovery before investing in physical robot hardwar
   (~4.0–5.5 GB VRAM); MineStudio + VirtualGL (~1.0–2.0 GB VRAM). Total ~5.5–7.5 GB.
 
 ## Milestones
-- [ ] **M1:** Local 20 Hz STEVE-1 baseline (`"chop trees"`, 400 ticks, <8 GB VRAM).
-- [ ] **M2:** Async cloud VLM thread swapping cached MineCLIP embeddings without stalling 20 Hz.
+- [x] **M1:** Local 20 Hz STEVE-1 baseline (`"chop trees"`, 400 ticks) — passed on `ada` (`29.6 Hz` mean / `34.6 Hz` warmed, `2.3 GB` peak VRAM, headless Xvfb; [run record](../runs/minecraft-s2s1/2026-12-26_m1_ada.json)).
+- [ ] **M2:** Async cloud VLM thread (`gemini-3.5-flash-lite`) swapping cached MineCLIP embeddings without stalling 20 Hz.
 - [ ] **M3:** Multi-step survival task + failure-mode log mapping S2->S1 drift to real VLA robotics.

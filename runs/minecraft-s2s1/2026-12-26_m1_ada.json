@@ -1,0 +1,36 @@
+{
+  "run_id": "m1_20261226T130136Z",
+  "timestamp_utc": "20261226T130136Z",
+  "milestone": "M1",
+  "host": "AmandaLaptop",
+  "gpu": "NVIDIA RTX 3500 Ada Generation Laptop GPU",
+  "git_sha": "66289fe",
+  "config": "configs/default.toml",
+  "checkpoint": "CraftJarvis/MineStudio_STEVE-1.official",
+  "prompt": "chop trees",
+  "cfg_lambda": 6.0,
+  "dtype": "bf16",
+  "obs_size": [
+    128,
+    128
+  ],
+  "render_size": [
+    640,
+    360
+  ],
+  "seed": 0,
+  "biome": "forest",
+  "ticks_completed": 400,
+  "load_sec": 4.01,
+  "reset_sec": 27.74,
+  "mean_hz": 29.58,
+  "mean_tick_ms": 33.81,
+  "p95_tick_ms": 46.49,
+  "mean_infer_ms": 13.0,
+  "mean_sim_ms": 17.04,
+  "peak_torch_vram_mb": 2097.5,
+  "peak_nvidia_smi_vram_mb": 2347,
+  "target_hz": 20.0,
+  "passed_m1_criteria": true,
+  "video_path": "outputs/m1/m1_20261226T130136Z.mp4"
+}

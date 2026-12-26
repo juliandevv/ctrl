@@ -30,9 +30,10 @@ has objected yet, so check before building on it.
 | # | Question | Answer | Status |
 |---|---|---|---|
 | 20 | First prototype project? | Minecraft System 2 (cloud VLM) + System 1 (STEVE-1 20 Hz via MineStudio) on `ada` in standalone repo `juliandevv/minecraft-s2s1` | agreed 2026-12-26 |
-| 21 | MineStudio runtime on `ada`? | WSL2 Ubuntu 24.04 with Conda (`python=3.10`, `openjdk=8`) + VirtualGL (or Docker fallback) | proposed 2026-12-26 |
-| 22 | Primary capstone direction? | Winter greenhouse manipulator: AgileX PiPER + custom EOAT + cheap cameras + 3DGS Real2Sim2Real + VLA | agreed 2026-12-21 |
-| 23 | Capstone testbed progression? | Stage 1 benchtop bring-up -> Stage 2 rolling hand cart in winter greenhouse | agreed 2026-12-21 |
-| 24 | Capstone team composition? | 4 students: 2-3 ECE + 1 Mechanical/Mechatronics (McMaster `ELECENG 4OI6` cross-dept approval needed) | agreed 2026-12-21 |
-| 25 | Target winter greenhouse crop? | TBD (tomatoes, peppers, herbs, or strawberries) | open |
-| 26 | Primary physics simulator for capstone? | TBD — MuJoCo/MJX (lightweight, strong contact) vs Isaac Lab + NuRec (native 3DGS, Linux RTX 5070 Ti) | open |
+| 21 | MineStudio runtime on `ada`? | WSL2 Ubuntu 24.04 with `uv` venv (`~/venvs/minestudio`, Python 3.10, reusing `~/wheelhouse`) + `apt` (`openjdk-8-jdk`, `xvfb`) + WSLg/`xvfb` rendering (no Docker/Conda) | proposed 2026-12-26 |
+| 22 | System 2 VLM model for `minecraft-s2s1`? | `gemini-3.5-flash-lite` via `google-genai` (`media_resolution=medium`, `thinking_level=minimal`) | agreed 2026-12-26 |
+| 23 | Primary capstone direction? | Winter greenhouse manipulator: AgileX PiPER + custom EOAT + cheap cameras + 3DGS Real2Sim2Real + VLA | agreed 2026-12-21 |
+| 24 | Capstone testbed progression? | Stage 1 benchtop bring-up -> Stage 2 rolling hand cart in winter greenhouse | agreed 2026-12-21 |
+| 25 | Capstone team composition? | 4 students: 2-3 ECE + 1 Mechanical/Mechatronics (McMaster `ELECENG 4OI6` cross-dept approval needed) | agreed 2026-12-21 |
+| 26 | Target winter greenhouse crop? | TBD (tomatoes, peppers, herbs, or strawberries) | open |
+| 27 | Primary physics simulator for capstone? | TBD — MuJoCo/MJX (lightweight, strong contact) vs Isaac Lab + NuRec (native 3DGS, Linux RTX 5070 Ti) | open |

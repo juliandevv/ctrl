@@ -27,7 +27,7 @@ project code. **Read only the row you need.**
 
 | Project | Focus | Target Machine | State |
 |---|---|---|---|
-| [minecraft-s2s1](projects/minecraft-s2s1.md) | Async System 2 (VLM) + System 1 (STEVE-1 20 Hz) prototype (standalone repo) | `ada` (WSL2, RTX 3500 Ada) | scaffolded (next up) |
+| [minecraft-s2s1](projects/minecraft-s2s1.md) | Async System 2 (VLM) + System 1 (STEVE-1 20 Hz) prototype (standalone repo) | `ada` (WSL2, RTX 3500 Ada) | M1 passed (29.6 Hz, 2.3 GB VRAM) — M2 next |
 | [ag-greenhouse-capstone](projects/ag-greenhouse-capstone/README.md) | Winter greenhouse manipulator: 3DGS Real2Sim2Real + VLA | `office` (5070 Ti) + cloud GPU | scoped (pre-Fall prep) |
 
 ## Research

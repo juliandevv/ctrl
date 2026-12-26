@@ -16,7 +16,7 @@ good_for = ["planning", "writing docs", "steering agents", "code editing", "ligh
 not_for = ["CUDA/PyTorch GPU", "MineStudio/STEVE-1", "3DGS/Isaac Lab", "VLA training"]
 
 [ada]
-hostname = ""                  # borrowed laptop (Windows 11 + WSL2 Ubuntu 24.04)
+hostname = "AmandaLaptop"      # borrowed laptop (Windows 11 + WSL2 Ubuntu 24.04)
 os = "Windows 11 + WSL2 Ubuntu 24.04"
 cpu = "i7-14700HX"
 ram_gb = 64
@@ -27,7 +27,7 @@ disk_gb = 952                  # Windows C: 952 GB; WSL2 ext4 virtual disk ~1007
 owner = "borrowed"             # family member's laptop
 ctrl_root = "/home/ju/ctrl"    # WSL2 working copy
 wsl_user = "ju"
-envs = { minestudio = "conda:minestudio" }  # TODO: confirm path after Milestone 1 setup
+envs = { minestudio = "uv:/home/ju/venvs/minestudio" }
 good_for = [
   "Minecraft System 2 + System 1 prototype (STEVE-1 + MineStudio)",
   "ACT / Diffusion Policy / SmolVLA local smoke tests",
