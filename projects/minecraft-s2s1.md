@@ -22,5 +22,5 @@ stall watchdogs, and failure recovery before investing in physical robot hardwar
 
 ## Milestones
 - [x] **M1:** Local 20 Hz STEVE-1 baseline (`"chop trees"`, 400 ticks) — passed on `ada` (`29.6 Hz` mean / `34.6 Hz` warmed, `2.3 GB` peak VRAM, headless Xvfb; [run record](../runs/minecraft-s2s1/2026-12-26_m1_ada.json)).
-- [ ] **M2:** Async cloud VLM thread (`gemini-3.5-flash-lite`) swapping cached MineCLIP embeddings without stalling 20 Hz.
+- [x] **M2:** Async cloud VLM thread (`gemini-3.5-flash-lite`) + deterministic inventory/crafting tools + 3 s SSIM watchdog — verified on `ada` (`32.0 Hz` mean, `2.3 GB` VRAM, 4/4 free-tier API calls OK at `1.69 s` mean latency, gathered 3 `birch_log`; [run record](../runs/minecraft-s2s1/2026-12-26_m2_ada.json)).
 - [ ] **M3:** Multi-step survival task + failure-mode log mapping S2->S1 drift to real VLA robotics.
