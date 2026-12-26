@@ -1,0 +1,38 @@
+# Decisions
+
+**Read when:** before proposing structure, or when a guide seems to conflict with a
+request. One row per question. When a decision changes, edit the row and its date.
+
+**Agreed** means the user said so. **Proposed** means an agent suggested it and nobody
+has objected yet, so check before building on it.
+
+## Structure & Docs
+
+| # | Question | Answer | Status |
+|---|---|---|---|
+| 1 | Repo purpose and location? | `C:\ctrl` hub for capstone ideas, research notes, and project briefs/run records | agreed 2026-12-26 |
+| 2 | Documentation layout? | 3-tier hierarchy modeled on `studio` (`README.md` routes -> `docs/` guides/plan/decisions -> dated `docs/research/`) | agreed 2026-12-26 |
+| 3 | Agent instructions? | `AGENTS.md` + one-line `CLAUDE.md` (`@AGENTS.md`) at repo root and project repos | agreed 2026-12-26 |
+| 4 | Where do prototypes live? | Separate sibling repos (e.g. `minecraft-s2s1`), referenced by brief in `ctrl/projects/` | agreed 2026-12-26 |
+| 5 | Where do heavy artifacts live? | Never in git; local SSD + Google Drive / portable HDD, tracked via JSON run records in `runs/` | agreed 2026-12-26 |
+| 6 | Git remote visibility? | **Public** GitHub repos (`juliandevv/ctrl`, `juliandevv/minecraft-s2s1`, etc.) — no secrets or private data | agreed 2026-12-26 |
+
+## Cross-Machine Orchestration
+
+| # | Question | Answer | Status |
+|---|---|---|---|
+| 10 | Machine naming & profiles? | Reuse `studio` names (`brick`, `ada`, `office`, `devbox`, `colab`) + `cloud_gpu` placeholder in `machines.toml` | agreed 2026-12-26 |
+| 11 | How do machines coordinate? | Git-first async sync (`machines.toml`, `STATUS.md`, `runs/*.json`); no requirement for machines to be online together | agreed 2026-12-26 |
+| 12 | Experiment hygiene? | Config-driven runs + lightweight JSON run records in `runs/` instead of copied scripts | agreed 2026-12-26 |
+
+## Projects & Capstone
+
+| # | Question | Answer | Status |
+|---|---|---|---|
+| 20 | First prototype project? | Minecraft System 2 (cloud VLM) + System 1 (STEVE-1 20 Hz via MineStudio) on `ada` in standalone repo `juliandevv/minecraft-s2s1` | agreed 2026-12-26 |
+| 21 | MineStudio runtime on `ada`? | WSL2 Ubuntu 24.04 with Conda (`python=3.10`, `openjdk=8`) + VirtualGL (or Docker fallback) | proposed 2026-12-26 |
+| 22 | Primary capstone direction? | Winter greenhouse manipulator: AgileX PiPER + custom EOAT + cheap cameras + 3DGS Real2Sim2Real + VLA | agreed 2026-12-21 |
+| 23 | Capstone testbed progression? | Stage 1 benchtop bring-up -> Stage 2 rolling hand cart in winter greenhouse | agreed 2026-12-21 |
+| 24 | Capstone team composition? | 4 students: 2-3 ECE + 1 Mechanical/Mechatronics (McMaster `ELECENG 4OI6` cross-dept approval needed) | agreed 2026-12-21 |
+| 25 | Target winter greenhouse crop? | TBD (tomatoes, peppers, herbs, or strawberries) | open |
+| 26 | Primary physics simulator for capstone? | TBD — MuJoCo/MJX (lightweight, strong contact) vs Isaac Lab + NuRec (native 3DGS, Linux RTX 5070 Ti) | open |

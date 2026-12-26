@@ -1,0 +1,111 @@
+# Every computer available to `ctrl`: capabilities, paths, and constraints.
+# Keep machine-specific paths here — never hardcode them in scripts.
+# Hardware profiles mirror C:\studio\machines.toml where machines overlap.
+
+[brick]
+hostname = "Julians_Laptop"
+os = "Windows 11"
+cpu = "i7-1360P"
+ram_gb = 16
+gpu = "Iris Xe, no CUDA"
+vram_gb = 0
+disk_gb = 1000
+owner = "personal"
+ctrl_root = "C:/ctrl"
+good_for = ["planning", "writing docs", "steering agents", "code editing", "light analysis"]
+not_for = ["CUDA/PyTorch GPU", "MineStudio/STEVE-1", "3DGS/Isaac Lab", "VLA training"]
+
+[ada]
+hostname = ""                  # borrowed laptop (Windows 11 + WSL2 Ubuntu 24.04)
+os = "Windows 11 + WSL2 Ubuntu 24.04"
+cpu = "i7-14700HX"
+ram_gb = 64
+gpu = "RTX 3500 Ada"
+vram_gb = 12
+cuda_arch = "sm_89"
+disk_gb = 952                  # Windows C: 952 GB; WSL2 ext4 virtual disk ~1007 GB
+owner = "borrowed"             # family member's laptop
+ctrl_root = "/home/ju/ctrl"    # WSL2 working copy
+wsl_user = "ju"
+envs = { minestudio = "conda:minestudio" }  # TODO: confirm path after Milestone 1 setup
+good_for = [
+  "Minecraft System 2 + System 1 prototype (STEVE-1 + MineStudio)",
+  "ACT / Diffusion Policy / SmolVLA local smoke tests",
+  "MuJoCo prototyping",
+  "mid-size 3DGS / masking",
+]
+not_for = [
+  "single source of any dataset or checkpoint (borrowed machine)",
+  "3B+ VLA full/LoRA fine-tuning (>12 GB VRAM)",
+  "heavy Isaac Lab parallel rollouts",
+]
+
+[office]
+hostname = ""                  # TODO: fill when onboarding ctrl on office
+ssh = "office"
+os = "Ubuntu 26.04"
+cpu = "Ryzen 9 9950X3D"
+ram_gb = 32
+gpu = "RTX 5070 Ti"
+vram_gb = 16
+cuda_arch = "sm_120"
+disk_gb = 1000
+owner = "employer"             # personal/academic use OK; commercial work TBD
+ctrl_root = "/home/Julian/Projects/ctrl"    # TODO: confirm path when cloning
+good_for = [
+  "3DGS + physics digital twin (MuJoCo / Isaac Lab)",
+  "local ACT / SmolVLA training and real-time inference",
+  "SimEval 100-trial rollouts",
+  "fast Drive uploads/downloads",
+]
+not_for = [
+  "commercial work (until cleared)",
+  "single source of checkpoints or datasets",
+  "3B+ VLA LoRA fine-tuning if >16 GB VRAM",
+]
+
+[devbox]
+hostname = ""                  # Antigravity cloud VM; per-conversation persistent disk, no GPU
+os = "Ubuntu 24.04"
+cpu = "4x Intel Xeon @ 2.00GHz"
+ram_gb = 15                    # + 8 GB swap
+gpu = "none"
+vram_gb = 0
+disk_gb = 98
+owner = "cloud"
+work_root = "/home/antigravity"
+good_for = [
+  "cloud-session CPU work",
+  "dataset preprocessing and analysis",
+  "rclone/gdrive staging",
+  "steering colab GPU jobs",
+]
+not_for = ["CUDA/GPU ML", "cross-conversation persistent storage"]
+
+[colab]
+hostname = ""                  # ephemeral cloud VM via google-colab-cli (--auth=adc)
+os = "Ubuntu (Colab runtime)"
+cpu = "2 vCPU"
+ram_gb = 12.7
+gpu = "Tesla T4 (free tier)"
+vram_gb = 15.6
+owner = "cloud"
+cli = "google-colab-cli"
+auth = "adc"                   # GOOGLE_APPLICATION_CREDENTIALS from $COLAB_ADC_JSON
+work_root = "/content"
+good_for = ["GPU smoke tests", "burst PyTorch/CUDA jobs when local GPUs are off"]
+not_for = [
+  "CPU-only work (use devbox)",
+  "running rclone inside Colab (session revocation, google-colab-cli#364)",
+  "persistent storage",
+  "secrets via --env",
+]
+
+[cloud_gpu]
+# Placeholder for on-demand 24-48 GB GPUs (e.g., RunPod / Lambda A100 or L40S)
+# used for Phase 5 VLA LoRA fine-tuning (pi0.5, GR00T N1.7) and large sweeps.
+provider = "TBD"
+vram_gb = 40
+owner = "rented"
+good_for = ["3B+ VLA LoRA fine-tuning (pi0.5, GR00T)", "large parallel sim sweeps"]
+not_for = ["interactive debugging", "persistent storage"]
