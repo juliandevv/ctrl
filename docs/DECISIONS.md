@@ -32,6 +32,7 @@ has objected yet, so check before building on it.
 | 20 | First prototype project? | Minecraft System 2 (cloud VLM) + System 1 (STEVE-1 20 Hz via MineStudio) on `ada` in standalone repo `juliandevv/minecraft-s2s1` | agreed 2026-12-26 |
 | 21 | MineStudio runtime on `ada`? | WSL2 Ubuntu 24.04 with `uv` venv (`~/venvs/minestudio`, Python 3.10, reusing `~/wheelhouse`) + `apt` (`openjdk-8-jdk`, `xvfb`) + WSLg/`xvfb` rendering (no Docker/Conda) | proposed 2026-12-26 |
 | 22 | System 2 VLM model for `minecraft-s2s1`? | `gemini-3.5-flash-lite` via `google-genai` (`media_resolution=medium`, `thinking_level=minimal`) | agreed 2026-12-26 |
+| 22b | Next System 1 action agent & harness for `minecraft-s2s1`? | Portable **HiSTEVE-style harness** (subtask contracts, visual verifier, landmark memory, policy-coupled state detector) + **ROCKET-3** (`CraftJarvis/ROCKET-3-1.5x`, cross-view goal mask via one-shot SAM-2 / Gemini 2D pointing, deterministic `tools.py` kept for crafting/equipping); STEVE-1 kept as A/B baseline; JARVIS-VLA/OpenHA deferred to keep compute low | agreed 2026-12-26 |
 | 23 | Primary capstone direction? | Winter greenhouse manipulator: AgileX PiPER + custom EOAT + cheap cameras + 3DGS Real2Sim2Real + VLA | agreed 2026-12-21 |
 | 24 | Capstone testbed progression? | Stage 1 benchtop bring-up -> Stage 2 rolling hand cart in winter greenhouse | agreed 2026-12-21 |
 | 25 | Capstone team composition? | 4 students: 2-3 ECE + 1 Mechanical/Mechatronics (McMaster `ELECENG 4OI6` cross-dept approval needed) | agreed 2026-12-21 |

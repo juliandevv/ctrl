@@ -1,0 +1,86 @@
+{
+  "run_id": "rocket3_20261226T161742Z",
+  "timestamp_utc": "20261226T161742Z",
+  "backend": "rocket3",
+  "cache_goal_encoding": true,
+  "video_enabled": true,
+  "host": "AmandaLaptop",
+  "gpu": "NVIDIA RTX 3500 Ada Generation Laptop GPU",
+  "git_sha": "1c2f02e",
+  "config": "configs/rocket3.toml",
+  "goal": "Gather 4 wood logs, craft planks, sticks, a crafting table, and a wooden pickaxe, and also gather 4 dirt blocks.",
+  "s2_model": "gemini-3.5-flash-lite",
+  "obs_size": [
+    224,
+    224
+  ],
+  "ticks_completed": 1800,
+  "mean_hz": 23.74,
+  "mean_tick_ms": 42.12,
+  "p95_tick_ms": 59.58,
+  "latency_breakdown_ms": {
+    "s1_act": {
+      "mean_ms": 16.17,
+      "p95_ms": 21.49,
+      "pct_of_tick": 38.4
+    },
+    "sim_step": {
+      "mean_ms": 21.23,
+      "p95_ms": 34.7,
+      "pct_of_tick": 50.4
+    },
+    "video_encode": {
+      "mean_ms": 3.75,
+      "p95_ms": 8.58,
+      "pct_of_tick": 8.9
+    },
+    "harness_and_misc": {
+      "mean_ms": 0.97,
+      "p95_ms": 0.37,
+      "pct_of_tick": 2.3
+    }
+  },
+  "peak_torch_vram_mb": 1114.1,
+  "peak_nvidia_smi_vram_mb": 1463,
+  "subtask_switches": 19,
+  "pointing_calls": 19,
+  "tool_calls": 0,
+  "handoff_triggers": {
+    "pose_stall": 3,
+    "visibility_drop": 6,
+    "attack_lock_in": 6,
+    "visibility_lost": 3
+  },
+  "masked_counts": {
+    "use": 0,
+    "hotbar": 2,
+    "inventory": 0,
+    "drop": 0
+  },
+  "aux_heads": {
+    "visibility_mean": 0.5048,
+    "visibility_min": 0.0071,
+    "visibility_max": 0.9998,
+    "value_mean": -0.2947,
+    "value_min": -1.2344,
+    "value_max": 1.5625
+  },
+  "displacement": {
+    "net_xz_m": 11.73,
+    "total_path_m": 59.49
+  },
+  "final_inventory": "oak_log: 5, dirt: 4",
+  "s2_stats": {
+    "calls_total": 20,
+    "calls_ok": 20,
+    "calls_429": 0,
+    "calls_err": 0,
+    "input_tokens": 34835,
+    "output_tokens": 3030,
+    "mean_latency_ms": 1725.2,
+    "p95_latency_ms": 2282.5,
+    "last_error": null
+  },
+  "video_path": "outputs/rocket3/run_20261226T161742Z.mp4",
+  "events_path": "outputs/rocket3/run_20261226T161742Z_events.jsonl"
+}

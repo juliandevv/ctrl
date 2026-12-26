@@ -1,0 +1,86 @@
+{
+  "run_id": "rocket3_20261226T160252Z",
+  "timestamp_utc": "20261226T160252Z",
+  "backend": "rocket3",
+  "cache_goal_encoding": true,
+  "video_enabled": true,
+  "host": "AmandaLaptop",
+  "gpu": "NVIDIA RTX 3500 Ada Generation Laptop GPU",
+  "git_sha": "10ef9d3",
+  "config": "configs/rocket3.toml",
+  "goal": "Gather at least 4 wood logs from nearby trees and 4 dirt blocks from the ground.",
+  "s2_model": "gemini-3.5-flash-lite",
+  "obs_size": [
+    224,
+    224
+  ],
+  "ticks_completed": 2400,
+  "mean_hz": 18.48,
+  "mean_tick_ms": 54.11,
+  "p95_tick_ms": 80.27,
+  "latency_breakdown_ms": {
+    "s1_act": {
+      "mean_ms": 19.41,
+      "p95_ms": 27.44,
+      "pct_of_tick": 35.9
+    },
+    "sim_step": {
+      "mean_ms": 28.9,
+      "p95_ms": 48.01,
+      "pct_of_tick": 53.4
+    },
+    "video_encode": {
+      "mean_ms": 4.66,
+      "p95_ms": 10.07,
+      "pct_of_tick": 8.6
+    },
+    "harness_and_misc": {
+      "mean_ms": 1.15,
+      "p95_ms": 0.48,
+      "pct_of_tick": 2.1
+    }
+  },
+  "peak_torch_vram_mb": 1114.5,
+  "peak_nvidia_smi_vram_mb": 1487,
+  "subtask_switches": 26,
+  "pointing_calls": 26,
+  "tool_calls": 0,
+  "handoff_triggers": {
+    "visibility_lost": 7,
+    "pose_stall": 8,
+    "attack_lock_in": 4,
+    "visibility_drop": 3
+  },
+  "masked_counts": {
+    "use": 0,
+    "hotbar": 5,
+    "inventory": 0,
+    "drop": 1
+  },
+  "aux_heads": {
+    "visibility_mean": 0.5709,
+    "visibility_min": 0.0076,
+    "visibility_max": 0.9999,
+    "value_mean": -0.0679,
+    "value_min": -1.2031,
+    "value_max": 1.625
+  },
+  "displacement": {
+    "net_xz_m": 7.34,
+    "total_path_m": 133.76
+  },
+  "final_inventory": "dirt: 5, oak_log: 3",
+  "s2_stats": {
+    "calls_total": 26,
+    "calls_ok": 26,
+    "calls_429": 0,
+    "calls_err": 0,
+    "input_tokens": 46251,
+    "output_tokens": 4114,
+    "mean_latency_ms": 1791.1,
+    "p95_latency_ms": 2900.1,
+    "last_error": null
+  },
+  "video_path": "outputs/rocket3/run_20261226T160252Z.mp4",
+  "events_path": "outputs/rocket3/run_20261226T160252Z_events.jsonl"
+}

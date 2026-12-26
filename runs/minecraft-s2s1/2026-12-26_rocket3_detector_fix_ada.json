@@ -1,0 +1,105 @@
+{
+  "run_id": "rocket3_20261226T165225Z",
+  "timestamp_utc": "20261226T165225Z",
+  "backend": "rocket3",
+  "cache_goal_encoding": true,
+  "video_enabled": true,
+  "host": "AmandaLaptop",
+  "gpu": "NVIDIA RTX 3500 Ada Generation Laptop GPU",
+  "git_sha": "67145d5",
+  "config": "configs/rocket3.toml",
+  "goal": "Gather at least 4 wood logs from nearby trees and 4 dirt blocks from the ground.",
+  "s2_model": "gemini-3.5-flash-lite",
+  "obs_size": [
+    224,
+    224
+  ],
+  "ticks_completed": 1800,
+  "mean_hz": 22.91,
+  "mean_tick_ms": 43.66,
+  "p95_tick_ms": 65.09,
+  "latency_breakdown_ms": {
+    "s1_act": {
+      "mean_ms": 12.94,
+      "p95_ms": 22.77,
+      "pct_of_tick": 29.6
+    },
+    "sim_step": {
+      "mean_ms": 26.14,
+      "p95_ms": 41.21,
+      "pct_of_tick": 59.9
+    },
+    "video_encode": {
+      "mean_ms": 3.52,
+      "p95_ms": 8.25,
+      "pct_of_tick": 8.1
+    },
+    "harness_and_misc": {
+      "mean_ms": 1.06,
+      "p95_ms": 0.35,
+      "pct_of_tick": 2.4
+    }
+  },
+  "peak_torch_vram_mb": 1115.4,
+  "peak_nvidia_smi_vram_mb": 1439,
+  "subtask_switches": 12,
+  "pointing_calls": 12,
+  "tool_calls": 0,
+  "handoff_triggers": {
+    "visibility_drop": 4,
+    "attack_lock_in": 1,
+    "pose_stall": 4,
+    "budget_expired": 1
+  },
+  "masked_counts": {
+    "use": 1,
+    "hotbar": 0,
+    "inventory": 1,
+    "drop": 1
+  },
+  "aux_heads": {
+    "visibility_mean": 0.9307,
+    "visibility_min": 0.0256,
+    "visibility_max": 1.0,
+    "value_mean": 0.3531,
+    "value_min": -1.0156,
+    "value_max": 2.0156
+  },
+  "harness_recipe": {
+    "reset_mem_on_goal": true,
+    "pause_on_replan": true,
+    "temperature": 1.0,
+    "top_p": null,
+    "deterministic": false,
+    "max_cam_deg": 12.0,
+    "poll_interval_sec": 12.0,
+    "scan_explore": false,
+    "paused_ticks": 486,
+    "scan_ticks": 0
+  },
+  "camera_stability": {
+    "yaw_abs_mean_deg": 0.74,
+    "yaw_abs_p95_deg": 5.81,
+    "yaw_abs_max_deg": 10.0,
+    "pitch_abs_mean_deg": 0.59,
+    "whips_ge20_deg": 0
+  },
+  "displacement": {
+    "net_xz_m": 5.14,
+    "total_path_m": 22.17
+  },
+  "final_inventory": "oak_log: 5",
+  "s2_stats": {
+    "calls_total": 12,
+    "calls_ok": 12,
+    "calls_429": 0,
+    "calls_err": 0,
+    "input_tokens": 19931,
+    "output_tokens": 1837,
+    "mean_latency_ms": 1421.7,
+    "p95_latency_ms": 1816.4,
+    "last_error": null
+  },
+  "video_path": "outputs/rocket3/run_20261226T165225Z.mp4",
+  "events_path": "outputs/rocket3/run_20261226T165225Z_events.jsonl"
+}

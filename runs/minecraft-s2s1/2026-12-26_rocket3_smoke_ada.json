@@ -1,0 +1,72 @@
+{
+  "run_id": "rocket3_20261226T152644Z",
+  "timestamp_utc": "20261226T152644Z",
+  "backend": "rocket3",
+  "host": "AmandaLaptop",
+  "gpu": "NVIDIA RTX 3500 Ada Generation Laptop GPU",
+  "git_sha": "2893fff",
+  "config": "configs/rocket3.toml",
+  "goal": "Gather wood logs from nearby trees, then craft planks and sticks.",
+  "s2_model": "gemini-3.5-flash-lite",
+  "obs_size": [
+    224,
+    224
+  ],
+  "ticks_completed": 350,
+  "mean_hz": 20.9,
+  "mean_tick_ms": 47.84,
+  "p95_tick_ms": 58.85,
+  "peak_torch_vram_mb": 1018.1,
+  "peak_nvidia_smi_vram_mb": 1211,
+  "subtask_switches": 7,
+  "pointing_calls": 7,
+  "tool_calls": 0,
+  "handoff_triggers": {
+    "attack_lock_in": 1,
+    "inventory_gain": 63,
+    "visibility_lost": 1
+  },
+  "masked_counts": {
+    "use": 0,
+    "hotbar": 0,
+    "inventory": 0,
+    "drop": 0
+  },
+  "aux_heads": {
+    "visibility_mean": 0.5001,
+    "visibility_min": 0.0004,
+    "visibility_max": 0.9999,
+    "value_mean": -0.2069,
+    "value_min": -0.9805,
+    "value_max": 0.75
+  },
+  "displacement": {
+    "net_xz_m": 1.92,
+    "total_path_m": 2.34
+  },
+  "final_inventory": "birch_log: 2",
+  "s2_stats": {
+    "calls_total": 8,
+    "calls_ok": 8,
+    "calls_429": 0,
+    "calls_err": 0,
+    "input_tokens": 11360,
+    "output_tokens": 1198,
+    "mean_latency_ms": 1781.6,
+    "p95_latency_ms": 2551.8,
+    "last_error": null
+  },
+  "synthetic_smoke": {
+    "device": "cuda",
+    "dtype": "bf16",
+    "num_view_tokens": 9,
+    "use_prev_action": true,
+    "steps_timed": 30,
+    "mean_ms": 18.92,
+    "p95_ms": 19.82,
+    "mean_hz": 52.85,
+    "peak_torch_vram_mb": 1020.0
+  },
+  "video_path": "outputs/rocket3_smoke/run_20261226T152644Z.mp4",
+  "events_path": "outputs/rocket3_smoke/run_20261226T152644Z_events.jsonl"
+}

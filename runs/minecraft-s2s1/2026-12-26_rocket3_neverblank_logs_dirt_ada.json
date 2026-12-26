@@ -1,0 +1,87 @@
+{
+  "run_id": "rocket3_20261226T155655Z",
+  "timestamp_utc": "20261226T155655Z",
+  "backend": "rocket3",
+  "cache_goal_encoding": true,
+  "video_enabled": true,
+  "host": "AmandaLaptop",
+  "gpu": "NVIDIA RTX 3500 Ada Generation Laptop GPU",
+  "git_sha": "bc7f731",
+  "config": "configs/rocket3.toml",
+  "goal": "Gather at least 4 wood logs from nearby trees and 4 dirt blocks from the ground.",
+  "s2_model": "gemini-3.5-flash-lite",
+  "obs_size": [
+    224,
+    224
+  ],
+  "ticks_completed": 1200,
+  "mean_hz": 19.66,
+  "mean_tick_ms": 50.87,
+  "p95_tick_ms": 67.64,
+  "latency_breakdown_ms": {
+    "s1_act": {
+      "mean_ms": 19.59,
+      "p95_ms": 26.56,
+      "pct_of_tick": 38.5
+    },
+    "sim_step": {
+      "mean_ms": 26.63,
+      "p95_ms": 37.33,
+      "pct_of_tick": 52.4
+    },
+    "video_encode": {
+      "mean_ms": 4.2,
+      "p95_ms": 9.68,
+      "pct_of_tick": 8.3
+    },
+    "harness_and_misc": {
+      "mean_ms": 0.44,
+      "p95_ms": 0.42,
+      "pct_of_tick": 0.9
+    }
+  },
+  "peak_torch_vram_mb": 1008.1,
+  "peak_nvidia_smi_vram_mb": 1207,
+  "subtask_switches": 13,
+  "pointing_calls": 13,
+  "tool_calls": 0,
+  "handoff_triggers": {
+    "visibility_drop": 5,
+    "pose_stall": 2,
+    "inventory_gain": 2,
+    "budget_expired": 1,
+    "attack_lock_in": 2
+  },
+  "masked_counts": {
+    "use": 0,
+    "hotbar": 0,
+    "inventory": 0,
+    "drop": 0
+  },
+  "aux_heads": {
+    "visibility_mean": 0.6912,
+    "visibility_min": 0.0045,
+    "visibility_max": 1.0,
+    "value_mean": 0.1391,
+    "value_min": -0.9414,
+    "value_max": 1.5
+  },
+  "displacement": {
+    "net_xz_m": 14.56,
+    "total_path_m": 68.17
+  },
+  "final_inventory": "oak_log: 4",
+  "s2_stats": {
+    "calls_total": 14,
+    "calls_ok": 13,
+    "calls_429": 0,
+    "calls_err": 1,
+    "input_tokens": 21655,
+    "output_tokens": 1972,
+    "mean_latency_ms": 1582.7,
+    "p95_latency_ms": 2159.8,
+    "last_error": "ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
+  },
+  "video_path": "outputs/rocket3/run_20261226T155655Z.mp4",
+  "events_path": "outputs/rocket3/run_20261226T155655Z_events.jsonl"
+}
