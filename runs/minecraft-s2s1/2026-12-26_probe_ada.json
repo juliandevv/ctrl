@@ -1,0 +1,85 @@
+﻿{
+  "run_id": "probe_20261226T131956Z",
+  "timestamp_utc": "20261226T131956Z",
+  "ticks_per_prompt": 250,
+  "cfg_lambda": 6.0,
+  "reset_memory": false,
+  "seed": 0,
+  "biome": "forest",
+  "video_path": "outputs/probe/probe_20261226T131956Z.mp4",
+  "results": [
+    {
+      "order": 1,
+      "prompt": "chop trees",
+      "ticks": 250,
+      "mean_hz": 22.51,
+      "inv_delta": {
+        "birch_log": 2
+      },
+      "inv_after": "birch_log: 2",
+      "ssim_3s_mean": 0.1723,
+      "ssim_3s_max": 0.8204,
+      "ssim_ge_096_count": 0,
+      "camera_active_pct": 5.2,
+      "buttons_active_pct": 100.0
+    },
+    {
+      "order": 2,
+      "prompt": "collect dirt",
+      "ticks": 250,
+      "mean_hz": 28.79,
+      "inv_delta": {
+        "birch_log": 1
+      },
+      "inv_after": "birch_log: 3",
+      "ssim_3s_mean": 0.3036,
+      "ssim_3s_max": 0.3039,
+      "ssim_ge_096_count": 0,
+      "camera_active_pct": 4.4,
+      "buttons_active_pct": 100.0
+    },
+    {
+      "order": 3,
+      "prompt": "explore",
+      "ticks": 250,
+      "mean_hz": 24.26,
+      "inv_delta": {
+        "birch_log": 1
+      },
+      "inv_after": "birch_log: 4",
+      "ssim_3s_mean": 0.201,
+      "ssim_3s_max": 0.3012,
+      "ssim_ge_096_count": 0,
+      "camera_active_pct": 11.2,
+      "buttons_active_pct": 100.0
+    },
+    {
+      "order": 4,
+      "prompt": "dig down",
+      "ticks": 250,
+      "mean_hz": 30.82,
+      "inv_delta": {
+        "sand": 1
+      },
+      "inv_after": "birch_log: 4, sand: 1",
+      "ssim_3s_mean": 0.1309,
+      "ssim_3s_max": 0.159,
+      "ssim_ge_096_count": 0,
+      "camera_active_pct": 9.2,
+      "buttons_active_pct": 100.0
+    },
+    {
+      "order": 5,
+      "prompt": "build a dirt tower",
+      "ticks": 250,
+      "mean_hz": 23.41,
+      "inv_delta": {},
+      "inv_after": "birch_log: 4, sand: 1",
+      "ssim_3s_mean": 0.1178,
+      "ssim_3s_max": 0.1939,
+      "ssim_ge_096_count": 0,
+      "camera_active_pct": 43.6,
+      "buttons_active_pct": 100.0
+    }
+  ]
+}

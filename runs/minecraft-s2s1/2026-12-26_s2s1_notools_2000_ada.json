@@ -1,0 +1,39 @@
+﻿{
+  "run_id": "m2_20261226T132147Z",
+  "timestamp_utc": "20261226T132147Z",
+  "milestone": "M2",
+  "host": "AmandaLaptop",
+  "gpu": "NVIDIA RTX 3500 Ada Generation Laptop GPU",
+  "git_sha": "f181e93",
+  "config": "configs/default.toml",
+  "goal": "Explore the forest, chop trees to gather at least 4 wood logs, then collect at least 6 dirt blocks, and finally dig down.",
+  "s2_model": "gemini-3.5-flash-lite",
+  "ticks_completed": 2000,
+  "mean_hz": 29.3,
+  "mean_tick_ms": 34.13,
+  "p95_tick_ms": 49.63,
+  "peak_torch_vram_mb": 2097.5,
+  "peak_nvidia_smi_vram_mb": 2347,
+  "skill_switches": 2,
+  "cached_skills": [
+    "chop trees",
+    "explore",
+    "gather wood"
+  ],
+  "tool_calls": 0,
+  "stall_triggers": 12,
+  "final_inventory": "birch_log: 3",
+  "s2_stats": {
+    "calls_total": 17,
+    "calls_ok": 16,
+    "calls_429": 0,
+    "calls_err": 1,
+    "input_tokens": 11743,
+    "output_tokens": 1138,
+    "mean_latency_ms": 2430.7,
+    "p95_latency_ms": 4869.2,
+    "last_error": "ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
+  },
+  "video_path": "outputs/m2/m2_20261226T132147Z.mp4",
+  "events_path": "outputs/m2/m2_20261226T132147Z_events.jsonl"
+}
