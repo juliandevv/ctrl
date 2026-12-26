@@ -1,0 +1,53 @@
+﻿{
+  "run_id": "m2_20261226T144838Z",
+  "timestamp_utc": "20261226T144838Z",
+  "milestone": "M2",
+  "host": "AmandaLaptop",
+  "gpu": "NVIDIA RTX 3500 Ada Generation Laptop GPU",
+  "git_sha": "b778257",
+  "config": "configs/default.toml",
+  "goal": "Gather at least 4 wood logs and at least 6 dirt blocks.",
+  "s2_model": "gemini-3.5-flash-lite",
+  "cfg_lambda_default": 3.5,
+  "skill_cfg_lambda": {
+    "chop trees": 6.0,
+    "climb up": 6.0
+  },
+  "watchdog_enabled": false,
+  "action_mask_enabled": true,
+  "masked_counts": {
+    "use": 0,
+    "hotbar": 0,
+    "inventory": 1,
+    "drop": 0
+  },
+  "tools_enabled": false,
+  "reset_memory_on_switch": true,
+  "ticks_completed": 2400,
+  "mean_hz": 30.38,
+  "mean_tick_ms": 32.92,
+  "p95_tick_ms": 54.11,
+  "peak_torch_vram_mb": 2097.5,
+  "peak_nvidia_smi_vram_mb": 2349,
+  "skill_switches": 3,
+  "cached_skills": [
+    "chop trees",
+    "climb up"
+  ],
+  "tool_calls": 0,
+  "stall_triggers": 0,
+  "final_inventory": "birch_log: 3, oak_log: 1",
+  "s2_stats": {
+    "calls_total": 10,
+    "calls_ok": 8,
+    "calls_429": 0,
+    "calls_err": 2,
+    "input_tokens": 5889,
+    "output_tokens": 588,
+    "mean_latency_ms": 3269.5,
+    "p95_latency_ms": 5073.5,
+    "last_error": "ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
+  },
+  "video_path": "outputs/m2/m2_20261226T144838Z.mp4",
+  "events_path": "outputs/m2/m2_20261226T144838Z_events.jsonl"
+}
