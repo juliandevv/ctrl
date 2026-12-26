@@ -58,6 +58,10 @@ Upstream `ROCKET-3` re-encoded the static cross-view goal `(O_g, M_g)` through D
 
 ---
 
-## 5. Robotics Transfer Takeaways
+## 5. Block-Placement Diagnostic (`obj_id` 0–6 Sweep on `ada`)
+
+Tested `CraftJarvis/ROCKET-3-1.5x` across all `cross_view_obj_id` slots `0..6` (100 ticks each, 32 dirt equipped in hotbar 1, looking down at ground, `use` unmasked): **`USE% = 0.0%` on every single `obj_id` (0/700 ticks)**, while `obj_id=3 (interact)` left-clicked `71.0%` and mined `+2` dirt. **Cause:** ROCKET-3's PPO RL post-training optimized for mining/hunting/approaching masked targets, collapsing `use` (right-click) probability to zero. **Decision:** Reverted world-placed table gating to inventory-only (`crafting_table` in inventory unlocks 3×3 recipes).
+
+## 6. Robotics Transfer Takeaways
 * **Portable 1:1:** HiSTEVE-style 3-trigger `StateDetector` (`outcome + visibility + budget`), `StructuredMemory` with tool feedback, ego-centric "home/retract" primitives (`back_up`, `level_pitch`, `turn`, `look_down`), 3-frame + proprioception S2 context, pinhole 2D->3D re-projection (`geometry.py`), and workstation proximity gating (`table_nearby`).
 * **Next lever when moving beyond cloud S2:** Replacing cloud Gemini pointing (~1.5 s) with a local 2B/3B tactical grounder (`Qwen2.5-VL-3B` / `Moondream2`, ~150–300 ms) cuts `pause_on_replan` overhead by ~6× while preserving `0.6°` camera stability and `90%` target lock.
