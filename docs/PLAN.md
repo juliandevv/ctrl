@@ -25,7 +25,7 @@ Prototypes live in separate public sibling repos (starting with
 | Repo structure & hierarchical docs | **live** (public repo `juliandevv/ctrl`) | [README.md](../README.md), [AGENTS.md](../AGENTS.md) |
 | Machine profiles & compute routing | **profiled** (`brick`, `ada`, `office`, `devbox`, `colab`) | [machines.toml](../machines.toml), [compute](guides/compute.md) |
 | Cross-machine workflow & run records | **agreed** (git-first hub) | [multi-device](guides/multi-device.md), [runs/README.md](../runs/README.md) |
-| **Project 1: Minecraft S2+S1 prototype** | **M3a verified** on `ada` — portable HiSTEVE-style harness + **ROCKET-3** (`20.9 Hz`, `1.21 GB` VRAM, async `gemini-3.5-flash-lite` 2D pointing + policy-coupled `visibility`/`value` detector) — ready for M3b multi-step survival & SAM-2 mask upgrade | [minecraft-s2s1](../projects/minecraft-s2s1.md) |
+| **Project 1: Minecraft S2+S1 prototype** | **M3b verified** on `ada` — portable HiSTEVE harness + **ROCKET-3** (`87 Hz` isolated / `22–28 Hz` live, `1.44 GB` VRAM) + one-shot `SAM-2.1-tiny` + ego-reposition primitives + 3D ray re-projection + placed-table gating (autonomously placed table & crafted `wooden_pickaxe`, mined `cobblestone: 2`) | [minecraft-s2s1](../projects/minecraft-s2s1.md) |
 | **Capstone track: Winter Greenhouse Manipulator** | **scoped** — pre-Fall faculty outreach & team formation | [ag-greenhouse-capstone](../projects/ag-greenhouse-capstone/README.md) |
 | Agricultural VLA & manipulator research | **summarized** in Tier 3 research docs | [ag-vla-landscape](research/2026-12-21_ag-vla-landscape.md), [ag-manipulator-stack](research/2026-12-21_ag-manipulator-stack.md) |
 
