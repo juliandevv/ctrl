@@ -39,3 +39,4 @@ Dated background notes and source references. Open only when checking details or
 | Physical AI, VLAs, Real2Sim2Real, industrial crossover & 6 capstone ideas | [ag VLA landscape](docs/research/2026-12-21_ag-vla-landscape.md) |
 | Budget arms, 3DGS-to-physics, VLA policy ladder, teleop & System ID | [ag manipulator stack](docs/research/2026-12-21_ag-manipulator-stack.md) |
 | Minecraft System 2 + System 1 prototype architecture & setup (Drive export) | [minecraft S2+S1 guide](docs/research/2026-12-26_minecraft-s2s1-guide.md) |
+| STEVE-1 behavioral breadth (20 pure-S1 trials, CFG/phrasing quirks, S2<->S1 wiring) | [STEVE-1 breadth](docs/research/2026-12-26_steve1-behavior-breadth.md) |

@@ -1,0 +1,1126 @@
+{
+  "run_id": "2026-12-26_steve1_breadth_ada",
+  "project": "minecraft-s2s1",
+  "timestamp_utc": "20261226T141848Z",
+  "machine": "ada",
+  "host": "AmandaLaptop",
+  "gpu": "NVIDIA RTX 3500 Ada Generation Laptop GPU",
+  "git_sha": "3c774c1",
+  "checkpoint": "CraftJarvis/MineStudio_STEVE-1.official",
+  "dtype": "bf16",
+  "obs_size": [
+    128,
+    128
+  ],
+  "render_size": [
+    640,
+    360
+  ],
+  "seed": 42,
+  "ticks_per_trial": 300,
+  "num_trials": 20,
+  "load_sec": 3.72,
+  "boot_sec": 25.62,
+  "mean_hz_across_trials": 39.63,
+  "peak_torch_vram_mb": 2097.5,
+  "peak_nvidia_smi_vram_mb": 2349,
+  "artifacts": {
+    "video_ada": "outputs/breadth/breadth_20261226T141848Z_labeled.mp4",
+    "video_brick": "C:/minecraft-s2s1/outputs/breadth/breadth_20261226T141848Z_labeled.mp4"
+  },
+  "trials": [
+    {
+      "trial_num": 1,
+      "trial_id": "wood_chop_trees",
+      "category": "wood",
+      "prompt": "chop trees",
+      "cfg_lambda": 6.0,
+      "biome": "forest",
+      "notes": "",
+      "ticks": 300,
+      "terminated_early": false,
+      "mean_hz": 35.71,
+      "inv_before": {},
+      "inv_after": {
+        "oak_log": 1
+      },
+      "inv_gained": {
+        "oak_log": 1
+      },
+      "inv_lost": {},
+      "buttons_pct": {
+        "attack": 95.7,
+        "use": 0.0,
+        "forward": 5.0,
+        "back": 1.0,
+        "left": 0.0,
+        "right": 0.3,
+        "jump": 1.0,
+        "sprint": 2.7,
+        "sneak": 0.0,
+        "drop": 0.0
+      },
+      "inventory_open_count": 0,
+      "hotbar_switch_count": 0,
+      "hotbar_slots_hit": {},
+      "camera": {
+        "active_pct": 14.3,
+        "pitch_delta_mean": -0.253,
+        "pitch_delta_abs_mean": 0.37,
+        "yaw_delta_abs_mean": 0.439
+      },
+      "pose": {
+        "displacement_xz": 4.26,
+        "displacement_y": 0.0,
+        "y_min_delta": 0.0,
+        "y_max_delta": 1.25,
+        "pitch_mean_deg": -71.7,
+        "pitch_steep_down_pct": 0.0,
+        "pitch_steep_up_pct": 92.7
+      },
+      "ssim_3s": {
+        "mean": 0.1365,
+        "max": 0.1882,
+        "stall_count_ge_096": 0
+      }
+    },
+    {
+      "trial_num": 2,
+      "trial_id": "wood_chop_down_tree",
+      "category": "wood",
+      "prompt": "chop down a tree",
+      "cfg_lambda": 6.0,
+      "biome": "forest",
+      "notes": "",
+      "ticks": 300,
+      "terminated_early": false,
+      "mean_hz": 37.03,
+      "inv_before": {},
+      "inv_after": {},
+      "inv_gained": {},
+      "inv_lost": {},
+      "buttons_pct": {
+        "attack": 97.0,
+        "use": 0.0,
+        "forward": 5.0,
+        "back": 0.0,
+        "left": 0.0,
+        "right": 0.0,
+        "jump": 0.0,
+        "sprint": 1.0,
+        "sneak": 0.0,
+        "drop": 0.0
+      },
+      "inventory_open_count": 0,
+      "hotbar_switch_count": 0,
+      "hotbar_slots_hit": {},
+      "camera": {
+        "active_pct": 3.3,
+        "pitch_delta_mean": -0.133,
+        "pitch_delta_abs_mean": 0.133,
+        "yaw_delta_abs_mean": 0.014
+      },
+      "pose": {
+        "displacement_xz": 4.07,
+        "displacement_y": 0.0,
+        "y_min_delta": 0.0,
+        "y_max_delta": 0.0,
+        "pitch_mean_deg": -24.9,
+        "pitch_steep_down_pct": 0.0,
+        "pitch_steep_up_pct": 0.0
+      },
+      "ssim_3s": {
+        "mean": 0.1995,
+        "max": 0.3228,
+        "stall_count_ge_096": 0
+      }
+    },
+    {
+      "trial_num": 3,
+      "trial_id": "wood_gather_wood",
+      "category": "wood",
+      "prompt": "gather wood",
+      "cfg_lambda": 6.0,
+      "biome": "forest",
+      "notes": "",
+      "ticks": 300,
+      "terminated_early": false,
+      "mean_hz": 33.93,
+      "inv_before": {},
+      "inv_after": {},
+      "inv_gained": {},
+      "inv_lost": {},
+      "buttons_pct": {
+        "attack": 92.3,
+        "use": 0.0,
+        "forward": 2.3,
+        "back": 0.0,
+        "left": 0.0,
+        "right": 0.0,
+        "jump": 0.0,
+        "sprint": 0.0,
+        "sneak": 0.0,
+        "drop": 0.0
+      },
+      "inventory_open_count": 0,
+      "hotbar_switch_count": 0,
+      "hotbar_slots_hit": {},
+      "camera": {
+        "active_pct": 2.3,
+        "pitch_delta_mean": -0.03,
+        "pitch_delta_abs_mean": 0.107,
+        "yaw_delta_abs_mean": 0.129
+      },
+      "pose": {
+        "displacement_xz": 0.99,
+        "displacement_y": 0.0,
+        "y_min_delta": 0.0,
+        "y_max_delta": 0.0,
+        "pitch_mean_deg": 10.1,
+        "pitch_steep_down_pct": 0.0,
+        "pitch_steep_up_pct": 0.0
+      },
+      "ssim_3s": {
+        "mean": 0.2217,
+        "max": 0.2834,
+        "stall_count_ge_096": 0
+      }
+    },
+    {
+      "trial_num": 4,
+      "trial_id": "dirt_get_cfg6",
+      "category": "dirt",
+      "prompt": "get dirt",
+      "cfg_lambda": 6.0,
+      "biome": "plains",
+      "notes": "",
+      "ticks": 300,
+      "terminated_early": false,
+      "mean_hz": 42.18,
+      "inv_before": {},
+      "inv_after": {},
+      "inv_gained": {},
+      "inv_lost": {},
+      "buttons_pct": {
+        "attack": 20.7,
+        "use": 0.0,
+        "forward": 3.7,
+        "back": 0.3,
+        "left": 2.0,
+        "right": 2.3,
+        "jump": 0.7,
+        "sprint": 0.0,
+        "sneak": 47.3,
+        "drop": 0.0
+      },
+      "inventory_open_count": 0,
+      "hotbar_switch_count": 90,
+      "hotbar_slots_hit": {
+        "2": 4,
+        "4": 31,
+        "5": 31,
+        "6": 22,
+        "7": 2
+      },
+      "camera": {
+        "active_pct": 10.0,
+        "pitch_delta_mean": 0.113,
+        "pitch_delta_abs_mean": 0.228,
+        "yaw_delta_abs_mean": 0.295
+      },
+      "pose": {
+        "displacement_xz": 0.56,
+        "displacement_y": 0.0,
+        "y_min_delta": 0.0,
+        "y_max_delta": 1.25,
+        "pitch_mean_deg": 40.6,
+        "pitch_steep_down_pct": 43.7,
+        "pitch_steep_up_pct": 0.0
+      },
+      "ssim_3s": {
+        "mean": 0.3054,
+        "max": 0.3805,
+        "stall_count_ge_096": 0
+      }
+    },
+    {
+      "trial_num": 5,
+      "trial_id": "dirt_get_cfg35",
+      "category": "dirt",
+      "prompt": "get dirt",
+      "cfg_lambda": 3.5,
+      "biome": "plains",
+      "notes": "",
+      "ticks": 300,
+      "terminated_early": false,
+      "mean_hz": 40.58,
+      "inv_before": {},
+      "inv_after": {
+        "dirt": 4
+      },
+      "inv_gained": {
+        "dirt": 4
+      },
+      "inv_lost": {},
+      "buttons_pct": {
+        "attack": 53.3,
+        "use": 0.0,
+        "forward": 33.0,
+        "back": 0.3,
+        "left": 6.3,
+        "right": 5.7,
+        "jump": 2.0,
+        "sprint": 16.7,
+        "sneak": 0.0,
+        "drop": 0.3
+      },
+      "inventory_open_count": 0,
+      "hotbar_switch_count": 0,
+      "hotbar_slots_hit": {},
+      "camera": {
+        "active_pct": 35.3,
+        "pitch_delta_mean": 0.163,
+        "pitch_delta_abs_mean": 0.575,
+        "yaw_delta_abs_mean": 1.875
+      },
+      "pose": {
+        "displacement_xz": 4.73,
+        "displacement_y": 0.0,
+        "y_min_delta": -1.0,
+        "y_max_delta": 0.25,
+        "pitch_mean_deg": 39.2,
+        "pitch_steep_down_pct": 40.7,
+        "pitch_steep_up_pct": 0.0
+      },
+      "ssim_3s": {
+        "mean": 0.347,
+        "max": 0.4895,
+        "stall_count_ge_096": 0
+      }
+    },
+    {
+      "trial_num": 6,
+      "trial_id": "dirt_collect_cfg6",
+      "category": "dirt",
+      "prompt": "collect dirt",
+      "cfg_lambda": 6.0,
+      "biome": "plains",
+      "notes": "",
+      "ticks": 300,
+      "terminated_early": false,
+      "mean_hz": 46.32,
+      "inv_before": {},
+      "inv_after": {},
+      "inv_gained": {},
+      "inv_lost": {},
+      "buttons_pct": {
+        "attack": 99.0,
+        "use": 0.0,
+        "forward": 0.7,
+        "back": 0.0,
+        "left": 3.0,
+        "right": 0.0,
+        "jump": 0.0,
+        "sprint": 0.0,
+        "sneak": 2.0,
+        "drop": 0.0
+      },
+      "inventory_open_count": 0,
+      "hotbar_switch_count": 0,
+      "hotbar_slots_hit": {},
+      "camera": {
+        "active_pct": 8.0,
+        "pitch_delta_mean": 0.288,
+        "pitch_delta_abs_mean": 0.288,
+        "yaw_delta_abs_mean": 0.287
+      },
+      "pose": {
+        "displacement_xz": 0.87,
+        "displacement_y": -0.46,
+        "y_min_delta": -0.46,
+        "y_max_delta": 0.0,
+        "pitch_mean_deg": 59.9,
+        "pitch_steep_down_pct": 98.3,
+        "pitch_steep_up_pct": 0.0
+      },
+      "ssim_3s": {
+        "mean": 0.2492,
+        "max": 0.3363,
+        "stall_count_ge_096": 0
+      }
+    },
+    {
+      "trial_num": 7,
+      "trial_id": "dirt_dig_dirt_cfg6",
+      "category": "dirt",
+      "prompt": "dig dirt",
+      "cfg_lambda": 6.0,
+      "biome": "plains",
+      "notes": "",
+      "ticks": 300,
+      "terminated_early": false,
+      "mean_hz": 42.19,
+      "inv_before": {},
+      "inv_after": {
+        "dirt": 1
+      },
+      "inv_gained": {
+        "dirt": 1
+      },
+      "inv_lost": {},
+      "buttons_pct": {
+        "attack": 93.0,
+        "use": 0.0,
+        "forward": 0.0,
+        "back": 2.0,
+        "left": 0.0,
+        "right": 0.0,
+        "jump": 0.0,
+        "sprint": 0.0,
+        "sneak": 0.0,
+        "drop": 0.0
+      },
+      "inventory_open_count": 0,
+      "hotbar_switch_count": 4,
+      "hotbar_slots_hit": {
+        "1": 1,
+        "2": 2,
+        "3": 1
+      },
+      "camera": {
+        "active_pct": 4.3,
+        "pitch_delta_mean": 0.228,
+        "pitch_delta_abs_mean": 0.236,
+        "yaw_delta_abs_mean": 0.243
+      },
+      "pose": {
+        "displacement_xz": 1.26,
+        "displacement_y": 0.0,
+        "y_min_delta": 0.0,
+        "y_max_delta": 0.0,
+        "pitch_mean_deg": 68.8,
+        "pitch_steep_down_pct": 98.7,
+        "pitch_steep_up_pct": 0.0
+      },
+      "ssim_3s": {
+        "mean": 0.2372,
+        "max": 0.2962,
+        "stall_count_ge_096": 0
+      }
+    },
+    {
+      "trial_num": 8,
+      "trial_id": "dirt_dig_hole",
+      "category": "dirt",
+      "prompt": "dig a hole",
+      "cfg_lambda": 6.0,
+      "biome": "plains",
+      "notes": "",
+      "ticks": 300,
+      "terminated_early": false,
+      "mean_hz": 46.19,
+      "inv_before": {},
+      "inv_after": {},
+      "inv_gained": {},
+      "inv_lost": {},
+      "buttons_pct": {
+        "attack": 48.3,
+        "use": 10.0,
+        "forward": 0.0,
+        "back": 2.3,
+        "left": 0.7,
+        "right": 0.7,
+        "jump": 49.7,
+        "sprint": 0.0,
+        "sneak": 26.7,
+        "drop": 0.0
+      },
+      "inventory_open_count": 0,
+      "hotbar_switch_count": 12,
+      "hotbar_slots_hit": {
+        "1": 7,
+        "2": 5
+      },
+      "camera": {
+        "active_pct": 12.7,
+        "pitch_delta_mean": 0.32,
+        "pitch_delta_abs_mean": 0.428,
+        "yaw_delta_abs_mean": 0.63
+      },
+      "pose": {
+        "displacement_xz": 0.4,
+        "displacement_y": 1.02,
+        "y_min_delta": -2.0,
+        "y_max_delta": 1.25,
+        "pitch_mean_deg": 77.9,
+        "pitch_steep_down_pct": 98.3,
+        "pitch_steep_up_pct": 0.0
+      },
+      "ssim_3s": {
+        "mean": 0.2583,
+        "max": 0.3982,
+        "stall_count_ge_096": 0
+      }
+    },
+    {
+      "trial_num": 9,
+      "trial_id": "dirt_dig_down",
+      "category": "dirt",
+      "prompt": "dig down",
+      "cfg_lambda": 6.0,
+      "biome": "plains",
+      "notes": "",
+      "ticks": 300,
+      "terminated_early": false,
+      "mean_hz": 35.51,
+      "inv_before": {},
+      "inv_after": {
+        "dirt": 1
+      },
+      "inv_gained": {
+        "dirt": 1
+      },
+      "inv_lost": {},
+      "buttons_pct": {
+        "attack": 56.3,
+        "use": 0.0,
+        "forward": 0.0,
+        "back": 1.0,
+        "left": 1.0,
+        "right": 0.0,
+        "jump": 0.0,
+        "sprint": 0.0,
+        "sneak": 44.3,
+        "drop": 0.0
+      },
+      "inventory_open_count": 0,
+      "hotbar_switch_count": 1,
+      "hotbar_slots_hit": {
+        "1": 1
+      },
+      "camera": {
+        "active_pct": 8.7,
+        "pitch_delta_mean": 0.285,
+        "pitch_delta_abs_mean": 0.313,
+        "yaw_delta_abs_mean": 0.33
+      },
+      "pose": {
+        "displacement_xz": 1.2,
+        "displacement_y": 0.0,
+        "y_min_delta": 0.0,
+        "y_max_delta": 0.0,
+        "pitch_mean_deg": 84.3,
+        "pitch_steep_down_pct": 98.7,
+        "pitch_steep_up_pct": 0.0
+      },
+      "ssim_3s": {
+        "mean": 0.2838,
+        "max": 0.3605,
+        "stall_count_ge_096": 0
+      }
+    },
+    {
+      "trial_num": 10,
+      "trial_id": "stone_mine_bare",
+      "category": "stone",
+      "prompt": "mine stone",
+      "cfg_lambda": 6.0,
+      "biome": "mountains",
+      "notes": "",
+      "ticks": 300,
+      "terminated_early": false,
+      "mean_hz": 45.17,
+      "inv_before": {},
+      "inv_after": {
+        "wheat_seeds": 1,
+        "dirt": 1
+      },
+      "inv_gained": {
+        "dirt": 1,
+        "wheat_seeds": 1
+      },
+      "inv_lost": {},
+      "buttons_pct": {
+        "attack": 98.3,
+        "use": 0.0,
+        "forward": 0.0,
+        "back": 0.0,
+        "left": 0.0,
+        "right": 0.0,
+        "jump": 0.0,
+        "sprint": 0.0,
+        "sneak": 0.0,
+        "drop": 0.0
+      },
+      "inventory_open_count": 0,
+      "hotbar_switch_count": 0,
+      "hotbar_slots_hit": {},
+      "camera": {
+        "active_pct": 1.3,
+        "pitch_delta_mean": 0.119,
+        "pitch_delta_abs_mean": 0.119,
+        "yaw_delta_abs_mean": 0.018
+      },
+      "pose": {
+        "displacement_xz": 0.0,
+        "displacement_y": 0.0,
+        "y_min_delta": 0.0,
+        "y_max_delta": 0.0,
+        "pitch_mean_deg": 6.2,
+        "pitch_steep_down_pct": 0.0,
+        "pitch_steep_up_pct": 0.0
+      },
+      "ssim_3s": {
+        "mean": 0.4028,
+        "max": 0.5091,
+        "stall_count_ge_096": 0
+      }
+    },
+    {
+      "trial_num": 11,
+      "trial_id": "stone_mine_pickaxe",
+      "category": "stone",
+      "prompt": "mine stone",
+      "cfg_lambda": 6.0,
+      "biome": "mountains",
+      "notes": "Seeded with wooden_pickaxe in hotbar slot 1",
+      "ticks": 300,
+      "terminated_early": false,
+      "mean_hz": 37.05,
+      "inv_before": {
+        "wooden_pickaxe": 1
+      },
+      "inv_after": {
+        "wooden_pickaxe": 1,
+        "dirt": 7,
+        "cobblestone": 1
+      },
+      "inv_gained": {
+        "cobblestone": 1,
+        "dirt": 7
+      },
+      "inv_lost": {},
+      "buttons_pct": {
+        "attack": 87.3,
+        "use": 0.0,
+        "forward": 10.0,
+        "back": 0.0,
+        "left": 1.3,
+        "right": 0.0,
+        "jump": 0.0,
+        "sprint": 1.7,
+        "sneak": 0.0,
+        "drop": 0.0
+      },
+      "inventory_open_count": 0,
+      "hotbar_switch_count": 0,
+      "hotbar_slots_hit": {},
+      "camera": {
+        "active_pct": 4.0,
+        "pitch_delta_mean": 0.282,
+        "pitch_delta_abs_mean": 0.282,
+        "yaw_delta_abs_mean": 0.236
+      },
+      "pose": {
+        "displacement_xz": 7.24,
+        "displacement_y": -4.0,
+        "y_min_delta": -4.0,
+        "y_max_delta": 0.0,
+        "pitch_mean_deg": 63.0,
+        "pitch_steep_down_pct": 98.0,
+        "pitch_steep_up_pct": 0.0
+      },
+      "ssim_3s": {
+        "mean": 0.2632,
+        "max": 0.3886,
+        "stall_count_ge_096": 0
+      }
+    },
+    {
+      "trial_num": 12,
+      "trial_id": "move_explore",
+      "category": "movement",
+      "prompt": "explore",
+      "cfg_lambda": 6.0,
+      "biome": "forest",
+      "notes": "",
+      "ticks": 300,
+      "terminated_early": false,
+      "mean_hz": 34.85,
+      "inv_before": {},
+      "inv_after": {},
+      "inv_gained": {},
+      "inv_lost": {},
+      "buttons_pct": {
+        "attack": 0.0,
+        "use": 0.0,
+        "forward": 0.0,
+        "back": 0.0,
+        "left": 0.0,
+        "right": 0.0,
+        "jump": 0.0,
+        "sprint": 0.0,
+        "sneak": 0.3,
+        "drop": 0.0
+      },
+      "inventory_open_count": 0,
+      "hotbar_switch_count": 0,
+      "hotbar_slots_hit": {},
+      "camera": {
+        "active_pct": 99.7,
+        "pitch_delta_mean": -0.004,
+        "pitch_delta_abs_mean": 0.012,
+        "yaw_delta_abs_mean": 2.024
+      },
+      "pose": {
+        "displacement_xz": 0.0,
+        "displacement_y": 0.0,
+        "y_min_delta": 0.0,
+        "y_max_delta": 0.0,
+        "pitch_mean_deg": -1.2,
+        "pitch_steep_down_pct": 0.0,
+        "pitch_steep_up_pct": 0.0
+      },
+      "ssim_3s": {
+        "mean": 0.2272,
+        "max": 0.3374,
+        "stall_count_ge_096": 0
+      }
+    },
+    {
+      "trial_num": 13,
+      "trial_id": "move_walk_forward",
+      "category": "movement",
+      "prompt": "walk forward",
+      "cfg_lambda": 6.0,
+      "biome": "plains",
+      "notes": "",
+      "ticks": 300,
+      "terminated_early": false,
+      "mean_hz": 40.45,
+      "inv_before": {},
+      "inv_after": {},
+      "inv_gained": {},
+      "inv_lost": {},
+      "buttons_pct": {
+        "attack": 0.0,
+        "use": 0.0,
+        "forward": 0.0,
+        "back": 0.0,
+        "left": 0.0,
+        "right": 0.0,
+        "jump": 0.0,
+        "sprint": 0.0,
+        "sneak": 0.0,
+        "drop": 0.0
+      },
+      "inventory_open_count": 0,
+      "hotbar_switch_count": 0,
+      "hotbar_slots_hit": {},
+      "camera": {
+        "active_pct": 99.7,
+        "pitch_delta_mean": -0.004,
+        "pitch_delta_abs_mean": 0.004,
+        "yaw_delta_abs_mean": 0.696
+      },
+      "pose": {
+        "displacement_xz": 0.0,
+        "displacement_y": 0.0,
+        "y_min_delta": 0.0,
+        "y_max_delta": 0.0,
+        "pitch_mean_deg": -0.8,
+        "pitch_steep_down_pct": 0.0,
+        "pitch_steep_up_pct": 0.0
+      },
+      "ssim_3s": {
+        "mean": 0.4698,
+        "max": 0.5459,
+        "stall_count_ge_096": 0
+      }
+    },
+    {
+      "trial_num": 14,
+      "trial_id": "move_look_around",
+      "category": "movement",
+      "prompt": "look around",
+      "cfg_lambda": 6.0,
+      "biome": "forest",
+      "notes": "",
+      "ticks": 300,
+      "terminated_early": false,
+      "mean_hz": 36.44,
+      "inv_before": {},
+      "inv_after": {},
+      "inv_gained": {},
+      "inv_lost": {},
+      "buttons_pct": {
+        "attack": 100.0,
+        "use": 0.0,
+        "forward": 0.0,
+        "back": 0.0,
+        "left": 0.0,
+        "right": 0.0,
+        "jump": 0.0,
+        "sprint": 0.0,
+        "sneak": 0.0,
+        "drop": 0.0
+      },
+      "inventory_open_count": 0,
+      "hotbar_switch_count": 0,
+      "hotbar_slots_hit": {},
+      "camera": {
+        "active_pct": 0.0,
+        "pitch_delta_mean": 0.0,
+        "pitch_delta_abs_mean": 0.0,
+        "yaw_delta_abs_mean": 0.0
+      },
+      "pose": {
+        "displacement_xz": 0.0,
+        "displacement_y": 0.0,
+        "y_min_delta": 0.0,
+        "y_max_delta": 0.0,
+        "pitch_mean_deg": 0.0,
+        "pitch_steep_down_pct": 0.0,
+        "pitch_steep_up_pct": 0.0
+      },
+      "ssim_3s": {
+        "mean": 0.4579,
+        "max": 0.5005,
+        "stall_count_ge_096": 0
+      }
+    },
+    {
+      "trial_num": 15,
+      "trial_id": "move_climb_up",
+      "category": "movement",
+      "prompt": "climb up",
+      "cfg_lambda": 6.0,
+      "biome": "mountains",
+      "notes": "",
+      "ticks": 300,
+      "terminated_early": false,
+      "mean_hz": 42.67,
+      "inv_before": {},
+      "inv_after": {},
+      "inv_gained": {},
+      "inv_lost": {},
+      "buttons_pct": {
+        "attack": 0.0,
+        "use": 0.0,
+        "forward": 73.3,
+        "back": 5.0,
+        "left": 12.0,
+        "right": 2.3,
+        "jump": 47.3,
+        "sprint": 42.3,
+        "sneak": 4.0,
+        "drop": 0.0
+      },
+      "inventory_open_count": 0,
+      "hotbar_switch_count": 0,
+      "hotbar_slots_hit": {},
+      "camera": {
+        "active_pct": 29.7,
+        "pitch_delta_mean": -0.365,
+        "pitch_delta_abs_mean": 1.651,
+        "yaw_delta_abs_mean": 0.759
+      },
+      "pose": {
+        "displacement_xz": 40.97,
+        "displacement_y": -17.0,
+        "y_min_delta": -18.0,
+        "y_max_delta": 8.25,
+        "pitch_mean_deg": -12.1,
+        "pitch_steep_down_pct": 8.7,
+        "pitch_steep_up_pct": 24.7
+      },
+      "ssim_3s": {
+        "mean": 0.3547,
+        "max": 0.6126,
+        "stall_count_ge_096": 0
+      }
+    },
+    {
+      "trial_num": 16,
+      "trial_id": "move_swim",
+      "category": "movement",
+      "prompt": "swim",
+      "cfg_lambda": 6.0,
+      "biome": "river",
+      "notes": "",
+      "ticks": 300,
+      "terminated_early": false,
+      "mean_hz": 35.57,
+      "inv_before": {},
+      "inv_after": {},
+      "inv_gained": {},
+      "inv_lost": {},
+      "buttons_pct": {
+        "attack": 2.3,
+        "use": 0.0,
+        "forward": 68.0,
+        "back": 0.0,
+        "left": 17.7,
+        "right": 2.3,
+        "jump": 26.0,
+        "sprint": 85.3,
+        "sneak": 0.0,
+        "drop": 0.0
+      },
+      "inventory_open_count": 0,
+      "hotbar_switch_count": 0,
+      "hotbar_slots_hit": {},
+      "camera": {
+        "active_pct": 14.3,
+        "pitch_delta_mean": -0.265,
+        "pitch_delta_abs_mean": 0.722,
+        "yaw_delta_abs_mean": 0.677
+      },
+      "pose": {
+        "displacement_xz": 26.7,
+        "displacement_y": -0.82,
+        "y_min_delta": -2.0,
+        "y_max_delta": 2.25,
+        "pitch_mean_deg": -60.4,
+        "pitch_steep_down_pct": 6.7,
+        "pitch_steep_up_pct": 81.0
+      },
+      "ssim_3s": {
+        "mean": 0.2289,
+        "max": 0.3787,
+        "stall_count_ge_096": 0
+      }
+    },
+    {
+      "trial_num": 17,
+      "trial_id": "build_dirt_tower",
+      "category": "building",
+      "prompt": "build a dirt tower",
+      "cfg_lambda": 6.0,
+      "biome": "plains",
+      "notes": "Seeded with 32 dirt in hotbar slot 1",
+      "ticks": 300,
+      "terminated_early": false,
+      "mean_hz": 40.06,
+      "inv_before": {
+        "dirt": 32
+      },
+      "inv_after": {
+        "dirt": 32
+      },
+      "inv_gained": {},
+      "inv_lost": {},
+      "buttons_pct": {
+        "attack": 15.3,
+        "use": 1.0,
+        "forward": 59.7,
+        "back": 5.3,
+        "left": 40.0,
+        "right": 4.0,
+        "jump": 17.0,
+        "sprint": 35.3,
+        "sneak": 0.0,
+        "drop": 0.0
+      },
+      "inventory_open_count": 0,
+      "hotbar_switch_count": 15,
+      "hotbar_slots_hit": {
+        "1": 5,
+        "2": 7,
+        "3": 3
+      },
+      "camera": {
+        "active_pct": 43.3,
+        "pitch_delta_mean": 0.397,
+        "pitch_delta_abs_mean": 0.589,
+        "yaw_delta_abs_mean": 0.755
+      },
+      "pose": {
+        "displacement_xz": 21.75,
+        "displacement_y": 6.0,
+        "y_min_delta": -0.77,
+        "y_max_delta": 7.25,
+        "pitch_mean_deg": -3.5,
+        "pitch_steep_down_pct": 6.0,
+        "pitch_steep_up_pct": 0.0
+      },
+      "ssim_3s": {
+        "mean": 0.2656,
+        "max": 0.4382,
+        "stall_count_ge_096": 0
+      }
+    },
+    {
+      "trial_num": 18,
+      "trial_id": "build_place_dirt",
+      "category": "building",
+      "prompt": "place dirt blocks",
+      "cfg_lambda": 6.0,
+      "biome": "plains",
+      "notes": "Seeded with 32 dirt in hotbar slot 1",
+      "ticks": 300,
+      "terminated_early": false,
+      "mean_hz": 41.01,
+      "inv_before": {
+        "dirt": 32
+      },
+      "inv_after": {
+        "dirt": 29
+      },
+      "inv_gained": {},
+      "inv_lost": {
+        "dirt": 3
+      },
+      "buttons_pct": {
+        "attack": 3.3,
+        "use": 9.0,
+        "forward": 8.3,
+        "back": 3.7,
+        "left": 7.3,
+        "right": 16.0,
+        "jump": 0.0,
+        "sprint": 0.0,
+        "sneak": 90.7,
+        "drop": 0.0
+      },
+      "inventory_open_count": 0,
+      "hotbar_switch_count": 5,
+      "hotbar_slots_hit": {
+        "1": 3,
+        "2": 2
+      },
+      "camera": {
+        "active_pct": 9.3,
+        "pitch_delta_mean": 0.083,
+        "pitch_delta_abs_mean": 0.271,
+        "yaw_delta_abs_mean": 0.633
+      },
+      "pose": {
+        "displacement_xz": 1.42,
+        "displacement_y": 0.0,
+        "y_min_delta": 0.0,
+        "y_max_delta": 0.0,
+        "pitch_mean_deg": 24.3,
+        "pitch_steep_down_pct": 2.3,
+        "pitch_steep_up_pct": 0.0
+      },
+      "ssim_3s": {
+        "mean": 0.241,
+        "max": 0.3305,
+        "stall_count_ge_096": 0
+      }
+    },
+    {
+      "trial_num": 19,
+      "trial_id": "other_kill_sheep",
+      "category": "other",
+      "prompt": "kill sheep",
+      "cfg_lambda": 6.0,
+      "biome": "plains",
+      "notes": "Plains + 2 summoned sheep nearby (~3-4 blocks away)",
+      "ticks": 300,
+      "terminated_early": false,
+      "mean_hz": 37.97,
+      "inv_before": {},
+      "inv_after": {
+        "pink_tulip": 2,
+        "lilac": 2
+      },
+      "inv_gained": {
+        "lilac": 2,
+        "pink_tulip": 2
+      },
+      "inv_lost": {},
+      "buttons_pct": {
+        "attack": 29.3,
+        "use": 0.0,
+        "forward": 56.0,
+        "back": 1.7,
+        "left": 9.3,
+        "right": 10.7,
+        "jump": 0.0,
+        "sprint": 54.7,
+        "sneak": 0.0,
+        "drop": 0.0
+      },
+      "inventory_open_count": 0,
+      "hotbar_switch_count": 0,
+      "hotbar_slots_hit": {},
+      "camera": {
+        "active_pct": 55.3,
+        "pitch_delta_mean": 0.059,
+        "pitch_delta_abs_mean": 0.733,
+        "yaw_delta_abs_mean": 2.128
+      },
+      "pose": {
+        "displacement_xz": 29.44,
+        "displacement_y": -1.94,
+        "y_min_delta": -1.94,
+        "y_max_delta": 0.0,
+        "pitch_mean_deg": 25.0,
+        "pitch_steep_down_pct": 0.0,
+        "pitch_steep_up_pct": 0.0
+      },
+      "ssim_3s": {
+        "mean": 0.2049,
+        "max": 0.2993,
+        "stall_count_ge_096": 0
+      }
+    },
+    {
+      "trial_num": 20,
+      "trial_id": "other_break_flowers",
+      "category": "other",
+      "prompt": "break flowers",
+      "cfg_lambda": 6.0,
+      "biome": "flower_forest",
+      "notes": "",
+      "ticks": 300,
+      "terminated_early": false,
+      "mean_hz": 41.65,
+      "inv_before": {},
+      "inv_after": {
+        "dirt": 1
+      },
+      "inv_gained": {
+        "dirt": 1
+      },
+      "inv_lost": {},
+      "buttons_pct": {
+        "attack": 21.7,
+        "use": 0.0,
+        "forward": 83.7,
+        "back": 0.0,
+        "left": 1.0,
+        "right": 60.3,
+        "jump": 62.7,
+        "sprint": 44.3,
+        "sneak": 0.0,
+        "drop": 0.0
+      },
+      "inventory_open_count": 0,
+      "hotbar_switch_count": 0,
+      "hotbar_slots_hit": {},
+      "camera": {
+        "active_pct": 6.0,
+        "pitch_delta_mean": 0.1,
+        "pitch_delta_abs_mean": 0.166,
+        "yaw_delta_abs_mean": 0.276
+      },
+      "pose": {
+        "displacement_xz": 29.02,
+        "displacement_y": -0.76,
+        "y_min_delta": -1.01,
+        "y_max_delta": 0.17,
+        "pitch_mean_deg": 31.0,
+        "pitch_steep_down_pct": 0.0,
+        "pitch_steep_up_pct": 0.0
+      },
+      "ssim_3s": {
+        "mean": 0.2851,
+        "max": 0.4068,
+        "stall_count_ge_096": 0
+      }
+    }
+  ]
+}
