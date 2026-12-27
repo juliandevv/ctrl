@@ -1,0 +1,272 @@
+{
+  "experiment": "m5e_s3_s2_dual_s1_dialogue_sprint",
+  "date": "2026-12-27",
+  "machine": "ada",
+  "config": "configs/openha_dual_s1.toml",
+  "drive_videos": {
+    "m5e_r4_stone_kit_forest_s42_hud.mp4": "https://drive.google.com/open?id=1MU86eqxa0jcuEwl766qHecHFb2zvxxAE",
+    "m5d_dual_s1_stone_forest_s42_hud.mp4": "https://drive.google.com/open?id=18F3hTT32T_t_8l8yC7t7uMZy1sWULxcj"
+  },
+  "runs": [
+    {
+      "name": "m5e_r1_eh_s101",
+      "git_sha": "c516fa2",
+      "goal_completed": false,
+      "ticks": 3600,
+      "mean_hz": 23.07,
+      "peak_vram_mb": 8640,
+      "s2_calls": 76,
+      "s2_ms": 752.9,
+      "s3_calls": 8,
+      "tool_calls": 0,
+      "attack_pct": 26.72,
+      "s1_switches": {
+        "rocket": 61,
+        "motion": 18
+      },
+      "final_inventory": "dirt: 3",
+      "ego_ticks": 0,
+      "paused_ticks": 0
+    },
+    {
+      "name": "m5e_r1_forest_s42",
+      "git_sha": "c516fa2",
+      "goal_completed": false,
+      "ticks": 3600,
+      "mean_hz": 21.59,
+      "peak_vram_mb": 8638,
+      "s2_calls": 79,
+      "s2_ms": 711.2,
+      "s3_calls": 10,
+      "tool_calls": 7,
+      "attack_pct": 24.17,
+      "s1_switches": {
+        "rocket": 59,
+        "motion": 19
+      },
+      "final_inventory": "dirt: 11, oak_planks: 3, stick: 2, crafting_table: 1, wheat_seeds: 1, wooden_pickaxe: 1",
+      "ego_ticks": 0,
+      "paused_ticks": 0
+    },
+    {
+      "name": "m5e_r2_forest_s101",
+      "git_sha": "378d5ab",
+      "goal_completed": false,
+      "ticks": 3600,
+      "mean_hz": 22.87,
+      "peak_vram_mb": 8612,
+      "s2_calls": 57,
+      "s2_ms": 809.4,
+      "s3_calls": 10,
+      "tool_calls": 13,
+      "attack_pct": 51.89,
+      "s1_switches": {
+        "rocket": 49,
+        "motion": 4
+      },
+      "final_inventory": "dirt: 14, stick: 4, oak_planks: 2, crafting_table: 1",
+      "ego_ticks": 0,
+      "paused_ticks": 0
+    },
+    {
+      "name": "m5e_r2_forest_s42",
+      "git_sha": "378d5ab",
+      "goal_completed": false,
+      "ticks": 3600,
+      "mean_hz": 24.33,
+      "peak_vram_mb": 8616,
+      "s2_calls": 54,
+      "s2_ms": 796.1,
+      "s3_calls": 8,
+      "tool_calls": 0,
+      "attack_pct": 30.19,
+      "s1_switches": {
+        "motion": 8,
+        "rocket": 49
+      },
+      "final_inventory": "dirt: 27, wheat_seeds: 1, oak_log: 1",
+      "ego_ticks": 0,
+      "paused_ticks": 0
+    },
+    {
+      "name": "m5e_r3_forest_s101",
+      "git_sha": "cc1462e",
+      "goal_completed": false,
+      "ticks": 3600,
+      "mean_hz": 21.34,
+      "peak_vram_mb": 8614,
+      "s2_calls": 61,
+      "s2_ms": 768.4,
+      "s3_calls": 9,
+      "tool_calls": 0,
+      "attack_pct": 22.33,
+      "s1_switches": {
+        "rocket": 54,
+        "motion": 8
+      },
+      "final_inventory": "dirt: 6, birch_log: 1",
+      "ego_ticks": 0,
+      "paused_ticks": 0
+    },
+    {
+      "name": "m5e_r3_forest_s42",
+      "git_sha": "cc1462e",
+      "goal_completed": true,
+      "ticks": 2824,
+      "mean_hz": 23.39,
+      "peak_vram_mb": 8612,
+      "s2_calls": 45,
+      "s2_ms": 776.4,
+      "s3_calls": 13,
+      "tool_calls": 13,
+      "attack_pct": 47.88,
+      "s1_switches": {
+        "rocket": 39,
+        "motion": 6
+      },
+      "final_inventory": "dirt: 19, cobblestone: 7, stick: 4, crafting_table: 1, oak_planks: 1, stone_pickaxe: 1, wooden_pickaxe: 1",
+      "ego_ticks": 0,
+      "paused_ticks": 0
+    },
+    {
+      "name": "m5e_r3_forest_s7",
+      "git_sha": "cc1462e",
+      "goal_completed": false,
+      "ticks": 3600,
+      "mean_hz": 21.06,
+      "peak_vram_mb": 8610,
+      "s2_calls": 64,
+      "s2_ms": 773.2,
+      "s3_calls": 9,
+      "tool_calls": 0,
+      "attack_pct": 20.58,
+      "s1_switches": {
+        "rocket": 58,
+        "motion": 6
+      },
+      "final_inventory": "dirt: 5, oak_log: 2",
+      "ego_ticks": 0,
+      "paused_ticks": 0
+    },
+    {
+      "name": "m5e_r4_forest_s101",
+      "git_sha": "f3fcb10",
+      "goal_completed": true,
+      "ticks": 2471,
+      "mean_hz": 22.18,
+      "peak_vram_mb": 8610,
+      "s2_calls": 31,
+      "s2_ms": 879.0,
+      "s3_calls": 11,
+      "tool_calls": 9,
+      "attack_pct": 56.25,
+      "s1_switches": {
+        "rocket": 29,
+        "motion": 3
+      },
+      "final_inventory": "dirt: 6, gravel: 6, oak_planks: 3, crafting_table: 1, stone_pickaxe: 1, wooden_pickaxe: 1, birch_log: 1, flint: 1",
+      "ego_ticks": 0,
+      "paused_ticks": 0
+    },
+    {
+      "name": "m5e_r4_forest_s7",
+      "git_sha": "f3fcb10",
+      "goal_completed": false,
+      "ticks": 3600,
+      "mean_hz": 24.67,
+      "peak_vram_mb": 8634,
+      "s2_calls": 48,
+      "s2_ms": 806.5,
+      "s3_calls": 9,
+      "tool_calls": 7,
+      "attack_pct": 57.89,
+      "s1_switches": {
+        "rocket": 42,
+        "motion": 4
+      },
+      "final_inventory": "dirt: 12, stick: 4, poppy: 2, oak_planks: 2, crafting_table: 1",
+      "ego_ticks": 0,
+      "paused_ticks": 0
+    },
+    {
+      "name": "m5e_r4_stone_kit_forest_s42",
+      "git_sha": "f3fcb10",
+      "goal_completed": true,
+      "ticks": 2290,
+      "mean_hz": 22.25,
+      "peak_vram_mb": 8634,
+      "s2_calls": 38,
+      "s2_ms": 788.3,
+      "s3_calls": 16,
+      "tool_calls": 19,
+      "attack_pct": 64.06,
+      "s1_switches": {
+        "motion": 2,
+        "rocket": 33
+      },
+      "final_inventory": "oak_planks: 5, oak_log: 4, dirt: 4, stick: 3, cobblestone: 2, coal: 2, diorite: 2, crafting_table: 1, wooden_pickaxe: 1, stone_sword: 1, stone_pickaxe: 1, furnace: 1",
+      "ego_ticks": 0,
+      "paused_ticks": 0
+    },
+    {
+      "name": "m5e_r5_forest_s7",
+      "git_sha": "9117b8b",
+      "goal_completed": false,
+      "ticks": 3600,
+      "mean_hz": 21.33,
+      "peak_vram_mb": 8586,
+      "s2_calls": 61,
+      "s2_ms": 785.8,
+      "s3_calls": 10,
+      "tool_calls": 7,
+      "attack_pct": 38.39,
+      "s1_switches": {
+        "rocket": 53,
+        "motion": 8
+      },
+      "final_inventory": "oak_planks: 3, stick: 2, oak_log: 1, crafting_table: 1, wooden_pickaxe: 1",
+      "ego_ticks": 0,
+      "paused_ticks": 0
+    },
+    {
+      "name": "m5e_r6_forest_s2026",
+      "git_sha": "9117b8b",
+      "goal_completed": false,
+      "ticks": 3600,
+      "mean_hz": 23.21,
+      "peak_vram_mb": 8634,
+      "s2_calls": 70,
+      "s2_ms": 774.7,
+      "s3_calls": 9,
+      "tool_calls": 7,
+      "attack_pct": 61.92,
+      "s1_switches": {
+        "rocket": 54,
+        "motion": 6
+      },
+      "final_inventory": "birch_sapling: 1",
+      "ego_ticks": 0,
+      "paused_ticks": 0
+    },
+    {
+      "name": "m5e_r6_forest_s99",
+      "git_sha": "9117b8b",
+      "goal_completed": true,
+      "ticks": 1435,
+      "mean_hz": 21.03,
+      "peak_vram_mb": 8586,
+      "s2_calls": 20,
+      "s2_ms": 836.2,
+      "s3_calls": 10,
+      "tool_calls": 9,
+      "attack_pct": 58.75,
+      "s1_switches": {
+        "rocket": 18,
+        "motion": 2
+      },
+      "final_inventory": "dirt: 5, oak_planks: 3, dark_oak_log: 2, cobblestone: 2, crafting_table: 1, stone_pickaxe: 1, wooden_pickaxe: 1",
+      "ego_ticks": 0,
+      "paused_ticks": 0
+    }
+  ]
+}

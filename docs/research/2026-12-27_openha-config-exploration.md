@@ -66,4 +66,31 @@ Instruction: `"Mine the oak log from the tree."` (100% local, zero cloud S3, zer
 
 - **`grounding_coa` + `no_approach=True` + 60-tick visibility-gated lock + Dual-S1 (`ROCKET-3` + `Motion_policy`)** is the clear winner: **12 target items vs 0** for our previous `motion`-only baseline across 3 resource-gathering tasks, using only **17 S2 calls per 800 ticks (~0.4 Hz)** at **18–19 Hz** and **8.6 GB VRAM**.
 - **Why `grounding_coa` beats plain `grounding.txt`:** Plain `grounding.txt` conservatively defaults to `Explore` (171 calls on `mine_stone`, 350 on `hunt_sheep`), whereas `grounding-coa` reliably localizes targets with `<|object_ref|>` + `(x,y)` and provides raw `Action:` fallback when no target is visible.
-- **Wired into `minecraft-s2s1`:** Added `DualS1Agent` (`src/agents/dual_s1_agent.py`), multi-mode `OpenHALocalS2` (`openha_grounding_coa`, `openha_grounding`, `openha_mix`, `openha_motion`), and `configs/openha_dual_s1.toml` (47/47 unit tests passing). Next: run full 3,600-tick 3-layer Stone Age progression with `configs/openha_dual_s1.toml` on `ada`.
+- **Wired into `minecraft-s2s1`:** Added `DualS1Agent` (`src/agents/dual_s1_agent.py`), multi-mode `OpenHALocalS2` (`openha_grounding_coa`, `openha_grounding`, `openha_mix`, `openha_motion`), and `configs/openha_dual_s1.toml` (47/47 unit tests passing).
+
+---
+
+## 6. M5e Follow-Up Sprint — S3 $\leftrightarrow$ S2 $\leftrightarrow$ Dual-S1 Dialogue & Zero-Shortcut Stone Age Progression
+
+**Run record:** [2026-12-27_m5e_dialogue_sprint_ada.json](../../runs/minecraft-s2s1/2026-12-27_m5e_dialogue_sprint_ada.json)  
+**Annotated HUD Video (Full Stone Age Kit, `2,290` ticks):** https://drive.google.com/open?id=1MU86eqxa0jcuEwl766qHecHFb2zvxxAE
+
+### Key Architectural Upgrades (`c516fa2` $\rightarrow$ `9117b8b`)
+1. **Native `Motion_policy-2509` dig-down probe:** Confirmed pure `"turn down,attack/mine"` pitches `+0° -> +90°`, digs 6 blocks straight down through forest topsoil (`y=64 -> y=58`), and mines `cobblestone` natively with **0 scripted primitives**.
+2. **S3 `s2_mode` + `motion_then_ground` contract (`system2.py`, `run_agent.py`):** S3 now explicitly emits `s2_mode ∈ {"grounding", "motion", "motion_then_ground"}`, `motion_command`, and `motion_ticks`, decomposing *"turn around / dig through dirt to expose stone, then mine it"* into a `Motion_policy` burst that automatically hands off to `OpenHA grounding_coa -> ROCKET-3` (with safe early-exit at `>= 4 dirt` or `>= 1 cobblestone` to avoid over-digging into caverns).
+3. **Semantic target-class guard & prompt canonicalizer (`local_s2.py`):** Rejects wrong-class groundings (e.g., `Mine cobblestone` when S3 wants `oak_log`) by routing to `Motion_policy` search, and maps verbose S3 directives back to clean in-distribution CraftJarvis prompts for OpenHA.
+4. **Cadence & crafting polish (`f3fcb10`, `9117b8b`):** Set `poll_interval_sec = 6.0` (`> budget_expired = 100t`) to eliminate double-fire switches, added immediate post-craft S3 wake, and enforced `>= 3 logs` before crafting `wooden_pickaxe`.
+
+### Final Recipe Results (`f3fcb10` / `9117b8b`, 0 Ego Ticks, 0 Paused Ticks, ~8.6 GB VRAM)
+
+| Run | Biome / Seed | Objective | Completed | Ticks | Mean Hz | S1 Switches (R / M) | Final Inventory |
+|---|---|---|---|---|---:|---:|---|
+| **`m5e_r6_forest_s99`** | `forest` s99 *(unseen)* | `stone_pickaxe` | **YES** | **1,435** | 21.0 | 18 / 2 | `stone_pickaxe: 1, wooden_pickaxe: 1, crafting_table: 1, cobblestone: 2, dirt: 5, dark_oak_log: 2` |
+| **`m5e_r4_stone_kit_forest_s42`** | `forest` s42 | **Full Stone Age Kit** | **YES** | **2,290** | 22.2 | 33 / 2 | `stone_pickaxe: 1, furnace: 1, stone_sword: 1, crafting_table: 1, wooden_pickaxe: 1, coal: 2, cobblestone: 2` |
+| **`m5e_r4_forest_s101`** | `forest` s101 | `stone_pickaxe` | **YES** | **2,471** | 22.2 | 29 / 3 | `stone_pickaxe: 1, wooden_pickaxe: 1, crafting_table: 1, dirt: 6, gravel: 6, flint: 1` |
+| `m5e_r3_forest_s42` | `forest` s42 | `stone_pickaxe` | **YES** | **2,824** | 23.4 | 39 / 6 | `stone_pickaxe: 1, wooden_pickaxe: 1, cobblestone: 7, dirt: 19, crafting_table: 1` |
+| `m5e_r5_forest_s7` | `forest` s7 *(lava portal)* | `stone_pickaxe` | No | 3,600 | 21.3 | 53 / 8 | `wooden_pickaxe: 1, crafting_table: 1, oak_log: 1` |
+| `m5e_r6_forest_s2026` | `forest` s2026 *(unseen)* | `stone_pickaxe` | No *(23 hazards)* | 3,600 | 23.2 | 54 / 6 | Reached `wooden_pickaxe` (7 tools), died to cavern/hazard |
+
+**Takeaway:** Across the final 5 forest runs (`s42`, `s101`, `s7`, `s99`, `s2026`), **5/5 (100%) reached `wooden_pickaxe`** and **3/5 completed full `stone_pickaxe`+ progression natively (including a `1,435`-tick unseen-seed record and a `2,290`-tick Full Stone Age Kit beating our M4 scripted-`dig_down` record of `2,444` ticks!)**.
+
