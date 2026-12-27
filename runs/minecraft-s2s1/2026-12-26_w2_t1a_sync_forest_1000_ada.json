@@ -1,0 +1,118 @@
+﻿{
+  "run_id": "rocket3_20261226T221655Z",
+  "timestamp_utc": "20261226T221655Z",
+  "backend": "rocket3",
+  "cache_goal_encoding": true,
+  "video_enabled": true,
+  "host": "AmandaLaptop",
+  "gpu": "NVIDIA RTX 3500 Ada Generation Laptop GPU",
+  "git_sha": "758df0c",
+  "config": "configs/rocket3.toml",
+  "goal": "Gather 6 oak wood logs quickly.",
+  "s2_model": "gemini-3.5-flash-lite",
+  "obs_size": [
+    224,
+    224
+  ],
+  "ticks_completed": 1000,
+  "mean_hz": 20.79,
+  "mean_tick_ms": 48.1,
+  "p95_tick_ms": 64.64,
+  "latency_breakdown_ms": {
+    "s1_act": {
+      "mean_ms": 9.98,
+      "p95_ms": 22.49,
+      "pct_of_tick": 20.8
+    },
+    "sim_step": {
+      "mean_ms": 32.77,
+      "p95_ms": 42.19,
+      "pct_of_tick": 68.1
+    },
+    "video_encode": {
+      "mean_ms": 3.81,
+      "p95_ms": 9.1,
+      "pct_of_tick": 7.9
+    },
+    "harness_and_misc": {
+      "mean_ms": 1.53,
+      "p95_ms": 0.3,
+      "pct_of_tick": 3.2
+    }
+  },
+  "peak_torch_vram_mb": 1114.5,
+  "peak_nvidia_smi_vram_mb": 1439,
+  "subtask_switches": 10,
+  "pointing_calls": 7,
+  "tool_calls": 0,
+  "handoff_triggers": {
+    "pose_stall": 3,
+    "budget_expired": 3,
+    "value_drop": 2,
+    "inventory_gain": 1,
+    "visibility_drop": 1
+  },
+  "masked_counts": {
+    "use": 0,
+    "hotbar": 2,
+    "inventory": 0,
+    "drop": 0
+  },
+  "aux_heads": {
+    "visibility_mean": 0.9479,
+    "visibility_min": 0.0336,
+    "visibility_max": 1.0,
+    "value_mean": 0.7024,
+    "value_min": -0.5977,
+    "value_max": 1.5859
+  },
+  "harness_recipe": {
+    "reset_mem_on_goal": true,
+    "pause_on_replan": true,
+    "soft_replan_no_pause": false,
+    "temperature": 1.0,
+    "top_p": null,
+    "deterministic": false,
+    "max_cam_deg": 12.0,
+    "cam_ema_alpha": 0.0,
+    "poll_interval_sec": 12.0,
+    "scan_explore": false,
+    "crafting_memory": true,
+    "ego_primitives": true,
+    "rich_s2": true,
+    "reproject_3d": true,
+    "reproject_hits": 4,
+    "reproject_misses": 0,
+    "paused_ticks": 282,
+    "ego_ticks": 163,
+    "scan_ticks": 0
+  },
+  "camera_stability": {
+    "yaw_abs_mean_deg": 0.62,
+    "yaw_abs_p95_deg": 5.81,
+    "yaw_abs_max_deg": 10.0,
+    "pitch_abs_mean_deg": 0.47,
+    "whips_ge20_deg": 0
+  },
+  "displacement": {
+    "net_xz_m": 6.5,
+    "total_path_m": 57.86
+  },
+  "final_inventory": "oak_log: 3",
+  "goal_completed": false,
+  "architecture": "2layer",
+  "s2_stats": {
+    "calls_total": 11,
+    "calls_ok": 11,
+    "calls_429": 0,
+    "calls_err": 0,
+    "input_tokens": 33060,
+    "output_tokens": 1626,
+    "mean_latency_ms": 1340.2,
+    "p95_latency_ms": 1466.9,
+    "last_error": null
+  },
+  "s3_stats": null,
+  "video_path": "outputs/rocket3/run_20261226T221655Z.mp4",
+  "events_path": "outputs/rocket3/run_20261226T221655Z_events.jsonl"
+}

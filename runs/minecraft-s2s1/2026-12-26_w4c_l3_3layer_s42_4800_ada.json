@@ -1,0 +1,131 @@
+﻿{
+  "run_id": "rocket3_20261226T234300Z",
+  "timestamp_utc": "20261226T234300Z",
+  "backend": "rocket3",
+  "cache_goal_encoding": true,
+  "video_enabled": true,
+  "host": "AmandaLaptop",
+  "gpu": "NVIDIA RTX 3500 Ada Generation Laptop GPU",
+  "git_sha": "ffd60cb",
+  "config": "configs/rocket3_3layer.toml",
+  "goal": "Survival Meal & Stone Tools: (1) Gather 4 wood logs, craft planks (x3), crafting_table, sticks, wooden_pickaxe, wooden_sword, and equip wooden_pickaxe; (2) mine 11+ cobblestone (use dig_down through dirt if needed) and craft stone_pickaxe and furnace; (3) equip wooden_sword, hunt a sheep for mutton, and smelt:cooked_mutton using your furnace.",
+  "s2_model": "gemini-3.5-flash-lite",
+  "obs_size": [
+    224,
+    224
+  ],
+  "ticks_completed": 4800,
+  "mean_hz": 17.94,
+  "mean_tick_ms": 55.73,
+  "p95_tick_ms": 73.38,
+  "latency_breakdown_ms": {
+    "s1_act": {
+      "mean_ms": 16.28,
+      "p95_ms": 27.77,
+      "pct_of_tick": 29.2
+    },
+    "sim_step": {
+      "mean_ms": 34.21,
+      "p95_ms": 46.16,
+      "pct_of_tick": 61.4
+    },
+    "video_encode": {
+      "mean_ms": 4.49,
+      "p95_ms": 9.39,
+      "pct_of_tick": 8.1
+    },
+    "harness_and_misc": {
+      "mean_ms": 0.75,
+      "p95_ms": 0.41,
+      "pct_of_tick": 1.3
+    }
+  },
+  "peak_torch_vram_mb": 1116.2,
+  "peak_nvidia_smi_vram_mb": 5650,
+  "subtask_switches": 47,
+  "pointing_calls": 47,
+  "tool_calls": 0,
+  "handoff_triggers": {
+    "budget_expired": 25,
+    "value_drop": 9,
+    "pose_stall": 14,
+    "visibility_lost": 2,
+    "visibility_drop": 3
+  },
+  "masked_counts": {
+    "use": 0,
+    "hotbar": 13,
+    "inventory": 1,
+    "drop": 1
+  },
+  "aux_heads": {
+    "visibility_mean": 0.7007,
+    "visibility_min": 0.003,
+    "visibility_max": 1.0,
+    "value_mean": 0.0482,
+    "value_min": -1.2031,
+    "value_max": 1.9297
+  },
+  "harness_recipe": {
+    "reset_mem_on_goal": true,
+    "pause_on_replan": true,
+    "soft_replan_no_pause": true,
+    "temperature": 1.0,
+    "top_p": null,
+    "deterministic": false,
+    "max_cam_deg": 12.0,
+    "cam_ema_alpha": 0.2,
+    "poll_interval_sec": 35.0,
+    "scan_explore": false,
+    "crafting_memory": true,
+    "ego_primitives": true,
+    "auto_unstick_on_stall": true,
+    "rich_s2": true,
+    "reproject_3d": true,
+    "reproject_hits": 28,
+    "reproject_misses": 10,
+    "paused_ticks": 77,
+    "ego_ticks": 420,
+    "reflex_ticks": 420,
+    "reflex_count": 14,
+    "scan_ticks": 0
+  },
+  "camera_stability": {
+    "yaw_abs_mean_deg": 2.16,
+    "yaw_abs_p95_deg": 9.83,
+    "yaw_abs_max_deg": 10.0,
+    "pitch_abs_mean_deg": 0.7,
+    "whips_ge20_deg": 0
+  },
+  "displacement": {
+    "net_xz_m": 69.89,
+    "total_path_m": 409.88
+  },
+  "final_inventory": "dirt: 4, birch_log: 1, oak_log: 1",
+  "goal_completed": false,
+  "architecture": "3layer",
+  "s2_stats": {
+    "calls_total": 47,
+    "calls_ok": 47,
+    "calls_429": 0,
+    "calls_err": 0,
+    "input_tokens": 28974,
+    "output_tokens": 1141,
+    "mean_latency_ms": 492.3,
+    "p95_latency_ms": 659.6,
+    "last_error": null
+  },
+  "s3_stats": {
+    "calls_total": 9,
+    "calls_ok": 9,
+    "calls_429": 0,
+    "calls_err": 0,
+    "input_tokens": 17336,
+    "output_tokens": 741,
+    "mean_latency_ms": 1208.7,
+    "p95_latency_ms": 1565.2,
+    "last_error": null
+  },
+  "video_path": "outputs/rocket3/run_20261226T234300Z.mp4",
+  "events_path": "outputs/rocket3/run_20261226T234300Z_events.jsonl"
+}

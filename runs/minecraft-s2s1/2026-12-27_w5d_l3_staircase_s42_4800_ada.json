@@ -1,0 +1,132 @@
+﻿{
+  "run_id": "rocket3_20261227T003300Z",
+  "timestamp_utc": "20261227T003300Z",
+  "backend": "rocket3",
+  "cache_goal_encoding": true,
+  "video_enabled": true,
+  "host": "AmandaLaptop",
+  "gpu": "NVIDIA RTX 3500 Ada Generation Laptop GPU",
+  "git_sha": "486de54",
+  "config": "configs/rocket3_3layer.toml",
+  "goal": "Survival Meal & Stone Tools: (1) Gather 4 wood logs, craft planks (x3), crafting_table, sticks, wooden_pickaxe, wooden_sword, and equip wooden_pickaxe; (2) mine 11+ cobblestone (use dig_down through dirt if needed) and craft stone_pickaxe and furnace; (3) use staircase_out to return to the surface, equip wooden_sword, hunt a sheep for mutton, and smelt:cooked_mutton using your furnace.",
+  "s2_model": "gemini-3.5-flash-lite",
+  "obs_size": [
+    224,
+    224
+  ],
+  "ticks_completed": 4800,
+  "mean_hz": 34.01,
+  "mean_tick_ms": 29.4,
+  "p95_tick_ms": 64.65,
+  "latency_breakdown_ms": {
+    "s1_act": {
+      "mean_ms": 5.83,
+      "p95_ms": 20.42,
+      "pct_of_tick": 19.8
+    },
+    "sim_step": {
+      "mean_ms": 18.71,
+      "p95_ms": 41.82,
+      "pct_of_tick": 63.6
+    },
+    "video_encode": {
+      "mean_ms": 3.99,
+      "p95_ms": 8.54,
+      "pct_of_tick": 13.6
+    },
+    "harness_and_misc": {
+      "mean_ms": 0.88,
+      "p95_ms": 0.44,
+      "pct_of_tick": 3.0
+    }
+  },
+  "peak_torch_vram_mb": 1115.0,
+  "peak_nvidia_smi_vram_mb": 5650,
+  "subtask_switches": 67,
+  "pointing_calls": 24,
+  "tool_calls": 18,
+  "handoff_triggers": {
+    "value_drop": 12,
+    "visibility_drop": 3,
+    "pose_stall": 2,
+    "budget_expired": 37,
+    "inventory_gain": 4
+  },
+  "masked_counts": {
+    "use": 1,
+    "hotbar": 9,
+    "inventory": 0,
+    "drop": 6
+  },
+  "aux_heads": {
+    "visibility_mean": 0.8771,
+    "visibility_min": 0.003,
+    "visibility_max": 1.0,
+    "value_mean": 0.3005,
+    "value_min": -0.9766,
+    "value_max": 1.4766
+  },
+  "harness_recipe": {
+    "reset_mem_on_goal": true,
+    "pause_on_replan": true,
+    "soft_replan_no_pause": true,
+    "temperature": 1.0,
+    "top_p": null,
+    "deterministic": false,
+    "max_cam_deg": 12.0,
+    "cam_ema_alpha": 0.2,
+    "poll_interval_sec": 35.0,
+    "scan_explore": false,
+    "crafting_memory": true,
+    "ego_primitives": true,
+    "include_dig_down": true,
+    "auto_unstick_on_stall": true,
+    "rich_s2": true,
+    "reproject_3d": true,
+    "reproject_hits": 15,
+    "reproject_misses": 1,
+    "paused_ticks": 178,
+    "ego_ticks": 3038,
+    "reflex_ticks": 61,
+    "reflex_count": 2,
+    "scan_ticks": 0
+  },
+  "camera_stability": {
+    "yaw_abs_mean_deg": 0.35,
+    "yaw_abs_p95_deg": 2.24,
+    "yaw_abs_max_deg": 10.0,
+    "pitch_abs_mean_deg": 0.84,
+    "whips_ge20_deg": 0
+  },
+  "displacement": {
+    "net_xz_m": 18.63,
+    "total_path_m": 65.27
+  },
+  "final_inventory": "stick: 7, dirt: 6, granite: 5, cobblestone: 3, crafting_table: 1, birch_log: 1, oak_planks: 1, wooden_pickaxe: 1, wooden_sword: 1, furnace: 1, stone_pickaxe: 1",
+  "goal_completed": false,
+  "architecture": "3layer",
+  "s2_stats": {
+    "calls_total": 70,
+    "calls_ok": 70,
+    "calls_429": 0,
+    "calls_err": 0,
+    "input_tokens": 52360,
+    "output_tokens": 1687,
+    "mean_latency_ms": 360.2,
+    "p95_latency_ms": 599.6,
+    "last_error": null
+  },
+  "s3_stats": {
+    "calls_total": 22,
+    "calls_ok": 22,
+    "calls_429": 0,
+    "calls_err": 0,
+    "input_tokens": 49044,
+    "output_tokens": 2024,
+    "mean_latency_ms": 1092.0,
+    "p95_latency_ms": 1209.7,
+    "last_error": null
+  },
+  "video_path": "outputs/rocket3/run_20261227T003300Z.mp4",
+  "events_path": "outputs/rocket3/run_20261227T003300Z_events.jsonl"
+}

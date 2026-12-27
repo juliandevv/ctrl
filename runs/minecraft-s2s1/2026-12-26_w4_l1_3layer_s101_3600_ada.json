@@ -1,0 +1,127 @@
+﻿{
+  "run_id": "rocket3_20261226T224930Z",
+  "timestamp_utc": "20261226T224930Z",
+  "backend": "rocket3",
+  "cache_goal_encoding": true,
+  "video_enabled": true,
+  "host": "AmandaLaptop",
+  "gpu": "NVIDIA RTX 3500 Ada Generation Laptop GPU",
+  "git_sha": "8abea76",
+  "config": "configs/rocket3_3layer.toml",
+  "goal": "Full stone pickaxe progression: (1) Gather 3-4 wood logs, (2) use fallback_command to craft:planks (x3), craft:sticks, craft:crafting_table, craft:wooden_pickaxe, and equip:wooden_pickaxe, (3) mine 3 stone blocks for cobblestone (dig down through dirt if needed), (4) craft:stone_pickaxe and equip:stone_pickaxe.",
+  "s2_model": "gemini-3.5-flash-lite",
+  "obs_size": [
+    224,
+    224
+  ],
+  "ticks_completed": 3600,
+  "mean_hz": 20.21,
+  "mean_tick_ms": 49.48,
+  "p95_tick_ms": 65.23,
+  "latency_breakdown_ms": {
+    "s1_act": {
+      "mean_ms": 14.46,
+      "p95_ms": 27.33,
+      "pct_of_tick": 29.2
+    },
+    "sim_step": {
+      "mean_ms": 29.59,
+      "p95_ms": 36.92,
+      "pct_of_tick": 59.8
+    },
+    "video_encode": {
+      "mean_ms": 4.4,
+      "p95_ms": 9.39,
+      "pct_of_tick": 8.9
+    },
+    "harness_and_misc": {
+      "mean_ms": 1.03,
+      "p95_ms": 0.39,
+      "pct_of_tick": 2.1
+    }
+  },
+  "peak_torch_vram_mb": 1116.2,
+  "peak_nvidia_smi_vram_mb": 5728,
+  "subtask_switches": 58,
+  "pointing_calls": 58,
+  "tool_calls": 0,
+  "handoff_triggers": {
+    "value_drop": 8,
+    "pose_stall": 41,
+    "hazard": 1,
+    "budget_expired": 3
+  },
+  "masked_counts": {
+    "use": 0,
+    "hotbar": 4,
+    "inventory": 2,
+    "drop": 8
+  },
+  "aux_heads": {
+    "visibility_mean": 0.8968,
+    "visibility_min": 0.0031,
+    "visibility_max": 1.0,
+    "value_mean": 0.4924,
+    "value_min": -0.9766,
+    "value_max": 1.7656
+  },
+  "harness_recipe": {
+    "reset_mem_on_goal": true,
+    "pause_on_replan": true,
+    "soft_replan_no_pause": true,
+    "temperature": 1.0,
+    "top_p": null,
+    "deterministic": false,
+    "max_cam_deg": 12.0,
+    "cam_ema_alpha": 0.25,
+    "poll_interval_sec": 35.0,
+    "scan_explore": false,
+    "crafting_memory": true,
+    "ego_primitives": true,
+    "rich_s2": true,
+    "reproject_3d": true,
+    "reproject_hits": 40,
+    "reproject_misses": 3,
+    "paused_ticks": 426,
+    "ego_ticks": 0,
+    "scan_ticks": 0
+  },
+  "camera_stability": {
+    "yaw_abs_mean_deg": 1.73,
+    "yaw_abs_p95_deg": 9.41,
+    "yaw_abs_max_deg": 10.0,
+    "pitch_abs_mean_deg": 0.52,
+    "whips_ge20_deg": 0
+  },
+  "displacement": {
+    "net_xz_m": 14.79,
+    "total_path_m": 93.16
+  },
+  "final_inventory": "empty",
+  "goal_completed": false,
+  "architecture": "3layer",
+  "s2_stats": {
+    "calls_total": 59,
+    "calls_ok": 59,
+    "calls_429": 0,
+    "calls_err": 0,
+    "input_tokens": 34298,
+    "output_tokens": 1280,
+    "mean_latency_ms": 363.6,
+    "p95_latency_ms": 597.8,
+    "last_error": null
+  },
+  "s3_stats": {
+    "calls_total": 6,
+    "calls_ok": 6,
+    "calls_429": 0,
+    "calls_err": 0,
+    "input_tokens": 11063,
+    "output_tokens": 532,
+    "mean_latency_ms": 1222.4,
+    "p95_latency_ms": 1402.4,
+    "last_error": null
+  },
+  "video_path": "outputs/rocket3/run_20261226T224930Z.mp4",
+  "events_path": "outputs/rocket3/run_20261226T224930Z_events.jsonl"
+}

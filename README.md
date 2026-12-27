@@ -27,7 +27,7 @@ project code. **Read only the row you need.**
 
 | Project | Focus | Target Machine | State |
 |---|---|---|---|
-| [minecraft-s2s1](projects/minecraft-s2s1.md) | Portable HiSTEVE-style harness + async VLM (System 2) + ROCKET-3 / STEVE-1 (System 1) | `ada` (WSL2, RTX 3500 Ada) | M3b verified (`ROCKET-3` + SAM-2.1-tiny + placed-table gating, `22–28 Hz`, `1.4 GB` VRAM) |
+| [minecraft-s2s1](projects/minecraft-s2s1.md) | Portable HiSTEVE-style 3-layer harness (Cloud S3 + Local S2 Qwen3-VL-4B + ROCKET-3 S1) | `ada` (WSL2, RTX 3500 Ada) | M4 verified (3-layer S3+S2+S1: `22–50 Hz`, `274–437 ms` S2, `5.7 GB` VRAM, `6.1×` fewer cloud tokens) |
 | [ag-greenhouse-capstone](projects/ag-greenhouse-capstone/README.md) | Winter greenhouse manipulator: 3DGS Real2Sim2Real + VLA | `office` (5070 Ti) + cloud GPU | scoped (pre-Fall prep) |
 
 ## Research
@@ -42,3 +42,5 @@ Dated background notes and source references. Open only when checking details or
 | STEVE-1 behavioral breadth (20 pure-S1 trials, CFG/phrasing quirks, S2<->S1 wiring) | [STEVE-1 breadth](docs/research/2026-12-26_steve1-behavior-breadth.md) |
 | HiSTEVE 1.0 & CraftJarvis VLA survey + robotics-aligned replacement plan | [Minecraft VLA survey](docs/research/2026-12-26_minecraft-vla-action-agent-survey.md) |
 | ROCKET-3 + HiSTEVE harness profiling, ablations, 3D re-projection & placed-table gating | [ROCKET-3 ablation](docs/research/2026-12-26_rocket3-harness-ablation.md) |
+| Local tactical S2 VLM & inference engine benchmark on `ada` (`llama.cpp` vs `vLLM`, Qwen2.5/3-VL) | [local S2 benchmark](docs/research/2026-12-26_local-s2-vlm-benchmark.md) |
+| Overnight S3+S2+S1 research sprint: 3-layer architecture, multi-seed benchmarks, ablations & generalization | [S3+S2+S1 overnight report](docs/research/2026-12-27_minecraft-s1s2s3-overnight-report.md) |

@@ -1,0 +1,115 @@
+﻿{
+  "run_id": "rocket3_20261226T223919Z",
+  "timestamp_utc": "20261226T223919Z",
+  "backend": "rocket3",
+  "cache_goal_encoding": true,
+  "video_enabled": true,
+  "host": "AmandaLaptop",
+  "gpu": "NVIDIA RTX 3500 Ada Generation Laptop GPU",
+  "git_sha": "69f8a00",
+  "config": "configs/rocket3.toml",
+  "goal": "Hunt and kill a sheep using your wooden sword to collect mutton and wool.",
+  "s2_model": "gemini-3.5-flash-lite",
+  "obs_size": [
+    224,
+    224
+  ],
+  "ticks_completed": 800,
+  "mean_hz": 23.57,
+  "mean_tick_ms": 42.42,
+  "p95_tick_ms": 56.41,
+  "latency_breakdown_ms": {
+    "s1_act": {
+      "mean_ms": 11.37,
+      "p95_ms": 21.7,
+      "pct_of_tick": 26.8
+    },
+    "sim_step": {
+      "mean_ms": 25.16,
+      "p95_ms": 32.4,
+      "pct_of_tick": 59.3
+    },
+    "video_encode": {
+      "mean_ms": 4.51,
+      "p95_ms": 9.26,
+      "pct_of_tick": 10.6
+    },
+    "harness_and_misc": {
+      "mean_ms": 1.38,
+      "p95_ms": 0.34,
+      "pct_of_tick": 3.3
+    }
+  },
+  "peak_torch_vram_mb": 1115.3,
+  "peak_nvidia_smi_vram_mb": 1487,
+  "subtask_switches": 9,
+  "pointing_calls": 5,
+  "tool_calls": 0,
+  "handoff_triggers": {
+    "visibility_drop": 4,
+    "budget_expired": 4
+  },
+  "masked_counts": {
+    "use": 0,
+    "hotbar": 0,
+    "inventory": 0,
+    "drop": 0
+  },
+  "aux_heads": {
+    "visibility_mean": 0.5888,
+    "visibility_min": 0.0039,
+    "visibility_max": 0.9999,
+    "value_mean": 0.2533,
+    "value_min": -1.0312,
+    "value_max": 1.375
+  },
+  "harness_recipe": {
+    "reset_mem_on_goal": true,
+    "pause_on_replan": true,
+    "soft_replan_no_pause": true,
+    "temperature": 1.0,
+    "top_p": null,
+    "deterministic": false,
+    "max_cam_deg": 12.0,
+    "cam_ema_alpha": 0.25,
+    "poll_interval_sec": 12.0,
+    "scan_explore": false,
+    "crafting_memory": true,
+    "ego_primitives": true,
+    "rich_s2": true,
+    "reproject_3d": true,
+    "reproject_hits": 0,
+    "reproject_misses": 0,
+    "paused_ticks": 46,
+    "ego_ticks": 244,
+    "scan_ticks": 0
+  },
+  "camera_stability": {
+    "yaw_abs_mean_deg": 2.99,
+    "yaw_abs_p95_deg": 9.22,
+    "yaw_abs_max_deg": 10.0,
+    "pitch_abs_mean_deg": 0.66,
+    "whips_ge20_deg": 0
+  },
+  "displacement": {
+    "net_xz_m": 20.32,
+    "total_path_m": 27.85
+  },
+  "final_inventory": "wooden_sword: 1, wheat_seeds: 1",
+  "goal_completed": false,
+  "architecture": "2layer",
+  "s2_stats": {
+    "calls_total": 9,
+    "calls_ok": 9,
+    "calls_429": 0,
+    "calls_err": 0,
+    "input_tokens": 27601,
+    "output_tokens": 1212,
+    "mean_latency_ms": 1328.1,
+    "p95_latency_ms": 1558.1,
+    "last_error": null
+  },
+  "s3_stats": null,
+  "video_path": "outputs/rocket3/run_20261226T223919Z.mp4",
+  "events_path": "outputs/rocket3/run_20261226T223919Z_events.jsonl"
+}

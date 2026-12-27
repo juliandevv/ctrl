@@ -1,0 +1,132 @@
+﻿{
+  "run_id": "rocket3_20261227T002828Z",
+  "timestamp_utc": "20261227T002828Z",
+  "backend": "rocket3",
+  "cache_goal_encoding": true,
+  "video_enabled": true,
+  "host": "AmandaLaptop",
+  "gpu": "NVIDIA RTX 3500 Ada Generation Laptop GPU",
+  "git_sha": "486de54",
+  "config": "configs/rocket3_3layer.toml",
+  "goal": "Full Stone Age Kit: (1) Gather 4 wood logs, craft planks (x3), crafting_table, sticks, wooden_pickaxe, and equip wooden_pickaxe; (2) mine 13+ cobblestone (use dig_down through dirt if needed); (3) craft stone_pickaxe, stone_sword, and furnace, and equip stone_pickaxe.",
+  "s2_model": "gemini-3.5-flash-lite",
+  "obs_size": [
+    224,
+    224
+  ],
+  "ticks_completed": 4800,
+  "mean_hz": 21.71,
+  "mean_tick_ms": 46.07,
+  "p95_tick_ms": 62.35,
+  "latency_breakdown_ms": {
+    "s1_act": {
+      "mean_ms": 11.06,
+      "p95_ms": 26.05,
+      "pct_of_tick": 24.0
+    },
+    "sim_step": {
+      "mean_ms": 29.72,
+      "p95_ms": 35.39,
+      "pct_of_tick": 64.5
+    },
+    "video_encode": {
+      "mean_ms": 4.04,
+      "p95_ms": 8.93,
+      "pct_of_tick": 8.8
+    },
+    "harness_and_misc": {
+      "mean_ms": 1.24,
+      "p95_ms": 0.44,
+      "pct_of_tick": 2.7
+    }
+  },
+  "peak_torch_vram_mb": 1115.4,
+  "peak_nvidia_smi_vram_mb": 5650,
+  "subtask_switches": 63,
+  "pointing_calls": 43,
+  "tool_calls": 10,
+  "handoff_triggers": {
+    "value_drop": 25,
+    "visibility_drop": 5,
+    "pose_stall": 3,
+    "budget_expired": 23,
+    "hazard": 2
+  },
+  "masked_counts": {
+    "use": 0,
+    "hotbar": 6,
+    "inventory": 1,
+    "drop": 5
+  },
+  "aux_heads": {
+    "visibility_mean": 0.8079,
+    "visibility_min": 0.0032,
+    "visibility_max": 1.0,
+    "value_mean": 0.3357,
+    "value_min": -1.2578,
+    "value_max": 1.8438
+  },
+  "harness_recipe": {
+    "reset_mem_on_goal": true,
+    "pause_on_replan": true,
+    "soft_replan_no_pause": true,
+    "temperature": 1.0,
+    "top_p": null,
+    "deterministic": false,
+    "max_cam_deg": 12.0,
+    "cam_ema_alpha": 0.2,
+    "poll_interval_sec": 35.0,
+    "scan_explore": false,
+    "crafting_memory": true,
+    "ego_primitives": true,
+    "include_dig_down": true,
+    "auto_unstick_on_stall": true,
+    "rich_s2": true,
+    "reproject_3d": true,
+    "reproject_hits": 27,
+    "reproject_misses": 2,
+    "paused_ticks": 154,
+    "ego_ticks": 1508,
+    "reflex_ticks": 90,
+    "reflex_count": 3,
+    "scan_ticks": 0
+  },
+  "camera_stability": {
+    "yaw_abs_mean_deg": 0.67,
+    "yaw_abs_p95_deg": 4.92,
+    "yaw_abs_max_deg": 10.0,
+    "pitch_abs_mean_deg": 0.72,
+    "whips_ge20_deg": 0
+  },
+  "displacement": {
+    "net_xz_m": 45.17,
+    "total_path_m": 121.55
+  },
+  "final_inventory": "dirt: 8, oak_planks: 7, birch_log: 2, crafting_table: 1, stick: 1, wooden_pickaxe: 1, furnace: 1, stone_sword: 1, cobblestone: 1",
+  "goal_completed": false,
+  "architecture": "3layer",
+  "s2_stats": {
+    "calls_total": 66,
+    "calls_ok": 66,
+    "calls_429": 0,
+    "calls_err": 0,
+    "input_tokens": 48368,
+    "output_tokens": 1680,
+    "mean_latency_ms": 502.5,
+    "p95_latency_ms": 628.2,
+    "last_error": null
+  },
+  "s3_stats": {
+    "calls_total": 22,
+    "calls_ok": 22,
+    "calls_429": 0,
+    "calls_err": 0,
+    "input_tokens": 48451,
+    "output_tokens": 2022,
+    "mean_latency_ms": 1119.8,
+    "p95_latency_ms": 1359.1,
+    "last_error": null
+  },
+  "video_path": "outputs/rocket3/run_20261227T002828Z.mp4",
+  "events_path": "outputs/rocket3/run_20261227T002828Z_events.jsonl"
+}
