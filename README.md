@@ -22,7 +22,8 @@ project code. **Read only the row you need.**
 | Cross-machine workflow, syncing state & heavy data | [multi-device](docs/guides/multi-device.md) | git-first hub + Drive/HDD data convention |
 | Run headless GPU jobs on Google Colab | [colab](docs/guides/colab.md) | working (`google-colab-cli --auth=adc`) |
 | Write docs, skills, run records, or tools for agents | [agents](docs/guides/agents.md) | in use |
-| Onboard `office` (5070 Ti) for FP8 OpenHA + `Motion_policy` (M5) | [office-openha-handoff](docs/guides/office-openha-handoff.md) | ready for `office` bring-up |
+| Bring up `ada` (12 GB) for `Q4_K_M` OpenHA-7B + `Motion_policy` (M5) | [ada-openha-handoff](docs/guides/ada-openha-handoff.md) | active handoff |
+| Onboard `office` (5070 Ti) for FP8 OpenHA + `Motion_policy` (M5) | [office-openha-handoff](docs/guides/office-openha-handoff.md) | standby (`office` offline) |
 
 ## Projects
 
