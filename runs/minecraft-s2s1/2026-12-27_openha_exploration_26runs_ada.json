@@ -1,0 +1,1912 @@
+{
+  "experiment": "openha_config_and_dual_s1_exploration",
+  "date": "2026-12-27",
+  "machine": "ada",
+  "gpu": "NVIDIA RTX 3500 Ada Generation Laptop GPU (12 GB)",
+  "s2_model": "CraftJarvis/minecraft-openha-qwen2vl-7b-2509 (Q4_K_M + mmproj-F16, llama-server :11000)",
+  "s1_models": [
+    "CraftJarvis/ROCKET-3-1.5x (bf16 + facebook/sam2.1-hiera-tiny)",
+    "CraftJarvis/Minecraft-Motion_policy-2509 (bf16)"
+  ],
+  "total_runs": 26,
+  "runs": [
+    {
+      "name": "w1_01_motion_baseline_async",
+      "timestamp_utc": "20261227T161143Z",
+      "prompt_mode": "motion",
+      "router": "motion_only",
+      "cadence": "async",
+      "instruction": "Mine the oak log from the tree.",
+      "biome": "forest",
+      "seed": 42,
+      "ticks": 800,
+      "temperature": 0.7,
+      "history_turns": 0,
+      "image_first": false,
+      "sticky_noop": false,
+      "use_sam2": false,
+      "motion_interval": 4,
+      "grounding_interval": 12,
+      "raw_interval": 2,
+      "elapsed_s": 36.2,
+      "mean_hz": 22.08,
+      "peak_vram_mb": 7504,
+      "s2_calls": 73,
+      "s2_errors": 0,
+      "s2_mean_ms": 193.2,
+      "attack_pct": 7.4,
+      "use_pct": 0.0,
+      "net_xz_m": 12.17,
+      "total_path_m": 77.66,
+      "controller_ticks": {
+        "motion": 800
+      },
+      "top_motions": [
+        [
+          "move forward",
+          15
+        ],
+        [
+          "no_op",
+          9
+        ],
+        [
+          "move forward,sprint,jump",
+          7
+        ],
+        [
+          "move forward,sprint",
+          5
+        ],
+        [
+          "move forward,jump",
+          4
+        ],
+        [
+          "turn left",
+          3
+        ]
+      ],
+      "top_groundings": [
+        [
+          "none:no_pt",
+          73
+        ]
+      ],
+      "inventory_counts": {
+        "oak_sapling": 1
+      },
+      "inventory_summary": "oak_sapling: 1",
+      "raw_samples": [
+        "Motion: move forward",
+        "Motion: move forward",
+        "Motion: no_op",
+        "Motion: no_op",
+        "Motion: turn right and down, attack / mine",
+        "Motion: attack / mine",
+        "Motion: attack / mine",
+        "Motion: no_op"
+      ],
+      "wave": "w1"
+    },
+    {
+      "name": "w1_02_motion_sync_sticky",
+      "timestamp_utc": "20261227T161316Z",
+      "prompt_mode": "motion",
+      "router": "motion_only",
+      "cadence": "sync",
+      "instruction": "Mine the oak log from the tree.",
+      "biome": "forest",
+      "seed": 42,
+      "ticks": 800,
+      "temperature": 0.7,
+      "history_turns": 0,
+      "image_first": false,
+      "sticky_noop": true,
+      "use_sam2": false,
+      "motion_interval": 4,
+      "grounding_interval": 12,
+      "raw_interval": 2,
+      "elapsed_s": 61.7,
+      "mean_hz": 12.96,
+      "peak_vram_mb": 7504,
+      "s2_calls": 200,
+      "s2_errors": 0,
+      "s2_mean_ms": 136.7,
+      "attack_pct": 30.2,
+      "use_pct": 0.0,
+      "net_xz_m": 11.19,
+      "total_path_m": 53.05,
+      "controller_ticks": {
+        "motion": 800
+      },
+      "top_motions": [
+        [
+          "no_op",
+          56
+        ],
+        [
+          "attack/mine",
+          41
+        ],
+        [
+          "move forward",
+          39
+        ],
+        [
+          "move forward,attack/mine",
+          7
+        ],
+        [
+          "turn right",
+          6
+        ],
+        [
+          "move forward,turn left and down",
+          5
+        ]
+      ],
+      "top_groundings": [
+        [
+          "none:no_pt",
+          200
+        ]
+      ],
+      "inventory_counts": {
+        "dirt": 4
+      },
+      "inventory_summary": "dirt: 4",
+      "raw_samples": [
+        "Motion: move forward",
+        "Motion: no_op",
+        "Motion: no_op",
+        "Motion: move forward",
+        "Motion: no_op",
+        "Motion: no_op",
+        "Motion: no_op",
+        "Motion: no_op"
+      ],
+      "wave": "w1"
+    },
+    {
+      "name": "w1_03_motion_coa_eager",
+      "timestamp_utc": "20261227T161549Z",
+      "prompt_mode": "motion_coa",
+      "router": "motion_eager",
+      "cadence": "sync",
+      "instruction": "Mine the oak log from the tree.",
+      "biome": "forest",
+      "seed": 42,
+      "ticks": 800,
+      "temperature": 0.7,
+      "history_turns": 0,
+      "image_first": false,
+      "sticky_noop": true,
+      "use_sam2": false,
+      "motion_interval": 4,
+      "grounding_interval": 12,
+      "raw_interval": 2,
+      "elapsed_s": 120.5,
+      "mean_hz": 6.64,
+      "peak_vram_mb": 7504,
+      "s2_calls": 234,
+      "s2_errors": 0,
+      "s2_mean_ms": 353.2,
+      "attack_pct": 55.2,
+      "use_pct": 0.1,
+      "net_xz_m": 15.54,
+      "total_path_m": 41.71,
+      "controller_ticks": {
+        "raw": 136,
+        "motion": 664
+      },
+      "top_motions": [
+        [
+          "attack/mine",
+          83
+        ],
+        [
+          "no_op",
+          38
+        ],
+        [
+          "move forward,jump",
+          14
+        ],
+        [
+          "move forward",
+          13
+        ],
+        [
+          "move forward,attack/mine",
+          8
+        ],
+        [
+          "turn up,attack/mine",
+          7
+        ]
+      ],
+      "top_groundings": [
+        [
+          "none:no_pt",
+          234
+        ]
+      ],
+      "inventory_counts": {},
+      "inventory_summary": "empty",
+      "raw_samples": [
+        "Motion: move forward and move left, turn right \nAction: move(28, 3) and press(w, a)",
+        "Motion: move forward, sprint \nAction: move(-5, 3) and press(left.control, w)",
+        "Motion: move forward and move left, turn right and up, attack / mine \nAction: move(41, -9) and press(w, a) and click(lef",
+        "Motion: no_op \nAction: move(0, 0) and press()",
+        "Motion: attack / mine \nAction: move(0, 0) and press() and click(left)",
+        "Motion: turn up, attack / mine \nAction: move(0, -13) and press() and click(left)",
+        "Motion: turn left and up, switch to hotbar 1 \nAction: move(-19, -23) and press(1)",
+        "Motion: move forward, attack / mine \nAction: move(0, 0) and press(w) and click(left)"
+      ],
+      "wave": "w1"
+    },
+    {
+      "name": "w1_04_grounding_rocket3_sam2",
+      "timestamp_utc": "20261227T161716Z",
+      "prompt_mode": "grounding",
+      "router": "rocket_only",
+      "cadence": "sync",
+      "instruction": "Mine the oak log from the tree.",
+      "biome": "forest",
+      "seed": 42,
+      "ticks": 800,
+      "temperature": 0.0,
+      "history_turns": 0,
+      "image_first": false,
+      "sticky_noop": false,
+      "use_sam2": true,
+      "motion_interval": 6,
+      "grounding_interval": 16,
+      "raw_interval": 2,
+      "elapsed_s": 54.2,
+      "mean_hz": 14.76,
+      "peak_vram_mb": 7678,
+      "s2_calls": 92,
+      "s2_errors": 0,
+      "s2_mean_ms": 181.9,
+      "attack_pct": 22.4,
+      "use_pct": 0.0,
+      "net_xz_m": 7.33,
+      "total_path_m": 39.55,
+      "controller_ticks": {
+        "rocket": 800
+      },
+      "top_motions": [
+        [
+          "none",
+          92
+        ]
+      ],
+      "top_groundings": [
+        [
+          "explore:no_pt",
+          66
+        ],
+        [
+          "mine:pt",
+          19
+        ],
+        [
+          "approach:pt",
+          7
+        ]
+      ],
+      "inventory_counts": {
+        "birch_log": 2
+      },
+      "inventory_summary": "birch_log: 2",
+      "raw_samples": [
+        "Grounding: Explore",
+        "Grounding: Explore",
+        "Grounding: Explore",
+        "Grounding: Mine oak log(475,508)",
+        "Grounding: Explore",
+        "Grounding: Mine oak log(364,464)",
+        "Grounding: Mine oak log(269,467)",
+        "Grounding: Approach oak log(392,469)"
+      ],
+      "wave": "w1"
+    },
+    {
+      "name": "w1_05_grounding_coa_rocket_eager",
+      "timestamp_utc": "20261227T161856Z",
+      "prompt_mode": "grounding_coa",
+      "router": "rocket_eager",
+      "cadence": "sync",
+      "instruction": "Mine the oak log from the tree.",
+      "biome": "forest",
+      "seed": 42,
+      "ticks": 800,
+      "temperature": 0.7,
+      "history_turns": 0,
+      "image_first": false,
+      "sticky_noop": false,
+      "use_sam2": true,
+      "motion_interval": 4,
+      "grounding_interval": 16,
+      "raw_interval": 2,
+      "elapsed_s": 66.9,
+      "mean_hz": 11.96,
+      "peak_vram_mb": 7724,
+      "s2_calls": 51,
+      "s2_errors": 0,
+      "s2_mean_ms": 520.0,
+      "attack_pct": 5.9,
+      "use_pct": 0.0,
+      "net_xz_m": 27.5,
+      "total_path_m": 49.61,
+      "controller_ticks": {
+        "rocket": 800
+      },
+      "top_motions": [
+        [
+          "none",
+          51
+        ]
+      ],
+      "top_groundings": [
+        [
+          "approach:pt",
+          29
+        ],
+        [
+          "mine:pt",
+          21
+        ],
+        [
+          "explore:no_pt",
+          1
+        ]
+      ],
+      "inventory_counts": {},
+      "inventory_summary": "empty",
+      "raw_samples": [
+        "Grounding: Approach oak log(611,419) \nAction: move(0, 0) and press(w)",
+        "Grounding: Mine oak log(642,467) \nAction: move(0, 0) and press(w) and click(left)",
+        "Grounding: Mine oak log(575,517) \nAction: move(0, 0) and press() and click(left)",
+        "Grounding: Mine oak log(361,464) \nAction: move(0, 0) and press() and click(left)",
+        "Grounding: Mine oak log(272,461) \nAction: move(0, 0) and press() and click(left)",
+        "Grounding: Approach oak log(183,483) \nAction: move(-10, 0) and press()",
+        "Grounding: Approach oak log(128,483) \nAction: move(0, 0) and press()",
+        "Grounding: Approach oak log(753,531) \nAction: move(0, 0) and press(w)"
+      ],
+      "wave": "w1"
+    },
+    {
+      "name": "w1_06_dual_mix_eager_sync",
+      "timestamp_utc": "20261227T162037Z",
+      "prompt_mode": "mix",
+      "router": "dual_mix_eager",
+      "cadence": "sync",
+      "instruction": "Mine the oak log from the tree.",
+      "biome": "forest",
+      "seed": 42,
+      "ticks": 800,
+      "temperature": 0.7,
+      "history_turns": 0,
+      "image_first": false,
+      "sticky_noop": true,
+      "use_sam2": true,
+      "motion_interval": 4,
+      "grounding_interval": 16,
+      "raw_interval": 2,
+      "elapsed_s": 66.4,
+      "mean_hz": 12.05,
+      "peak_vram_mb": 8606,
+      "s2_calls": 52,
+      "s2_errors": 0,
+      "s2_mean_ms": 613.9,
+      "attack_pct": 17.1,
+      "use_pct": 0.0,
+      "net_xz_m": 16.49,
+      "total_path_m": 57.12,
+      "controller_ticks": {
+        "rocket": 792,
+        "motion": 8
+      },
+      "top_motions": [
+        [
+          "attack/mine",
+          17
+        ],
+        [
+          "no_op",
+          13
+        ],
+        [
+          "turn right and up",
+          3
+        ],
+        [
+          "move forward,turn right and up",
+          3
+        ],
+        [
+          "none",
+          2
+        ],
+        [
+          "move forward,turn left and up",
+          2
+        ]
+      ],
+      "top_groundings": [
+        [
+          "approach:pt",
+          32
+        ],
+        [
+          "mine:pt",
+          18
+        ],
+        [
+          "none:pt",
+          1
+        ],
+        [
+          "explore:no_pt",
+          1
+        ]
+      ],
+      "inventory_counts": {
+        "oak_log": 1
+      },
+      "inventory_summary": "oak_log: 1",
+      "raw_samples": [
+        "Grounding: Approach oak log(608,456) \nMotion: move forward, turn right and down \nAction: move(14, 10) and press(w)",
+        "Grounding: Approach oak log(480,242) \nMotion: no_op \nAction: move(0, 0) and press()",
+        "Grounding: Approach oak log(905,514) \nMotion: move forward and move left, turn right and up \nAction: move(20, -8) and pr",
+        "Grounding: move_camera oak_log(488,397) \n, Action: move(0, 0) and press()",
+        "Grounding: Approach oak log(720,269) \nMotion: move forward \nAction: move(0, 0) and press(w)",
+        "Grounding: Approach oak log(400,336) \nMotion: move forward, turn up, switch to hotbar 1 \nAction: move(2, -9) and press(w",
+        "Grounding: Explore",
+        "Grounding: Approach oak log(411,158) \nMotion: move forward, sprint \nAction: move(-2, 0) and press(left.control, w)"
+      ],
+      "wave": "w1"
+    },
+    {
+      "name": "w1_07_dual_grounding_motion_async",
+      "timestamp_utc": "20261227T162207Z",
+      "prompt_mode": "grounding_coa",
+      "router": "dual_grounding_motion",
+      "cadence": "async",
+      "instruction": "Mine the oak log from the tree.",
+      "biome": "forest",
+      "seed": 42,
+      "ticks": 800,
+      "temperature": 0.7,
+      "history_turns": 0,
+      "image_first": false,
+      "sticky_noop": false,
+      "use_sam2": true,
+      "motion_interval": 4,
+      "grounding_interval": 12,
+      "raw_interval": 2,
+      "elapsed_s": 55.9,
+      "mean_hz": 14.3,
+      "peak_vram_mb": 8580,
+      "s2_calls": 49,
+      "s2_errors": 0,
+      "s2_mean_ms": 670.6,
+      "attack_pct": 6.0,
+      "use_pct": 0.0,
+      "net_xz_m": 12.03,
+      "total_path_m": 32.82,
+      "controller_ticks": {
+        "motion": 49,
+        "rocket": 751
+      },
+      "top_motions": [
+        [
+          "none",
+          49
+        ]
+      ],
+      "top_groundings": [
+        [
+          "approach:pt",
+          24
+        ],
+        [
+          "mine:pt",
+          23
+        ],
+        [
+          "explore:no_pt",
+          2
+        ]
+      ],
+      "inventory_counts": {},
+      "inventory_summary": "empty",
+      "raw_samples": [
+        "Grounding: Approach oak log(608,428) \nAction: move(0, 0) and press()",
+        "Grounding: Mine oak log(636,511) \nAction: move(0, 0) and press() and click(left)",
+        "Grounding: Approach oak log(956,228) \nAction: move(7, 0) and press()",
+        "Grounding: Approach oak log(625,539) \nAction: move(0, 0) and press()",
+        "Grounding: Approach oak log(392,542) \nAction: move(0, 0) and press()",
+        "Grounding: Approach oak log(512,511) \nAction: move(0, 0) and press(w)",
+        "Grounding: Mine oak log(619,503) \nAction: move(0, 0) and press()",
+        "Grounding: Approach oak log(302,472) \nAction: move(-44, 8) and press()"
+      ],
+      "wave": "w1"
+    },
+    {
+      "name": "w1_08_text_action_raw_sync",
+      "timestamp_utc": "20261227T162450Z",
+      "prompt_mode": "text_action",
+      "router": "raw_only",
+      "cadence": "sync",
+      "instruction": "Mine the oak log from the tree.",
+      "biome": "forest",
+      "seed": 42,
+      "ticks": 800,
+      "temperature": 0.7,
+      "history_turns": 0,
+      "image_first": false,
+      "sticky_noop": false,
+      "use_sam2": false,
+      "motion_interval": 4,
+      "grounding_interval": 12,
+      "raw_interval": 2,
+      "elapsed_s": 130.9,
+      "mean_hz": 6.11,
+      "peak_vram_mb": 6245,
+      "s2_calls": 400,
+      "s2_errors": 0,
+      "s2_mean_ms": 244.3,
+      "attack_pct": 16.5,
+      "use_pct": 0.0,
+      "net_xz_m": 26.86,
+      "total_path_m": 34.37,
+      "controller_ticks": {
+        "raw": 800
+      },
+      "top_motions": [
+        [
+          "none",
+          400
+        ]
+      ],
+      "top_groundings": [
+        [
+          "none:no_pt",
+          400
+        ]
+      ],
+      "inventory_counts": {
+        "wheat_seeds": 1
+      },
+      "inventory_summary": "wheat_seeds: 1",
+      "raw_samples": [
+        "Action: move(0, 0) and press(w)",
+        "Action: move(19, 7) and press(w)",
+        "Action: move(0, 0) and press()",
+        "Action: move(0, 0) and press()",
+        "Action: move(0, 0) and press()",
+        "Action: move(0, 0) and press()",
+        "Action: move(0, 0) and press()",
+        "Action: move(0, 0) and press()"
+      ],
+      "wave": "w1"
+    },
+    {
+      "name": "w2_01_grounding_rocket_noapp_48",
+      "timestamp_utc": "20261227T162710Z",
+      "prompt_mode": "grounding",
+      "router": "rocket_only",
+      "cadence": "sync",
+      "instruction": "Mine the oak log from the tree.",
+      "biome": "forest",
+      "seed": 42,
+      "ticks": 800,
+      "temperature": 0.0,
+      "history_turns": 0,
+      "image_first": false,
+      "sticky_noop": false,
+      "use_sam2": true,
+      "motion_interval": 12,
+      "grounding_interval": 48,
+      "raw_interval": 2,
+      "elapsed_s": 49.2,
+      "mean_hz": 16.25,
+      "peak_vram_mb": 7678,
+      "s2_calls": 46,
+      "s2_errors": 0,
+      "s2_mean_ms": 166.1,
+      "attack_pct": 27.2,
+      "use_pct": 0.0,
+      "net_xz_m": 5.18,
+      "total_path_m": 8.06,
+      "controller_ticks": {
+        "rocket": 800
+      },
+      "top_motions": [
+        [
+          "none",
+          46
+        ]
+      ],
+      "top_groundings": [
+        [
+          "explore:no_pt",
+          39
+        ],
+        [
+          "mine:pt",
+          6
+        ],
+        [
+          "approach:pt",
+          1
+        ]
+      ],
+      "inventory_counts": {
+        "oak_log": 2
+      },
+      "inventory_summary": "oak_log: 2",
+      "raw_samples": [
+        "Grounding: Explore",
+        "Grounding: Explore",
+        "Grounding: Explore",
+        "Grounding: Explore",
+        "Grounding: Explore",
+        "Grounding: Explore",
+        "Grounding: Explore",
+        "Grounding: Explore"
+      ],
+      "wave": "w2"
+    },
+    {
+      "name": "w2_02_grounding_rocket_visgate_80",
+      "timestamp_utc": "20261227T162833Z",
+      "prompt_mode": "grounding",
+      "router": "rocket_only",
+      "cadence": "sync",
+      "instruction": "Mine the oak log from the tree.",
+      "biome": "forest",
+      "seed": 42,
+      "ticks": 800,
+      "temperature": 0.0,
+      "history_turns": 0,
+      "image_first": false,
+      "sticky_noop": false,
+      "use_sam2": true,
+      "motion_interval": 12,
+      "grounding_interval": 80,
+      "raw_interval": 2,
+      "elapsed_s": 50.5,
+      "mean_hz": 15.85,
+      "peak_vram_mb": 7678,
+      "s2_calls": 102,
+      "s2_errors": 0,
+      "s2_mean_ms": 150.0,
+      "attack_pct": 39.1,
+      "use_pct": 0.0,
+      "net_xz_m": 6.2,
+      "total_path_m": 36.54,
+      "controller_ticks": {
+        "rocket": 800
+      },
+      "top_motions": [
+        [
+          "none",
+          102
+        ]
+      ],
+      "top_groundings": [
+        [
+          "explore:no_pt",
+          91
+        ],
+        [
+          "mine:pt",
+          8
+        ],
+        [
+          "approach:pt",
+          3
+        ]
+      ],
+      "inventory_counts": {
+        "birch_log": 2,
+        "oak_log": 1
+      },
+      "inventory_summary": "birch_log: 2, oak_log: 1",
+      "raw_samples": [
+        "Grounding: Explore",
+        "Grounding: Mine oak log(609,567)",
+        "Grounding: Explore",
+        "Grounding: Mine oak log(466,300)",
+        "Grounding: Mine oak log(616,453)",
+        "Grounding: Approach oak log(486,403)",
+        "Grounding: Explore",
+        "Grounding: Explore"
+      ],
+      "wave": "w2"
+    },
+    {
+      "name": "w2_03_dual_grounding_motion_visgate",
+      "timestamp_utc": "20261227T162945Z",
+      "prompt_mode": "grounding",
+      "router": "dual_grounding_motion",
+      "cadence": "sync",
+      "instruction": "Mine the oak log from the tree.",
+      "biome": "forest",
+      "seed": 42,
+      "ticks": 800,
+      "temperature": 0.0,
+      "history_turns": 0,
+      "image_first": false,
+      "sticky_noop": false,
+      "use_sam2": true,
+      "motion_interval": 16,
+      "grounding_interval": 80,
+      "raw_interval": 2,
+      "elapsed_s": 38.6,
+      "mean_hz": 20.72,
+      "peak_vram_mb": 8306,
+      "s2_calls": 50,
+      "s2_errors": 0,
+      "s2_mean_ms": 123.4,
+      "attack_pct": 0.0,
+      "use_pct": 0.0,
+      "net_xz_m": 5.2,
+      "total_path_m": 5.41,
+      "controller_ticks": {
+        "motion": 800
+      },
+      "top_motions": [
+        [
+          "none",
+          50
+        ]
+      ],
+      "top_groundings": [
+        [
+          "explore:no_pt",
+          50
+        ]
+      ],
+      "inventory_counts": {},
+      "inventory_summary": "empty",
+      "raw_samples": [
+        "Grounding: Explore",
+        "Grounding: Explore",
+        "Grounding: Explore",
+        "Grounding: Explore",
+        "Grounding: Explore",
+        "Grounding: Explore",
+        "Grounding: Explore",
+        "Grounding: Explore"
+      ],
+      "wave": "w2"
+    },
+    {
+      "name": "w2_04_dual_grounding_coa_noapp_60",
+      "timestamp_utc": "20261227T163102Z",
+      "prompt_mode": "grounding_coa",
+      "router": "dual_grounding_motion",
+      "cadence": "sync",
+      "instruction": "Mine the oak log from the tree.",
+      "biome": "forest",
+      "seed": 42,
+      "ticks": 800,
+      "temperature": 0.7,
+      "history_turns": 0,
+      "image_first": false,
+      "sticky_noop": false,
+      "use_sam2": true,
+      "motion_interval": 12,
+      "grounding_interval": 60,
+      "raw_interval": 4,
+      "elapsed_s": 42.1,
+      "mean_hz": 19.0,
+      "peak_vram_mb": 8606,
+      "s2_calls": 17,
+      "s2_errors": 0,
+      "s2_mean_ms": 546.9,
+      "attack_pct": 72.2,
+      "use_pct": 0.0,
+      "net_xz_m": 4.11,
+      "total_path_m": 18.74,
+      "controller_ticks": {
+        "rocket": 788,
+        "motion": 12
+      },
+      "top_motions": [
+        [
+          "none",
+          17
+        ]
+      ],
+      "top_groundings": [
+        [
+          "mine:pt",
+          12
+        ],
+        [
+          "approach:pt",
+          4
+        ],
+        [
+          "explore:no_pt",
+          1
+        ]
+      ],
+      "inventory_counts": {
+        "oak_log": 5
+      },
+      "inventory_summary": "oak_log: 5",
+      "raw_samples": [
+        "Grounding: Approach oak log(611,453) \nAction: move(0, 0) and press(w)",
+        "Grounding: Mine oak log(547,325) \nAction: move(0, 0) and press() and click(left)",
+        "Grounding: Mine oak log(494,472) \nAction: move(0, 0) and press() and click(left)",
+        "Grounding: Mine oak log(556,447) \nAction: move(0, 0) and press() and click(left)",
+        "Grounding: Mine oak log(575,786) \nAction: move(25, 20) and press() and click(left)",
+        "Grounding: Mine oak log(536,542) \nAction: move(0, 0) and press() and click(left)",
+        "Grounding: Mine oak log(431,256) \nAction: move(0, 0) and press() and click(left)",
+        "Grounding: Mine oak log(480,175) \nAction: move(0, 0) and press() and click(left)"
+      ],
+      "wave": "w2"
+    },
+    {
+      "name": "w2_05_dual_mix_noapp_60",
+      "timestamp_utc": "20261227T163219Z",
+      "prompt_mode": "mix",
+      "router": "dual_mix_eager",
+      "cadence": "sync",
+      "instruction": "Mine the oak log from the tree.",
+      "biome": "forest",
+      "seed": 42,
+      "ticks": 800,
+      "temperature": 0.7,
+      "history_turns": 0,
+      "image_first": false,
+      "sticky_noop": true,
+      "use_sam2": true,
+      "motion_interval": 12,
+      "grounding_interval": 60,
+      "raw_interval": 4,
+      "elapsed_s": 43.9,
+      "mean_hz": 18.22,
+      "peak_vram_mb": 8606,
+      "s2_calls": 19,
+      "s2_errors": 0,
+      "s2_mean_ms": 537.7,
+      "attack_pct": 36.2,
+      "use_pct": 0.0,
+      "net_xz_m": 4.41,
+      "total_path_m": 52.29,
+      "controller_ticks": {
+        "rocket": 749,
+        "motion": 51
+      },
+      "top_motions": [
+        [
+          "attack/mine",
+          7
+        ],
+        [
+          "none",
+          5
+        ],
+        [
+          "no_op",
+          2
+        ],
+        [
+          "move forward,jump",
+          2
+        ],
+        [
+          "move forward,turn left and down",
+          1
+        ],
+        [
+          "move forward,turn right and down,jump",
+          1
+        ]
+      ],
+      "top_groundings": [
+        [
+          "mine:pt",
+          8
+        ],
+        [
+          "approach:pt",
+          6
+        ],
+        [
+          "explore:no_pt",
+          5
+        ]
+      ],
+      "inventory_counts": {
+        "oak_log": 2
+      },
+      "inventory_summary": "oak_log: 2",
+      "raw_samples": [
+        "Grounding: Mine oak log(608,444) \nMotion: no_op \nAction: move(0, 0) and press()",
+        "Grounding: Mine oak log(369,442) \nMotion: attack / mine \nAction: move(0, 0) and press() and click(left)",
+        "Grounding: Mine oak log(120,911) \nMotion: attack / mine \nAction: move(0, 0) and press() and click(left)",
+        "Grounding: Mine oak log(483,539) \nMotion: attack / mine \nAction: move(0, 0) and press() and click(left)",
+        "Grounding: Approach oak log(562,339) \nMotion: move forward, turn left and down \nAction: move(-42, 12) and press(w)",
+        "Grounding: Mine oak log(602,664) \nMotion: attack / mine \nAction: move(0, 0) and press() and click(left)",
+        "Grounding: Mine oak log(584,508) \nMotion: attack / mine \nAction: move(0, 0) and press() and click(left)",
+        "Grounding: Mine oak log(533,411) \nMotion: attack / mine \nAction: move(0, 0) and press() and click(left)"
+      ],
+      "wave": "w2"
+    },
+    {
+      "name": "w2_06_dual_grounding_motion_async",
+      "timestamp_utc": "20261227T163325Z",
+      "prompt_mode": "grounding",
+      "router": "dual_grounding_motion",
+      "cadence": "async",
+      "instruction": "Mine the oak log from the tree.",
+      "biome": "forest",
+      "seed": 42,
+      "ticks": 800,
+      "temperature": 0.0,
+      "history_turns": 0,
+      "image_first": false,
+      "sticky_noop": false,
+      "use_sam2": true,
+      "motion_interval": 4,
+      "grounding_interval": 12,
+      "raw_interval": 2,
+      "elapsed_s": 32.3,
+      "mean_hz": 24.8,
+      "peak_vram_mb": 8306,
+      "s2_calls": 18,
+      "s2_errors": 0,
+      "s2_mean_ms": 162.8,
+      "attack_pct": 0.0,
+      "use_pct": 0.0,
+      "net_xz_m": 5.21,
+      "total_path_m": 6.31,
+      "controller_ticks": {
+        "motion": 800
+      },
+      "top_motions": [
+        [
+          "none",
+          18
+        ]
+      ],
+      "top_groundings": [
+        [
+          "explore:no_pt",
+          18
+        ]
+      ],
+      "inventory_counts": {},
+      "inventory_summary": "empty",
+      "raw_samples": [
+        "Grounding: Explore",
+        "Grounding: Explore",
+        "Grounding: Explore",
+        "Grounding: Explore",
+        "Grounding: Explore",
+        "Grounding: Explore",
+        "Grounding: Explore",
+        "Grounding: Explore"
+      ],
+      "wave": "w2"
+    },
+    {
+      "name": "w3_hunt_sheep_dual_grounding_coa",
+      "timestamp_utc": "20261227T164303Z",
+      "prompt_mode": "grounding_coa",
+      "router": "dual_grounding_motion",
+      "cadence": "sync",
+      "instruction": "Kill the sheep.",
+      "biome": "plains",
+      "seed": 42,
+      "ticks": 800,
+      "temperature": 0.7,
+      "history_turns": 0,
+      "image_first": false,
+      "sticky_noop": false,
+      "use_sam2": true,
+      "motion_interval": 12,
+      "grounding_interval": 60,
+      "raw_interval": 4,
+      "elapsed_s": 41.4,
+      "mean_hz": 19.3,
+      "peak_vram_mb": 8604,
+      "s2_calls": 17,
+      "s2_errors": 0,
+      "s2_mean_ms": 533.8,
+      "attack_pct": 12.9,
+      "use_pct": 0.0,
+      "net_xz_m": 12.77,
+      "total_path_m": 66.86,
+      "controller_ticks": {
+        "rocket": 800
+      },
+      "top_motions": [
+        [
+          "none",
+          17
+        ]
+      ],
+      "top_groundings": [
+        [
+          "approach:pt",
+          14
+        ],
+        [
+          "mine:pt",
+          2
+        ],
+        [
+          "hunt:pt",
+          1
+        ]
+      ],
+      "inventory_counts": {
+        "stone_sword": 1,
+        "poppy": 2,
+        "dirt": 2
+      },
+      "inventory_summary": "poppy: 2, dirt: 2, stone_sword: 1",
+      "raw_samples": [
+        "Grounding: Approach sheep(397,450) \nAction: move(0, 0) and press()",
+        "Grounding: Approach sheep(591,564) \nAction: move(0, 0) and press(w)",
+        "Grounding: Approach sheep(491,675) \nAction: move(0, 0) and press()",
+        "Grounding: Approach sheep(522,561) \nAction: move(0, 0) and press()",
+        "Grounding: Approach sheep(577,619) \nAction: move(-1, -2) and press()",
+        "Grounding: Approach sheep(494,672) \nAction: move(0, 0) and press()",
+        "Grounding: Approach sheep(484,575) \nAction: move(-11, -17) and press()",
+        "Grounding: Approach sheep(362,500) \nAction: move(0, 0) and press(w)"
+      ],
+      "wave": "w3"
+    },
+    {
+      "name": "w3_hunt_sheep_dual_mix_eager",
+      "timestamp_utc": "20261227T164422Z",
+      "prompt_mode": "mix",
+      "router": "dual_mix_eager",
+      "cadence": "sync",
+      "instruction": "Kill the sheep.",
+      "biome": "plains",
+      "seed": 42,
+      "ticks": 800,
+      "temperature": 0.7,
+      "history_turns": 0,
+      "image_first": false,
+      "sticky_noop": true,
+      "use_sam2": true,
+      "motion_interval": 12,
+      "grounding_interval": 60,
+      "raw_interval": 4,
+      "elapsed_s": 46.3,
+      "mean_hz": 17.28,
+      "peak_vram_mb": 8606,
+      "s2_calls": 20,
+      "s2_errors": 0,
+      "s2_mean_ms": 531.4,
+      "attack_pct": 3.1,
+      "use_pct": 0.0,
+      "net_xz_m": 33.16,
+      "total_path_m": 91.09,
+      "controller_ticks": {
+        "rocket": 740,
+        "motion": 60
+      },
+      "top_motions": [
+        [
+          "none",
+          6
+        ],
+        [
+          "move forward",
+          3
+        ],
+        [
+          "move forward,jump",
+          3
+        ],
+        [
+          "turn right,use/place",
+          1
+        ],
+        [
+          "move forward,turn right and up",
+          1
+        ],
+        [
+          "no_op",
+          1
+        ]
+      ],
+      "top_groundings": [
+        [
+          "approach:pt",
+          11
+        ],
+        [
+          "explore:no_pt",
+          5
+        ],
+        [
+          "hunt:pt",
+          4
+        ]
+      ],
+      "inventory_counts": {
+        "stone_sword": 1
+      },
+      "inventory_summary": "stone_sword: 1",
+      "raw_samples": [
+        "Grounding: Kill sheep(575,303) \nMotion: turn right, use / place \nAction: move(17, 0) and press() and click(right)",
+        "Grounding: Approach sheep(617,594) \nMotion: move forward, turn right and up \nAction: move(23, -11) and press(w)",
+        "Grounding: Approach sheep(938,569) \nMotion: no_op \nAction: move(0, 0) and press()",
+        "Grounding: Approach sheep(450,603) \nMotion: move forward and move right, turn left and down \nAction: move(-18, 10) and p",
+        "Grounding: Approach sheep(452,603) \nMotion: move forward \nAction: move(0, 0) and press(w)",
+        "Grounding: Approach sheep(942,731) \nMotion: move forward, turn right and down \nAction: move(12, 20) and press(w)",
+        "Grounding: Approach sheep(570,472) \nMotion: move forward, jump \nAction: move(0, 0) and press(w, space)",
+        "Grounding: Approach sheep(381,250) \nMotion: move forward, jump \nAction: move(0, 0) and press(w, space)"
+      ],
+      "wave": "w3"
+    },
+    {
+      "name": "w3_hunt_sheep_grounding_rocket",
+      "timestamp_utc": "20261227T164148Z",
+      "prompt_mode": "grounding",
+      "router": "rocket_only",
+      "cadence": "sync",
+      "instruction": "Kill the sheep.",
+      "biome": "plains",
+      "seed": 42,
+      "ticks": 800,
+      "temperature": 0.0,
+      "history_turns": 0,
+      "image_first": false,
+      "sticky_noop": false,
+      "use_sam2": true,
+      "motion_interval": 12,
+      "grounding_interval": 80,
+      "raw_interval": 2,
+      "elapsed_s": 87.1,
+      "mean_hz": 9.18,
+      "peak_vram_mb": 7678,
+      "s2_calls": 350,
+      "s2_errors": 0,
+      "s2_mean_ms": 124.6,
+      "attack_pct": 3.5,
+      "use_pct": 0.0,
+      "net_xz_m": 3.72,
+      "total_path_m": 31.38,
+      "controller_ticks": {
+        "rocket": 800
+      },
+      "top_motions": [
+        [
+          "none",
+          350
+        ]
+      ],
+      "top_groundings": [
+        [
+          "explore:no_pt",
+          348
+        ],
+        [
+          "approach:pt",
+          2
+        ]
+      ],
+      "inventory_counts": {
+        "stone_sword": 1,
+        "wheat_seeds": 1
+      },
+      "inventory_summary": "stone_sword: 1, wheat_seeds: 1",
+      "raw_samples": [
+        "Grounding: Explore",
+        "Grounding: Explore",
+        "Grounding: Explore",
+        "Grounding: Explore",
+        "Grounding: Explore",
+        "Grounding: Explore",
+        "Grounding: Explore",
+        "Grounding: Explore"
+      ],
+      "wave": "w3"
+    },
+    {
+      "name": "w3_hunt_sheep_motion_baseline",
+      "timestamp_utc": "20261227T163949Z",
+      "prompt_mode": "motion",
+      "router": "motion_only",
+      "cadence": "async",
+      "instruction": "Kill the sheep.",
+      "biome": "plains",
+      "seed": 42,
+      "ticks": 800,
+      "temperature": 0.7,
+      "history_turns": 0,
+      "image_first": false,
+      "sticky_noop": false,
+      "use_sam2": false,
+      "motion_interval": 4,
+      "grounding_interval": 12,
+      "raw_interval": 2,
+      "elapsed_s": 33.4,
+      "mean_hz": 23.96,
+      "peak_vram_mb": 7504,
+      "s2_calls": 70,
+      "s2_errors": 0,
+      "s2_mean_ms": 171.0,
+      "attack_pct": 0.1,
+      "use_pct": 0.1,
+      "net_xz_m": 25.2,
+      "total_path_m": 99.81,
+      "controller_ticks": {
+        "motion": 800
+      },
+      "top_motions": [
+        [
+          "move forward",
+          41
+        ],
+        [
+          "no_op",
+          7
+        ],
+        [
+          "move forward,turn left",
+          6
+        ],
+        [
+          "move forward,jump",
+          4
+        ],
+        [
+          "move forward,sprint",
+          4
+        ],
+        [
+          "move forward,switch to hotbar 1",
+          1
+        ]
+      ],
+      "top_groundings": [
+        [
+          "none:no_pt",
+          69
+        ]
+      ],
+      "inventory_counts": {
+        "stone_sword": 1
+      },
+      "inventory_summary": "stone_sword: 1",
+      "raw_samples": [
+        "Motion: move forward",
+        "Motion: move forward, jump",
+        "Motion: move forward",
+        "Motion: move forward, switch to hotbar 1",
+        "Motion: no_op",
+        "Motion: no_op",
+        "Motion: no_op",
+        "Motion: move forward"
+      ],
+      "wave": "w3"
+    },
+    {
+      "name": "w3_mine_stone_dual_grounding_coa",
+      "timestamp_utc": "20261227T164811Z",
+      "prompt_mode": "grounding_coa",
+      "router": "dual_grounding_motion",
+      "cadence": "sync",
+      "instruction": "Mine the stone block.",
+      "biome": "extreme_hills",
+      "seed": 42,
+      "ticks": 800,
+      "temperature": 0.7,
+      "history_turns": 0,
+      "image_first": false,
+      "sticky_noop": false,
+      "use_sam2": true,
+      "motion_interval": 12,
+      "grounding_interval": 60,
+      "raw_interval": 4,
+      "elapsed_s": 44.2,
+      "mean_hz": 18.11,
+      "peak_vram_mb": 8604,
+      "s2_calls": 17,
+      "s2_errors": 0,
+      "s2_mean_ms": 554.7,
+      "attack_pct": 62.1,
+      "use_pct": 0.0,
+      "net_xz_m": 13.71,
+      "total_path_m": 24.69,
+      "controller_ticks": {
+        "rocket": 800
+      },
+      "top_motions": [
+        [
+          "none",
+          17
+        ]
+      ],
+      "top_groundings": [
+        [
+          "mine:pt",
+          13
+        ],
+        [
+          "approach:pt",
+          4
+        ]
+      ],
+      "inventory_counts": {
+        "wooden_pickaxe": 1,
+        "dirt": 2,
+        "cobblestone": 5
+      },
+      "inventory_summary": "cobblestone: 5, dirt: 2, wooden_pickaxe: 1",
+      "raw_samples": [
+        "Grounding: Approach stone(302,639) \nAction: move(-29, 10) and press()",
+        "Grounding: Mine stone(558,669) \nAction: move(0, 0) and press() and click(left)",
+        "Grounding: Mine stone(495,572) \nAction: move(0, 0) and press() and click(left)",
+        "Grounding: Approach stone(692,642) \nAction: move(20, 0) and press()",
+        "Grounding: Mine stone(550,222) \nAction: move(0, 0) and press() and click(left)",
+        "Grounding: Approach stone(811,428) \nAction: move(0, 0) and press(w)",
+        "Grounding: Approach stone(412,517) \nAction: move(-16, -13) and press()",
+        "Grounding: Mine stone(816,611) \nAction: move(0, 0) and press() and click(left)"
+      ],
+      "wave": "w3"
+    },
+    {
+      "name": "w3_mine_stone_dual_mix_eager",
+      "timestamp_utc": "20261227T164929Z",
+      "prompt_mode": "mix",
+      "router": "dual_mix_eager",
+      "cadence": "sync",
+      "instruction": "Mine the stone block.",
+      "biome": "extreme_hills",
+      "seed": 42,
+      "ticks": 800,
+      "temperature": 0.7,
+      "history_turns": 0,
+      "image_first": false,
+      "sticky_noop": true,
+      "use_sam2": true,
+      "motion_interval": 12,
+      "grounding_interval": 60,
+      "raw_interval": 4,
+      "elapsed_s": 43.4,
+      "mean_hz": 18.41,
+      "peak_vram_mb": 8604,
+      "s2_calls": 17,
+      "s2_errors": 0,
+      "s2_mean_ms": 608.4,
+      "attack_pct": 58.6,
+      "use_pct": 0.0,
+      "net_xz_m": 29.0,
+      "total_path_m": 39.09,
+      "controller_ticks": {
+        "rocket": 788,
+        "motion": 12
+      },
+      "top_motions": [
+        [
+          "attack/mine",
+          5
+        ],
+        [
+          "move forward",
+          2
+        ],
+        [
+          "move forward,attack/mine",
+          2
+        ],
+        [
+          "none",
+          2
+        ],
+        [
+          "move forward,turn left and down,attack/mine",
+          1
+        ],
+        [
+          "move forward,turn down,attack/mine",
+          1
+        ]
+      ],
+      "top_groundings": [
+        [
+          "mine:pt",
+          14
+        ],
+        [
+          "approach:pt",
+          2
+        ],
+        [
+          "explore:no_pt",
+          1
+        ]
+      ],
+      "inventory_counts": {
+        "wooden_pickaxe": 1,
+        "dirt": 5,
+        "cobblestone": 4,
+        "gravel": 2
+      },
+      "inventory_summary": "dirt: 5, cobblestone: 4, gravel: 2, wooden_pickaxe: 1",
+      "raw_samples": [
+        "Grounding: Approach stone(591,536) \nMotion: move forward \nAction: move(0, 0) and press(w)",
+        "Grounding: Approach stone(486,519) \nMotion: move forward \nAction: move(-1, -1) and press(w)",
+        "Grounding: Mine stone(448,456) \nMotion: move forward, turn left and down, attack / mine \nAction: move(-22, 14) and press",
+        "Grounding: Mine stone(394,278) \nMotion: move forward, attack / mine \nAction: move(0, 0) and press(w) and click(left)",
+        "Grounding: Mine stone(562,378) \nMotion: move forward, turn down, attack / mine \nAction: move(-4, 7) and press(w) and cli",
+        "Grounding: Mine stone(512,744) \nMotion: attack / mine \nAction: move(0, 0) and press() and click(left)",
+        "Grounding: Mine stone(678,436) \nMotion: turn left and up, attack / mine \nAction: move(-8, -14) and press() and click(lef",
+        "Grounding: Mine stone(770,894) \nMotion: move forward and move right, turn down, attack / mine \nAction: move(-2, 10) and "
+      ],
+      "wave": "w3"
+    },
+    {
+      "name": "w3_mine_stone_grounding_rocket",
+      "timestamp_utc": "20261227T164653Z",
+      "prompt_mode": "grounding",
+      "router": "rocket_only",
+      "cadence": "sync",
+      "instruction": "Mine the stone block.",
+      "biome": "extreme_hills",
+      "seed": 42,
+      "ticks": 800,
+      "temperature": 0.0,
+      "history_turns": 0,
+      "image_first": false,
+      "sticky_noop": false,
+      "use_sam2": true,
+      "motion_interval": 12,
+      "grounding_interval": 80,
+      "raw_interval": 2,
+      "elapsed_s": 58.6,
+      "mean_hz": 13.65,
+      "peak_vram_mb": 7678,
+      "s2_calls": 171,
+      "s2_errors": 0,
+      "s2_mean_ms": 133.3,
+      "attack_pct": 10.2,
+      "use_pct": 0.0,
+      "net_xz_m": 18.03,
+      "total_path_m": 53.26,
+      "controller_ticks": {
+        "rocket": 800
+      },
+      "top_motions": [
+        [
+          "none",
+          171
+        ]
+      ],
+      "top_groundings": [
+        [
+          "explore:no_pt",
+          164
+        ],
+        [
+          "approach:pt",
+          4
+        ],
+        [
+          "mine:pt",
+          3
+        ]
+      ],
+      "inventory_counts": {
+        "wooden_pickaxe": 1,
+        "dirt": 1
+      },
+      "inventory_summary": "wooden_pickaxe: 1, dirt: 1",
+      "raw_samples": [
+        "Grounding: Explore",
+        "Grounding: Explore",
+        "Grounding: Explore",
+        "Grounding: Explore",
+        "Grounding: Approach stone(502,500)",
+        "Grounding: Mine stone(497,664)",
+        "Grounding: Explore",
+        "Grounding: Explore"
+      ],
+      "wave": "w3"
+    },
+    {
+      "name": "w3_mine_stone_motion_baseline",
+      "timestamp_utc": "20261227T164521Z",
+      "prompt_mode": "motion",
+      "router": "motion_only",
+      "cadence": "async",
+      "instruction": "Mine the stone block.",
+      "biome": "extreme_hills",
+      "seed": 42,
+      "ticks": 800,
+      "temperature": 0.7,
+      "history_turns": 0,
+      "image_first": false,
+      "sticky_noop": false,
+      "use_sam2": false,
+      "motion_interval": 4,
+      "grounding_interval": 12,
+      "raw_interval": 2,
+      "elapsed_s": 27.4,
+      "mean_hz": 29.23,
+      "peak_vram_mb": 7504,
+      "s2_calls": 54,
+      "s2_errors": 0,
+      "s2_mean_ms": 189.1,
+      "attack_pct": 8.8,
+      "use_pct": 0.1,
+      "net_xz_m": 31.44,
+      "total_path_m": 61.81,
+      "controller_ticks": {
+        "motion": 800
+      },
+      "top_motions": [
+        [
+          "no_op",
+          14
+        ],
+        [
+          "move forward",
+          10
+        ],
+        [
+          "move forward,jump",
+          6
+        ],
+        [
+          "turn left",
+          3
+        ],
+        [
+          "attack/mine",
+          3
+        ],
+        [
+          "move forward and move left,jump",
+          2
+        ]
+      ],
+      "top_groundings": [
+        [
+          "none:no_pt",
+          53
+        ]
+      ],
+      "inventory_counts": {
+        "wooden_pickaxe": 1
+      },
+      "inventory_summary": "wooden_pickaxe: 1",
+      "raw_samples": [
+        "Motion: move forward",
+        "Motion: move forward, turn right",
+        "Motion: move forward",
+        "Motion: move forward",
+        "Motion: move forward, jump",
+        "Motion: no_op",
+        "Motion: turn left",
+        "Motion: no_op"
+      ],
+      "wave": "w3"
+    },
+    {
+      "name": "w3_wood_s101_dual_grounding_coa",
+      "timestamp_utc": "20261227T163728Z",
+      "prompt_mode": "grounding_coa",
+      "router": "dual_grounding_motion",
+      "cadence": "sync",
+      "instruction": "Mine the oak log from the tree.",
+      "biome": "forest",
+      "seed": 101,
+      "ticks": 800,
+      "temperature": 0.7,
+      "history_turns": 0,
+      "image_first": false,
+      "sticky_noop": false,
+      "use_sam2": true,
+      "motion_interval": 12,
+      "grounding_interval": 60,
+      "raw_interval": 4,
+      "elapsed_s": 44.0,
+      "mean_hz": 18.19,
+      "peak_vram_mb": 8606,
+      "s2_calls": 17,
+      "s2_errors": 0,
+      "s2_mean_ms": 547.0,
+      "attack_pct": 56.1,
+      "use_pct": 0.0,
+      "net_xz_m": 17.11,
+      "total_path_m": 26.8,
+      "controller_ticks": {
+        "rocket": 788,
+        "motion": 12
+      },
+      "top_motions": [
+        [
+          "none",
+          17
+        ]
+      ],
+      "top_groundings": [
+        [
+          "mine:pt",
+          9
+        ],
+        [
+          "approach:pt",
+          7
+        ],
+        [
+          "explore:no_pt",
+          1
+        ]
+      ],
+      "inventory_counts": {
+        "birch_log": 2,
+        "dirt": 1
+      },
+      "inventory_summary": "birch_log: 2, dirt: 1",
+      "raw_samples": [
+        "Grounding: Approach oak log(894,500) \nAction: move(0, 0) and press()",
+        "Grounding: Mine oak log(359,458) \nAction: move(0, 0) and press() and click(left)",
+        "Grounding: Mine oak log(261,472) \nAction: move(-3, 2) and press() and click(left)",
+        "Grounding: Explore",
+        "Grounding: Approach oak log(583,425) \nAction: move(0, 0) and press()",
+        "Grounding: Approach oak log(466,572) \nAction: move(0, 0) and press()",
+        "Grounding: Mine oak log(509,617) \nAction: move(0, 0) and press() and click(left)",
+        "Grounding: Mine oak log(405,603) \nAction: move(0, 0) and press() and click(left)"
+      ],
+      "wave": "w3"
+    },
+    {
+      "name": "w3_wood_s101_dual_mix_eager",
+      "timestamp_utc": "20261227T163844Z",
+      "prompt_mode": "mix",
+      "router": "dual_mix_eager",
+      "cadence": "sync",
+      "instruction": "Mine the oak log from the tree.",
+      "biome": "forest",
+      "seed": 101,
+      "ticks": 800,
+      "temperature": 0.7,
+      "history_turns": 0,
+      "image_first": false,
+      "sticky_noop": true,
+      "use_sam2": true,
+      "motion_interval": 12,
+      "grounding_interval": 60,
+      "raw_interval": 4,
+      "elapsed_s": 43.4,
+      "mean_hz": 18.43,
+      "peak_vram_mb": 8606,
+      "s2_calls": 20,
+      "s2_errors": 0,
+      "s2_mean_ms": 544.1,
+      "attack_pct": 38.8,
+      "use_pct": 0.0,
+      "net_xz_m": 10.93,
+      "total_path_m": 28.8,
+      "controller_ticks": {
+        "rocket": 752,
+        "motion": 48
+      },
+      "top_motions": [
+        [
+          "attack/mine",
+          7
+        ],
+        [
+          "no_op",
+          4
+        ],
+        [
+          "none",
+          4
+        ],
+        [
+          "move forward,jump",
+          2
+        ],
+        [
+          "move forward,turn right and up",
+          1
+        ],
+        [
+          "turn right and down",
+          1
+        ]
+      ],
+      "top_groundings": [
+        [
+          "approach:pt",
+          8
+        ],
+        [
+          "mine:pt",
+          8
+        ],
+        [
+          "explore:no_pt",
+          4
+        ]
+      ],
+      "inventory_counts": {
+        "birch_log": 2,
+        "dirt": 3
+      },
+      "inventory_summary": "dirt: 3, birch_log: 2",
+      "raw_samples": [
+        "Grounding: Approach oak log(744,531) \nMotion: no_op \nAction: move(0, 0) and press()",
+        "Grounding: Mine oak log(586,436) \nMotion: attack / mine \nAction: move(0, 0) and press() and click(left)",
+        "Grounding: Mine oak log(491,472) \nMotion: attack / mine \nAction: move(0, 0) and press() and click(left)",
+        "Grounding: Mine oak log(472,806) \nMotion: attack / mine \nAction: move(0, 0) and press() and click(left)",
+        "Grounding: Mine oak log(534,558) \nMotion: attack / mine \nAction: move(0, 0) and press() and click(left)",
+        "Grounding: Mine oak log(661,803) \nMotion: attack / mine \nAction: move(0, 0) and press() and click(left)",
+        "Grounding: Approach oak log(717,981) \nMotion: move forward, jump \nAction: move(-2, 0) and press(w, space)",
+        "Grounding: Explore"
+      ],
+      "wave": "w3"
+    },
+    {
+      "name": "w3_wood_s101_grounding_rocket",
+      "timestamp_utc": "20261227T163611Z",
+      "prompt_mode": "grounding",
+      "router": "rocket_only",
+      "cadence": "sync",
+      "instruction": "Mine the oak log from the tree.",
+      "biome": "forest",
+      "seed": 101,
+      "ticks": 800,
+      "temperature": 0.0,
+      "history_turns": 0,
+      "image_first": false,
+      "sticky_noop": false,
+      "use_sam2": true,
+      "motion_interval": 12,
+      "grounding_interval": 80,
+      "raw_interval": 2,
+      "elapsed_s": 46.7,
+      "mean_hz": 17.12,
+      "peak_vram_mb": 7726,
+      "s2_calls": 56,
+      "s2_errors": 0,
+      "s2_mean_ms": 175.5,
+      "attack_pct": 47.4,
+      "use_pct": 0.8,
+      "net_xz_m": 2.21,
+      "total_path_m": 8.2,
+      "controller_ticks": {
+        "rocket": 800
+      },
+      "top_motions": [
+        [
+          "none",
+          56
+        ]
+      ],
+      "top_groundings": [
+        [
+          "explore:no_pt",
+          45
+        ],
+        [
+          "mine:pt",
+          10
+        ],
+        [
+          "approach:pt",
+          1
+        ]
+      ],
+      "inventory_counts": {
+        "birch_log": 1,
+        "dirt": 1
+      },
+      "inventory_summary": "birch_log: 1, dirt: 1",
+      "raw_samples": [
+        "Grounding: Explore",
+        "Grounding: Explore",
+        "Grounding: Explore",
+        "Grounding: Explore",
+        "Grounding: Explore",
+        "Grounding: Explore",
+        "Grounding: Explore",
+        "Grounding: Explore"
+      ],
+      "wave": "w3"
+    },
+    {
+      "name": "w3_wood_s101_motion_baseline",
+      "timestamp_utc": "20261227T163452Z",
+      "prompt_mode": "motion",
+      "router": "motion_only",
+      "cadence": "async",
+      "instruction": "Mine the oak log from the tree.",
+      "biome": "forest",
+      "seed": 101,
+      "ticks": 800,
+      "temperature": 0.7,
+      "history_turns": 0,
+      "image_first": false,
+      "sticky_noop": false,
+      "use_sam2": false,
+      "motion_interval": 4,
+      "grounding_interval": 12,
+      "raw_interval": 2,
+      "elapsed_s": 31.6,
+      "mean_hz": 25.29,
+      "peak_vram_mb": 7504,
+      "s2_calls": 66,
+      "s2_errors": 0,
+      "s2_mean_ms": 168.5,
+      "attack_pct": 14.9,
+      "use_pct": 0.0,
+      "net_xz_m": 21.42,
+      "total_path_m": 54.64,
+      "controller_ticks": {
+        "motion": 800
+      },
+      "top_motions": [
+        [
+          "no_op",
+          25
+        ],
+        [
+          "move forward",
+          16
+        ],
+        [
+          "attack/mine",
+          5
+        ],
+        [
+          "move forward,jump",
+          4
+        ],
+        [
+          "turn up",
+          2
+        ],
+        [
+          "turn left",
+          2
+        ]
+      ],
+      "top_groundings": [
+        [
+          "none:no_pt",
+          66
+        ]
+      ],
+      "inventory_counts": {
+        "dirt": 2
+      },
+      "inventory_summary": "dirt: 2",
+      "raw_samples": [
+        "Motion: no_op",
+        "Motion: turn right",
+        "Motion: move forward",
+        "Motion: attack / mine",
+        "Motion: move forward",
+        "Motion: move forward",
+        "Motion: no_op",
+        "Motion: no_op"
+      ],
+      "wave": "w3"
+    }
+  ]
+}

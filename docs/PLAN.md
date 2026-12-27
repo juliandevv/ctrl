@@ -25,7 +25,7 @@ Prototypes live in separate public sibling repos (starting with
 | Repo structure & hierarchical docs | **live** (public repo `juliandevv/ctrl`) | [README.md](../README.md), [AGENTS.md](../AGENTS.md) |
 | Machine profiles & compute routing | **profiled** (`brick`, `ada`, `office`, `devbox`, `colab`) | [machines.toml](../machines.toml), [compute](guides/compute.md) |
 | Cross-machine workflow & run records | **agreed** (git-first hub) | [multi-device](guides/multi-device.md), [runs/README.md](../runs/README.md) |
-| **Project 1: Minecraft S2+S1 prototype** | **M5 zero-shortcut stack verified** on `ada` — Cloud S3 (`gemini-3.5-flash-lite`) + Local S2 (`OpenHA-7B Q4_K_M` @ `146–179 ms`) + S1 (`Motion_policy-2509` @ `30.7–40.4 Hz`, `7.35 GiB` VRAM, `0` ego ticks, native `place/use` firing); builds on M4 ROCKET-3 (`5.7 GB` VRAM, `1,107`-tick `stone_pickaxe`) | [minecraft-s2s1](../projects/minecraft-s2s1.md) |
+| **Project 1: Minecraft S2+S1 prototype** | **M5d Dual-S1 OpenHA verified** on `ada` — `OpenHA-7B Q4_K_M` (`grounding_coa` + `no_approach`) + Dual-S1 (`ROCKET-3 + SAM2` & `Motion_policy-2509`) @ `18–19 Hz`, `8.6 GB` VRAM, `12` vs `0` target items over `motion`-only baseline across 26 runs; wired in `configs/openha_dual_s1.toml` (47/47 tests) | [minecraft-s2s1](../projects/minecraft-s2s1.md) |
 | **Capstone track: Winter Greenhouse Manipulator** | **scoped** — pre-Fall faculty outreach & team formation | [ag-greenhouse-capstone](../projects/ag-greenhouse-capstone/README.md) |
 | Agricultural VLA & manipulator research | **summarized** in Tier 3 research docs | [ag-vla-landscape](research/2026-12-21_ag-vla-landscape.md), [ag-manipulator-stack](research/2026-12-21_ag-manipulator-stack.md) |
 

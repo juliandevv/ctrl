@@ -46,3 +46,4 @@ Dated background notes and source references. Open only when checking details or
 | ROCKET-3 + HiSTEVE harness profiling, ablations, 3D re-projection & placed-table gating | [ROCKET-3 ablation](docs/research/2026-12-26_rocket3-harness-ablation.md) |
 | Local tactical S2 VLM & inference engine benchmark on `ada` (`llama.cpp` vs `vLLM`, Qwen2.5/3-VL) | [local S2 benchmark](docs/research/2026-12-26_local-s2-vlm-benchmark.md) |
 | Overnight S3+S2+S1 research sprint: 3-layer architecture, multi-seed benchmarks, ablations & generalization | [S3+S2+S1 overnight report](docs/research/2026-12-27_minecraft-s1s2s3-overnight-report.md) |
+| OpenHA-7B config exploration (6 prompt modes, `no_approach`, Dual-S1 `ROCKET-3 + Motion_policy`, 26 runs) | [OpenHA config exploration](docs/research/2026-12-27_openha-config-exploration.md) |

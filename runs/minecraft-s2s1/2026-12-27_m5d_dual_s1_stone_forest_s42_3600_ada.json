@@ -1,0 +1,138 @@
+{
+  "run_id": "dual_s1_20261227T171202Z",
+  "timestamp_utc": "20261227T171202Z",
+  "backend": "dual_s1",
+  "cache_goal_encoding": true,
+  "video_enabled": true,
+  "host": "AmandaLaptop",
+  "gpu": "NVIDIA RTX 3500 Ada Generation Laptop GPU",
+  "git_sha": "485a88e",
+  "config": "configs/openha_dual_s1.toml",
+  "goal": "Full Stone Age progression in forest: (1) Mine oak logs from nearby trees until you have 3-4 wood logs, (2) craft planks, sticks, crafting_table, wooden_pickaxe, and equip wooden_pickaxe, (3) dig down through dirt to reach gray stone and mine 3+ cobblestone, (4) craft and equip stone_pickaxe.",
+  "s2_model": "gemini-3.5-flash-lite",
+  "obs_size": [
+    224,
+    224
+  ],
+  "ticks_completed": 3600,
+  "mean_hz": 18.3,
+  "mean_tick_ms": 54.63,
+  "p95_tick_ms": 78.63,
+  "latency_breakdown_ms": {
+    "s1_act": {
+      "mean_ms": 19.49,
+      "p95_ms": 32.31,
+      "pct_of_tick": 35.7
+    },
+    "sim_step": {
+      "mean_ms": 29.13,
+      "p95_ms": 39.49,
+      "pct_of_tick": 53.3
+    },
+    "video_encode": {
+      "mean_ms": 4.06,
+      "p95_ms": 9.09,
+      "pct_of_tick": 7.4
+    },
+    "harness_and_misc": {
+      "mean_ms": 1.95,
+      "p95_ms": 0.47,
+      "pct_of_tick": 3.6
+    }
+  },
+  "peak_torch_vram_mb": 1999.4,
+  "peak_nvidia_smi_vram_mb": 8634,
+  "subtask_switches": 88,
+  "pointing_calls": 87,
+  "tool_calls": 7,
+  "handoff_triggers": {
+    "visibility_lost": 5,
+    "budget_expired": 8,
+    "visibility_drop": 4,
+    "value_drop": 3,
+    "inventory_gain": 7
+  },
+  "masked_counts": {
+    "use": 0,
+    "hotbar": 9,
+    "inventory": 0,
+    "drop": 1
+  },
+  "action_rates": {
+    "attack_ticks": 1805,
+    "attack_pct": 50.14,
+    "use_ticks": 2,
+    "use_pct": 0.06
+  },
+  "aux_heads": {
+    "visibility_mean": 0.7663,
+    "visibility_min": 0.0086,
+    "visibility_max": 1.0,
+    "value_mean": -0.2687,
+    "value_min": -1.1875,
+    "value_max": 2.0625
+  },
+  "harness_recipe": {
+    "reset_mem_on_goal": false,
+    "pause_on_replan": false,
+    "soft_replan_no_pause": true,
+    "temperature": 1.0,
+    "top_p": null,
+    "deterministic": false,
+    "max_cam_deg": 15.0,
+    "cam_ema_alpha": 0.0,
+    "poll_interval_sec": 30.0,
+    "scan_explore": false,
+    "crafting_memory": true,
+    "ego_primitives": false,
+    "include_dig_down": false,
+    "auto_unstick_on_stall": false,
+    "rich_s2": true,
+    "reproject_3d": false,
+    "reproject_hits": 0,
+    "reproject_misses": 0,
+    "paused_ticks": 0,
+    "ego_ticks": 0,
+    "reflex_ticks": 0,
+    "reflex_count": 0,
+    "scan_ticks": 0
+  },
+  "camera_stability": {
+    "yaw_abs_mean_deg": 0.98,
+    "yaw_abs_p95_deg": 5.81,
+    "yaw_abs_max_deg": 10.0,
+    "pitch_abs_mean_deg": 0.87,
+    "whips_ge20_deg": 0
+  },
+  "displacement": {
+    "net_xz_m": 51.21,
+    "total_path_m": 106.61
+  },
+  "final_inventory": "dirt: 21, oak_log: 5, oak_planks: 3, stick: 3, crafting_table: 1, wooden_pickaxe: 1",
+  "goal_completed": false,
+  "architecture": "3layer",
+  "s2_stats": {
+    "calls_total": 88,
+    "calls_ok": 88,
+    "calls_429": 0,
+    "calls_err": 0,
+    "input_tokens": 54338,
+    "output_tokens": 3246,
+    "mean_latency_ms": 765.3,
+    "p95_latency_ms": 859.2,
+    "last_error": null
+  },
+  "s3_stats": {
+    "calls_total": 14,
+    "calls_ok": 14,
+    "calls_429": 0,
+    "calls_err": 0,
+    "input_tokens": 31125,
+    "output_tokens": 1256,
+    "mean_latency_ms": 1315.2,
+    "p95_latency_ms": 1484.9,
+    "last_error": null
+  },
+  "video_path": "/home/ju/minecraft-s2s1/outputs/m5d_dual_s1_stone_forest_s42/run_20261227T171202Z.mp4",
+  "events_path": "/home/ju/minecraft-s2s1/outputs/m5d_dual_s1_stone_forest_s42/run_20261227T171202Z_events.jsonl"
+}
