@@ -1,0 +1,134 @@
+{
+  "run_id": "motion_policy_20261227T113915Z",
+  "timestamp_utc": "20261227T113915Z",
+  "backend": "motion_policy",
+  "cache_goal_encoding": true,
+  "video_enabled": false,
+  "host": "AmandaLaptop",
+  "gpu": "NVIDIA RTX 3500 Ada Generation Laptop GPU",
+  "git_sha": "a103305",
+  "config": "configs/openha_motion.toml",
+  "goal": "Place dirt blocks on the ground in front of you to build a small dirt tower.",
+  "s2_model": "gemini-3.5-flash-lite",
+  "obs_size": [
+    128,
+    128
+  ],
+  "ticks_completed": 800,
+  "mean_hz": 40.4,
+  "mean_tick_ms": 24.75,
+  "p95_tick_ms": 39.19,
+  "latency_breakdown_ms": {
+    "s1_act": {
+      "mean_ms": 10.92,
+      "p95_ms": 20.33,
+      "pct_of_tick": 44.1
+    },
+    "sim_step": {
+      "mean_ms": 13.58,
+      "p95_ms": 28.26,
+      "pct_of_tick": 54.9
+    },
+    "video_encode": {
+      "mean_ms": 0.0,
+      "p95_ms": 0.0,
+      "pct_of_tick": 0.0
+    },
+    "harness_and_misc": {
+      "mean_ms": 0.25,
+      "p95_ms": 0.36,
+      "pct_of_tick": 1.0
+    }
+  },
+  "peak_torch_vram_mb": 1043.0,
+  "peak_nvidia_smi_vram_mb": 7500,
+  "subtask_switches": 41,
+  "pointing_calls": 0,
+  "tool_calls": 0,
+  "handoff_triggers": {
+    "inventory_gain": 5
+  },
+  "masked_counts": {
+    "use": 1,
+    "hotbar": 3,
+    "inventory": 0,
+    "drop": 1
+  },
+  "action_rates": {
+    "attack_ticks": 259,
+    "attack_pct": 32.38,
+    "use_ticks": 0,
+    "use_pct": 0.0
+  },
+  "aux_heads": {
+    "visibility_mean": null,
+    "visibility_min": null,
+    "visibility_max": null,
+    "value_mean": -0.006,
+    "value_min": -0.4004,
+    "value_max": 0.8984
+  },
+  "harness_recipe": {
+    "reset_mem_on_goal": false,
+    "pause_on_replan": false,
+    "soft_replan_no_pause": true,
+    "temperature": 1.0,
+    "top_p": null,
+    "deterministic": false,
+    "max_cam_deg": 15.0,
+    "cam_ema_alpha": 0.0,
+    "poll_interval_sec": 30.0,
+    "scan_explore": false,
+    "crafting_memory": true,
+    "ego_primitives": false,
+    "include_dig_down": false,
+    "auto_unstick_on_stall": false,
+    "rich_s2": true,
+    "reproject_3d": false,
+    "reproject_hits": 0,
+    "reproject_misses": 0,
+    "paused_ticks": 0,
+    "ego_ticks": 0,
+    "reflex_ticks": 0,
+    "reflex_count": 0,
+    "scan_ticks": 0
+  },
+  "camera_stability": {
+    "yaw_abs_mean_deg": 0.6,
+    "yaw_abs_p95_deg": 3.22,
+    "yaw_abs_max_deg": 10.0,
+    "pitch_abs_mean_deg": 0.47,
+    "whips_ge20_deg": 0
+  },
+  "displacement": {
+    "net_xz_m": 11.05,
+    "total_path_m": 13.95
+  },
+  "final_inventory": "dirt: 24",
+  "goal_completed": false,
+  "architecture": "3layer",
+  "s2_stats": {
+    "calls_total": 41,
+    "calls_ok": 41,
+    "calls_429": 0,
+    "calls_err": 0,
+    "input_tokens": 17718,
+    "output_tokens": 230,
+    "mean_latency_ms": 177.3,
+    "p95_latency_ms": 205.8,
+    "last_error": null
+  },
+  "s3_stats": {
+    "calls_total": 1,
+    "calls_ok": 1,
+    "calls_429": 0,
+    "calls_err": 0,
+    "input_tokens": 1362,
+    "output_tokens": 72,
+    "mean_latency_ms": 1513.7,
+    "p95_latency_ms": 1513.7,
+    "last_error": null
+  },
+  "video_path": "outputs/openha_smoke/run_20261227T113915Z.mp4",
+  "events_path": "outputs/openha_smoke/run_20261227T113915Z_events.jsonl"
+}
