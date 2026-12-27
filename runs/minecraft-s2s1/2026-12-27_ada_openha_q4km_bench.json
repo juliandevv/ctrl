@@ -1,0 +1,629 @@
+{
+  "timestamp_utc": "2026-12-27T11:21:24.443617+00:00",
+  "machine": "ada",
+  "gpu": "NVIDIA RTX 3500 Ada Generation Laptop GPU",
+  "vram_total_mib": 12282,
+  "s2_model": {
+    "hf_repo": "CraftJarvis/minecraft-openha-qwen2vl-7b-2509",
+    "gguf": "/home/ju/tools/models/openha-7b/openha-7b-Q4_K_M.gguf",
+    "gguf_size_bytes": 4683084736,
+    "mmproj": "/home/ju/tools/models/openha-7b/openha-7b-mmproj-F16.gguf",
+    "mmproj_size_bytes": 1352636992,
+    "engine": "llama.cpp llama-b13722 llama-server",
+    "flags": "--port 11000 -ngl 99 -fa on -c 2048 -t 4 --threads-batch 4 --cache-reuse 256"
+  },
+  "s1_model": {
+    "hf_repo": "CraftJarvis/Minecraft-Motion_policy-2509",
+    "load_s": 1.87,
+    "torch_allocated_mib": 905.5,
+    "torch_reserved_mib": 964.0
+  },
+  "protocol": {
+    "batch_size": 1,
+    "temperature": 0.0,
+    "max_tokens": 24,
+    "resolution": "384x216",
+    "unique_frames_per_request": true,
+    "frame_source": "/home/ju/minecraft-s2s1/smoke_frame.png",
+    "system_prompt": "/home/ju/refs/OpenHA/openagents/assets/system_prompt/motion.txt",
+    "warmup_runs": 1,
+    "timed_runs": 10
+  },
+  "vram_summary": {
+    "server_idle_mib": 6233,
+    "standalone_1f_peak_mib": 6269,
+    "standalone_2f_peak_mib": 6269,
+    "combined_idle_mib": 7374,
+    "combined_1f_peak_mib": 7402,
+    "combined_2f_peak_mib": 7402,
+    "combined_overall_peak_mib": 7402,
+    "combined_headroom_mib": 4880,
+    "combined_overall_peak_gib": 7.23,
+    "combined_headroom_gib": 4.77
+  },
+  "targets": {
+    "max_total_latency_ms": 400.0,
+    "max_combined_vram_gib": 10.5,
+    "pass_latency_1f": true,
+    "pass_latency_2f": true,
+    "pass_vram": true
+  },
+  "benchmarks": {
+    "standalone_1frame": {
+      "n_frames": 1,
+      "warmup": {
+        "ttft_ms": 340.7,
+        "total_ms": 404.98,
+        "prompt_ms": 334.34,
+        "cache_n": 304,
+        "decode_tok_s": 77.77,
+        "prompt_tokens": 422,
+        "completion_tokens": 6,
+        "output": "Motion: attack / mine"
+      },
+      "n_runs": 10,
+      "ttft_ms": {
+        "mean": 69.16,
+        "median": 68.41,
+        "min": 67.51,
+        "p95": 76.06,
+        "max": 76.06
+      },
+      "total_ms": {
+        "mean": 145.92,
+        "median": 136.19,
+        "min": 119.35,
+        "p95": 170.04,
+        "max": 170.04
+      },
+      "effective_hz_mean": 6.85,
+      "decode_tok_s": {
+        "mean": 79.35,
+        "median": 79.19,
+        "min": 78.51,
+        "p95": 80.74,
+        "max": 80.74
+      },
+      "prompt_tokens": 422,
+      "cache_n_mean": 304,
+      "completion_tokens_mean": 7.1,
+      "peak_vram_mib": 6269,
+      "min_free_vram_mib": 5747,
+      "sample_output": "Motion: attack / mine",
+      "runs": [
+        {
+          "ttft_ms": 76.06,
+          "total_ms": 139.77,
+          "prompt_ms": 70.24,
+          "cache_n": 304,
+          "decode_tok_s": 78.55,
+          "prompt_tokens": 422,
+          "completion_tokens": 6,
+          "output": "Motion: attack / mine"
+        },
+        {
+          "ttft_ms": 68.39,
+          "total_ms": 119.35,
+          "prompt_ms": 63.67,
+          "cache_n": 304,
+          "decode_tok_s": 78.51,
+          "prompt_tokens": 422,
+          "completion_tokens": 5,
+          "output": "Motion: move forward"
+        },
+        {
+          "ttft_ms": 68.4,
+          "total_ms": 170.04,
+          "prompt_ms": 63.95,
+          "cache_n": 304,
+          "decode_tok_s": 78.71,
+          "prompt_tokens": 422,
+          "completion_tokens": 9,
+          "output": "Motion: move forward, attack / mine"
+        },
+        {
+          "ttft_ms": 68.42,
+          "total_ms": 131.42,
+          "prompt_ms": 63.99,
+          "cache_n": 304,
+          "decode_tok_s": 79.4,
+          "prompt_tokens": 422,
+          "completion_tokens": 6,
+          "output": "Motion: attack / mine"
+        },
+        {
+          "ttft_ms": 68.2,
+          "total_ms": 168.42,
+          "prompt_ms": 63.82,
+          "cache_n": 304,
+          "decode_tok_s": 79.83,
+          "prompt_tokens": 422,
+          "completion_tokens": 9,
+          "output": "Motion: move forward, attack / mine"
+        },
+        {
+          "ttft_ms": 69.45,
+          "total_ms": 132.6,
+          "prompt_ms": 64.73,
+          "cache_n": 304,
+          "decode_tok_s": 79.17,
+          "prompt_tokens": 422,
+          "completion_tokens": 6,
+          "output": "Motion: attack / mine"
+        },
+        {
+          "ttft_ms": 68.46,
+          "total_ms": 168.23,
+          "prompt_ms": 63.99,
+          "cache_n": 304,
+          "decode_tok_s": 80.21,
+          "prompt_tokens": 422,
+          "completion_tokens": 9,
+          "output": "Motion: move forward, attack / mine"
+        },
+        {
+          "ttft_ms": 68.83,
+          "total_ms": 167.84,
+          "prompt_ms": 64.31,
+          "cache_n": 304,
+          "decode_tok_s": 80.74,
+          "prompt_tokens": 422,
+          "completion_tokens": 9,
+          "output": "Motion: move forward, attack / mine"
+        },
+        {
+          "ttft_ms": 67.83,
+          "total_ms": 130.99,
+          "prompt_ms": 63.1,
+          "cache_n": 304,
+          "decode_tok_s": 79.15,
+          "prompt_tokens": 422,
+          "completion_tokens": 6,
+          "output": "Motion: attack / mine"
+        },
+        {
+          "ttft_ms": 67.51,
+          "total_ms": 130.57,
+          "prompt_ms": 63.2,
+          "cache_n": 304,
+          "decode_tok_s": 79.22,
+          "prompt_tokens": 422,
+          "completion_tokens": 6,
+          "output": "Motion: attack / mine"
+        }
+      ]
+    },
+    "standalone_2frame": {
+      "n_frames": 2,
+      "warmup": {
+        "ttft_ms": 138.99,
+        "total_ms": 202.15,
+        "prompt_ms": 130.62,
+        "cache_n": 304,
+        "decode_tok_s": 79.17,
+        "prompt_tokens": 536,
+        "completion_tokens": 6,
+        "output": "Motion: attack / mine"
+      },
+      "n_runs": 10,
+      "ttft_ms": {
+        "mean": 135.03,
+        "median": 134.92,
+        "min": 133.59,
+        "p95": 138.0,
+        "max": 138.0
+      },
+      "total_ms": {
+        "mean": 220.42,
+        "median": 234.6,
+        "min": 196.79,
+        "p95": 237.47,
+        "max": 237.47
+      },
+      "effective_hz_mean": 4.54,
+      "decode_tok_s": {
+        "mean": 79.53,
+        "median": 79.56,
+        "min": 78.94,
+        "p95": 80.36,
+        "max": 80.36
+      },
+      "prompt_tokens": 536,
+      "cache_n_mean": 304,
+      "completion_tokens_mean": 7.8,
+      "peak_vram_mib": 6269,
+      "min_free_vram_mib": 5747,
+      "sample_output": "Motion: move forward, attack / mine",
+      "runs": [
+        {
+          "ttft_ms": 134.55,
+          "total_ms": 234.96,
+          "prompt_ms": 124.99,
+          "cache_n": 304,
+          "decode_tok_s": 79.67,
+          "prompt_tokens": 536,
+          "completion_tokens": 9,
+          "output": "Motion: move forward, attack / mine"
+        },
+        {
+          "ttft_ms": 134.83,
+          "total_ms": 234.99,
+          "prompt_ms": 126.64,
+          "cache_n": 304,
+          "decode_tok_s": 79.77,
+          "prompt_tokens": 536,
+          "completion_tokens": 9,
+          "output": "Motion: move forward, attack / mine"
+        },
+        {
+          "ttft_ms": 134.35,
+          "total_ms": 197.73,
+          "prompt_ms": 126.22,
+          "cache_n": 304,
+          "decode_tok_s": 78.94,
+          "prompt_tokens": 536,
+          "completion_tokens": 6,
+          "output": "Motion: attack / mine"
+        },
+        {
+          "ttft_ms": 134.17,
+          "total_ms": 234.35,
+          "prompt_ms": 125.87,
+          "cache_n": 304,
+          "decode_tok_s": 79.85,
+          "prompt_tokens": 536,
+          "completion_tokens": 9,
+          "output": "Motion: move forward, attack / mine"
+        },
+        {
+          "ttft_ms": 133.59,
+          "total_ms": 196.79,
+          "prompt_ms": 125.92,
+          "cache_n": 304,
+          "decode_tok_s": 79.1,
+          "prompt_tokens": 536,
+          "completion_tokens": 6,
+          "output": "Motion: attack / mine"
+        },
+        {
+          "ttft_ms": 135.03,
+          "total_ms": 198.35,
+          "prompt_ms": 127.68,
+          "cache_n": 304,
+          "decode_tok_s": 78.99,
+          "prompt_tokens": 536,
+          "completion_tokens": 6,
+          "output": "Motion: attack / mine"
+        },
+        {
+          "ttft_ms": 135.66,
+          "total_ms": 198.89,
+          "prompt_ms": 127.88,
+          "cache_n": 304,
+          "decode_tok_s": 79.07,
+          "prompt_tokens": 536,
+          "completion_tokens": 6,
+          "output": "Motion: attack / mine"
+        },
+        {
+          "ttft_ms": 138.0,
+          "total_ms": 237.47,
+          "prompt_ms": 130.66,
+          "cache_n": 304,
+          "decode_tok_s": 80.36,
+          "prompt_tokens": 536,
+          "completion_tokens": 9,
+          "output": "Motion: move forward, attack / mine"
+        },
+        {
+          "ttft_ms": 135.15,
+          "total_ms": 235.83,
+          "prompt_ms": 127.47,
+          "cache_n": 304,
+          "decode_tok_s": 79.46,
+          "prompt_tokens": 536,
+          "completion_tokens": 9,
+          "output": "Motion: move forward, attack / mine"
+        },
+        {
+          "ttft_ms": 135.0,
+          "total_ms": 234.85,
+          "prompt_ms": 127.31,
+          "cache_n": 304,
+          "decode_tok_s": 80.13,
+          "prompt_tokens": 536,
+          "completion_tokens": 9,
+          "output": "Motion: move forward, attack / mine"
+        }
+      ]
+    },
+    "combined_1frame": {
+      "n_frames": 1,
+      "warmup": {
+        "ttft_ms": 72.48,
+        "total_ms": 135.89,
+        "prompt_ms": 67.8,
+        "cache_n": 304,
+        "decode_tok_s": 78.89,
+        "prompt_tokens": 422,
+        "completion_tokens": 6,
+        "output": "Motion: attack / mine"
+      },
+      "n_runs": 10,
+      "ttft_ms": {
+        "mean": 68.81,
+        "median": 68.43,
+        "min": 66.99,
+        "p95": 72.71,
+        "max": 72.71
+      },
+      "total_ms": {
+        "mean": 145.56,
+        "median": 134.61,
+        "min": 119.28,
+        "p95": 169.43,
+        "max": 169.43
+      },
+      "effective_hz_mean": 6.87,
+      "decode_tok_s": {
+        "mean": 79.56,
+        "median": 79.44,
+        "min": 77.83,
+        "p95": 80.78,
+        "max": 80.78
+      },
+      "prompt_tokens": 422,
+      "cache_n_mean": 304,
+      "completion_tokens_mean": 7.1,
+      "peak_vram_mib": 7402,
+      "min_free_vram_mib": 4614,
+      "sample_output": "Motion: attack / mine",
+      "runs": [
+        {
+          "ttft_ms": 72.71,
+          "total_ms": 135.87,
+          "prompt_ms": 67.02,
+          "cache_n": 304,
+          "decode_tok_s": 79.23,
+          "prompt_tokens": 422,
+          "completion_tokens": 6,
+          "output": "Motion: attack / mine"
+        },
+        {
+          "ttft_ms": 68.0,
+          "total_ms": 119.28,
+          "prompt_ms": 63.5,
+          "cache_n": 304,
+          "decode_tok_s": 77.83,
+          "prompt_tokens": 422,
+          "completion_tokens": 5,
+          "output": "Motion: move forward"
+        },
+        {
+          "ttft_ms": 68.43,
+          "total_ms": 168.45,
+          "prompt_ms": 63.65,
+          "cache_n": 304,
+          "decode_tok_s": 80.05,
+          "prompt_tokens": 422,
+          "completion_tokens": 9,
+          "output": "Motion: move forward, attack / mine"
+        },
+        {
+          "ttft_ms": 68.47,
+          "total_ms": 131.46,
+          "prompt_ms": 64.09,
+          "cache_n": 304,
+          "decode_tok_s": 79.42,
+          "prompt_tokens": 422,
+          "completion_tokens": 6,
+          "output": "Motion: attack / mine"
+        },
+        {
+          "ttft_ms": 66.99,
+          "total_ms": 166.07,
+          "prompt_ms": 62.5,
+          "cache_n": 304,
+          "decode_tok_s": 80.78,
+          "prompt_tokens": 422,
+          "completion_tokens": 9,
+          "output": "Motion: move forward, attack / mine"
+        },
+        {
+          "ttft_ms": 69.43,
+          "total_ms": 133.34,
+          "prompt_ms": 64.5,
+          "cache_n": 304,
+          "decode_tok_s": 79.38,
+          "prompt_tokens": 422,
+          "completion_tokens": 6,
+          "output": "Motion: attack / mine"
+        },
+        {
+          "ttft_ms": 68.42,
+          "total_ms": 168.28,
+          "prompt_ms": 63.3,
+          "cache_n": 304,
+          "decode_tok_s": 80.11,
+          "prompt_tokens": 422,
+          "completion_tokens": 9,
+          "output": "Motion: move forward, attack / mine"
+        },
+        {
+          "ttft_ms": 69.83,
+          "total_ms": 169.43,
+          "prompt_ms": 65.22,
+          "cache_n": 304,
+          "decode_tok_s": 80.34,
+          "prompt_tokens": 422,
+          "completion_tokens": 9,
+          "output": "Motion: move forward, attack / mine"
+        },
+        {
+          "ttft_ms": 67.57,
+          "total_ms": 131.79,
+          "prompt_ms": 62.94,
+          "cache_n": 304,
+          "decode_tok_s": 79.47,
+          "prompt_tokens": 422,
+          "completion_tokens": 6,
+          "output": "Motion: attack / mine"
+        },
+        {
+          "ttft_ms": 68.25,
+          "total_ms": 131.6,
+          "prompt_ms": 63.69,
+          "cache_n": 304,
+          "decode_tok_s": 79.0,
+          "prompt_tokens": 422,
+          "completion_tokens": 6,
+          "output": "Motion: attack / mine"
+        }
+      ]
+    },
+    "combined_2frame": {
+      "n_frames": 2,
+      "warmup": {
+        "ttft_ms": 159.21,
+        "total_ms": 222.84,
+        "prompt_ms": 150.35,
+        "cache_n": 304,
+        "decode_tok_s": 78.54,
+        "prompt_tokens": 536,
+        "completion_tokens": 6,
+        "output": "Motion: attack / mine"
+      },
+      "n_runs": 10,
+      "ttft_ms": {
+        "mean": 136.36,
+        "median": 135.26,
+        "min": 132.84,
+        "p95": 147.73,
+        "max": 147.73
+      },
+      "total_ms": {
+        "mean": 221.62,
+        "median": 233.89,
+        "min": 198.01,
+        "p95": 236.57,
+        "max": 236.57
+      },
+      "effective_hz_mean": 4.51,
+      "decode_tok_s": {
+        "mean": 79.66,
+        "median": 79.81,
+        "min": 78.81,
+        "p95": 80.22,
+        "max": 80.22
+      },
+      "prompt_tokens": 536,
+      "cache_n_mean": 304,
+      "completion_tokens_mean": 7.8,
+      "peak_vram_mib": 7402,
+      "min_free_vram_mib": 4614,
+      "sample_output": "Motion: move forward, attack / mine",
+      "runs": [
+        {
+          "ttft_ms": 136.06,
+          "total_ms": 236.14,
+          "prompt_ms": 125.8,
+          "cache_n": 304,
+          "decode_tok_s": 79.91,
+          "prompt_tokens": 536,
+          "completion_tokens": 9,
+          "output": "Motion: move forward, attack / mine"
+        },
+        {
+          "ttft_ms": 132.84,
+          "total_ms": 232.78,
+          "prompt_ms": 124.79,
+          "cache_n": 304,
+          "decode_tok_s": 80.03,
+          "prompt_tokens": 536,
+          "completion_tokens": 9,
+          "output": "Motion: move forward, attack / mine"
+        },
+        {
+          "ttft_ms": 134.6,
+          "total_ms": 198.01,
+          "prompt_ms": 126.14,
+          "cache_n": 304,
+          "decode_tok_s": 78.81,
+          "prompt_tokens": 536,
+          "completion_tokens": 6,
+          "output": "Motion: attack / mine"
+        },
+        {
+          "ttft_ms": 135.03,
+          "total_ms": 235.28,
+          "prompt_ms": 126.93,
+          "cache_n": 304,
+          "decode_tok_s": 79.78,
+          "prompt_tokens": 536,
+          "completion_tokens": 9,
+          "output": "Motion: move forward, attack / mine"
+        },
+        {
+          "ttft_ms": 134.93,
+          "total_ms": 198.07,
+          "prompt_ms": 127.69,
+          "cache_n": 304,
+          "decode_tok_s": 79.15,
+          "prompt_tokens": 536,
+          "completion_tokens": 6,
+          "output": "Motion: attack / mine"
+        },
+        {
+          "ttft_ms": 135.56,
+          "total_ms": 198.67,
+          "prompt_ms": 128.12,
+          "cache_n": 304,
+          "decode_tok_s": 79.29,
+          "prompt_tokens": 536,
+          "completion_tokens": 6,
+          "output": "Motion: attack / mine"
+        },
+        {
+          "ttft_ms": 147.73,
+          "total_ms": 210.65,
+          "prompt_ms": 140.07,
+          "cache_n": 304,
+          "decode_tok_s": 79.38,
+          "prompt_tokens": 536,
+          "completion_tokens": 6,
+          "output": "Motion: attack / mine"
+        },
+        {
+          "ttft_ms": 135.28,
+          "total_ms": 235.01,
+          "prompt_ms": 127.85,
+          "cache_n": 304,
+          "decode_tok_s": 80.22,
+          "prompt_tokens": 536,
+          "completion_tokens": 9,
+          "output": "Motion: move forward, attack / mine"
+        },
+        {
+          "ttft_ms": 135.25,
+          "total_ms": 235.0,
+          "prompt_ms": 127.74,
+          "cache_n": 304,
+          "decode_tok_s": 80.14,
+          "prompt_tokens": 536,
+          "completion_tokens": 9,
+          "output": "Motion: move forward, attack / mine"
+        },
+        {
+          "ttft_ms": 136.33,
+          "total_ms": 236.57,
+          "prompt_ms": 128.69,
+          "cache_n": 304,
+          "decode_tok_s": 79.84,
+          "prompt_tokens": 536,
+          "completion_tokens": 9,
+          "output": "Motion: move forward, attack / mine"
+        }
+      ]
+    }
+  }
+}
