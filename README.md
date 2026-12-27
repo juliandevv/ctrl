@@ -22,14 +22,14 @@ project code. **Read only the row you need.**
 | Cross-machine workflow, syncing state & heavy data | [multi-device](docs/guides/multi-device.md) | git-first hub + Drive/HDD data convention |
 | Run headless GPU jobs on Google Colab | [colab](docs/guides/colab.md) | working (`google-colab-cli --auth=adc`) |
 | Write docs, skills, run records, or tools for agents | [agents](docs/guides/agents.md) | in use |
-| Bring up `ada` (12 GB) for `Q4_K_M` OpenHA-7B + `Motion_policy` (M5) | [ada-openha-handoff](docs/guides/ada-openha-handoff.md) | active handoff |
+| Bring up `ada` (12 GB) for `Q4_K_M` OpenHA-7B + `Motion_policy` (M5) | [ada-openha-handoff](docs/guides/ada-openha-handoff.md) | complete (`30.7–40.4 Hz`, `163–179 ms` S2, `7.35 GiB` VRAM) |
 | Onboard `office` (5070 Ti) for FP8 OpenHA + `Motion_policy` (M5) | [office-openha-handoff](docs/guides/office-openha-handoff.md) | standby (`office` offline) |
 
 ## Projects
 
 | Project | Focus | Target Machine | State |
 |---|---|---|---|
-| [minecraft-s2s1](projects/minecraft-s2s1.md) | Portable HiSTEVE-style 3-layer harness (Cloud S3 + Local S2 Qwen3-VL-4B + ROCKET-3 S1) | `ada` (WSL2, RTX 3500 Ada) | M4 verified (3-layer S3+S2+S1: `22–50 Hz`, `274–437 ms` S2, `5.7 GB` VRAM, `6.1×` fewer cloud tokens) |
+| [minecraft-s2s1](projects/minecraft-s2s1.md) | Portable HiSTEVE-style 3-layer harness (Cloud S3 + Local S2 OpenHA-7B / Qwen3-VL-4B + Motion_policy / ROCKET-3 S1) | `ada` (WSL2, RTX 3500 Ada) | M5 verified (zero-shortcut OpenHA-7B + `Motion_policy`: `30.7–40.4 Hz`, `163–179 ms` S2, `7.35 GiB` VRAM, `0` ego ticks, native `place/use`) |
 | [ag-greenhouse-capstone](projects/ag-greenhouse-capstone/README.md) | Winter greenhouse manipulator: 3DGS Real2Sim2Real + VLA | `office` (5070 Ti) + cloud GPU | scoped (pre-Fall prep) |
 
 ## Research

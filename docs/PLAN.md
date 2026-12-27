@@ -25,7 +25,7 @@ Prototypes live in separate public sibling repos (starting with
 | Repo structure & hierarchical docs | **live** (public repo `juliandevv/ctrl`) | [README.md](../README.md), [AGENTS.md](../AGENTS.md) |
 | Machine profiles & compute routing | **profiled** (`brick`, `ada`, `office`, `devbox`, `colab`) | [machines.toml](../machines.toml), [compute](guides/compute.md) |
 | Cross-machine workflow & run records | **agreed** (git-first hub) | [multi-device](guides/multi-device.md), [runs/README.md](../runs/README.md) |
-| **Project 1: Minecraft S2+S1 prototype** | **M4 verified (3-layer S3+S2+S1)** on `ada` — Cloud S3 (`gemini-3.5-flash-lite`) + Local S2 (`Qwen3-VL-4B` @ `274–437 ms`, `6.1×` fewer cloud tokens) + S1 (`ROCKET-3` + native `SAM-2.1-tiny` @ `22–50 Hz`, `5.7 GB` VRAM); `1,107`-tick `stone_pickaxe` speed record, Full Stone Age Kit in `2,444` ticks, 3/3 causal ablations | [minecraft-s2s1](../projects/minecraft-s2s1.md) |
+| **Project 1: Minecraft S2+S1 prototype** | **M5 zero-shortcut stack verified** on `ada` — Cloud S3 (`gemini-3.5-flash-lite`) + Local S2 (`OpenHA-7B Q4_K_M` @ `146–179 ms`) + S1 (`Motion_policy-2509` @ `30.7–40.4 Hz`, `7.35 GiB` VRAM, `0` ego ticks, native `place/use` firing); builds on M4 ROCKET-3 (`5.7 GB` VRAM, `1,107`-tick `stone_pickaxe`) | [minecraft-s2s1](../projects/minecraft-s2s1.md) |
 | **Capstone track: Winter Greenhouse Manipulator** | **scoped** — pre-Fall faculty outreach & team formation | [ag-greenhouse-capstone](../projects/ag-greenhouse-capstone/README.md) |
 | Agricultural VLA & manipulator research | **summarized** in Tier 3 research docs | [ag-vla-landscape](research/2026-12-21_ag-vla-landscape.md), [ag-manipulator-stack](research/2026-12-21_ag-manipulator-stack.md) |
 
